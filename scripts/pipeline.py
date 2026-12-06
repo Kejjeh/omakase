@@ -334,6 +334,12 @@ def write_scored_json(cuisine, enriched: list[dict], out_path: str | Path | None
 def write_dashboard_data(cuisine, enriched: list[dict], out_path: str | Path | None = None) -> Path:
     fields = cuisine.dashboard_fields()
     rows = [{k: r.get(k) for k in fields} for r in enriched]
+    # A place_id from an untrusted Google match names a different business (ADR 0007).
+    # Published, it would pull that business's badges from the owner's other sites onto
+    # this row and answer their #place= links for it, so it is withheld.
+    for row, r in zip(rows, enriched):
+        if "place_id" in row and not r.get("google_trusted"):
+            row["place_id"] = None
     path = Path(out_path) if out_path else _default_dashboard_dir(cuisine) / "data.json"
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(rows, ensure_ascii=False), encoding="utf-8")

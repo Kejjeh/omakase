@@ -65,7 +65,7 @@ def test_the_billing_month_is_pacific():
 
 def test_an_unknown_sku_is_refused_rather_than_left_uncapped():
     with pytest.raises(ValueError):
-        G.reserve(["text_search_pro"])
+        G.reserve(["nearby_search_pro"])
 
 
 def test_a_stale_lock_is_reported_not_broken(monkeypatch):

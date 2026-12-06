@@ -10,6 +10,7 @@
 <meta name="theme-color" content="#F7F3EC" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1a1612" media="(prefers-color-scheme: dark)">
 <title>The Omakase Report</title>
+<script src="../family.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js">
 </script>
 <style>
@@ -415,6 +416,12 @@ tbody tr:hover {
 
 .row-temp-closed { opacity: 0.7; }
 
+/* Badges from the owner's other sites (../family.js): NYC Eats score, award, Deal. */
+.family { margin-top: 4px; font-size: 0.75rem; color: var(--text-secondary); }
+.family a { color: var(--accent-primary); }
+.place-note { margin: 0 0 12px; font-size: 0.85rem; color: var(--text-secondary); }
+.place-note a { color: var(--accent-primary); }
+
 /* A Rating source withheld from the blend because its Google Places match
    describes a different business. The badge carries the reason, because a
    missing rating and a rejected one look identical otherwise. */
@@ -626,6 +633,7 @@ tbody tr:hover {
 </div>
 
 <span class="section-label">All Restaurants</span>
+<p class="place-note" id="place-note" hidden>Showing the one restaurant you followed a link to. <a href="#">Show all restaurants</a></p>
 <div class="table-section">
   <div class="table-container">
     <table id="data-table">
@@ -655,6 +663,11 @@ tbody tr:hover {
 <script>
 
 let ALL_DATA = [];
+// A Google place_id from a #place= link on another of the owner's sites (../family.js).
+// While set, the table shows that one restaurant and nothing else.
+let PLACE = null;
+// What the owner's other sites say about each restaurant (nyc-deals' links.json), or null.
+let FAMILY = null;
 
 let filtered = [...ALL_DATA];
 let sortCol = 'composite_rating';
@@ -725,6 +738,7 @@ function applyFilters() {
   const hideClosed = document.getElementById('f-closed').value === 'yes';
 
   filtered = ALL_DATA.filter(r => {
+    if (PLACE) return r.place_id === PLACE;
     if (hideClosed && r.closed) return false;
     if (format && (r.format || 'omakase') !== format) return false;
     if (borough && r.borough !== borough) return false;
@@ -907,6 +921,18 @@ function exclusionTags(r) {
   return tags;
 }
 
+// The owner's other sites on this row (NYC Eats score, award, Deal), joined by
+// place_id, which is published only for a trusted Google match. Every label and
+// URL is escaped: this table is built as an HTML string.
+function familyLinks(r) {
+  const F = globalThis.Family;
+  if (!FAMILY || !F || !r.place_id) return '';
+  const badges = F.badgesFor(FAMILY, r.place_id, ['omakase']);
+  if (!badges.length) return '';
+  return '<div class="family">' + badges.map(b =>
+    `<a href="${escAttr(b.url)}" title="${escAttr(b.site)}">${escAttr(b.label)}</a>`).join(' · ') + '</div>';
+}
+
 function escAttr(s) {
   return String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 }
@@ -941,7 +967,7 @@ function updateTable() {
     const formatTag = r.format === 'ayce_wagyu_hybrid' ? ' <span class="format-badge" title="AYCE-Wagyu hybrid — not counter omakase">Yakiniku</span>' : '';
     const rowClass = r.closed ? ' class="row-closed"' : (r.temporarily_closed ? ' class="row-temp-closed"' : (r.composite_rating == null ? ' class="row-unrated"' : ''));
     return `<tr${rowClass}>
-      <td>${r.name}${r.visited ? ' <span class="visited-badge">✓</span>' : ''}${formatTag}${closedTag}${exclusionTags(r)}</td>
+      <td>${r.name}${r.visited ? ' <span class="visited-badge">✓</span>' : ''}${formatTag}${closedTag}${exclusionTags(r)}${familyLinks(r)}</td>
       <td>${r._hood || ''}</td>
       <td>$${r.min_price || '?'}</td>
       <td><strong>${r.composite_rating ? r.composite_rating.toFixed(2) : '-'}</strong></td>
@@ -1024,6 +1050,16 @@ initTheme();
 });
 
 
+// A link from another of the owner's sites opens one restaurant: #place=<place_id>.
+// Only one this list holds; an unknown id is ignored rather than emptying the table.
+function readPlace() {
+  const id = globalThis.Family ? globalThis.Family.placeFromHash(location.hash) : null;
+  PLACE = id && ALL_DATA.some(r => r.place_id === id) ? id : null;
+  const note = document.getElementById('place-note');
+  if (note) note.hidden = !PLACE;
+}
+addEventListener('hashchange', () => { readPlace(); applyFilters(); });
+
 // Fetch dashboard data and initialize
 fetch('data.json')
   .then(r => {
@@ -1044,7 +1080,12 @@ fetch('data.json')
     ALL_DATA = data.map(r => ({ ...r, _hood: hoodLabel(r) }));
     populateBoroughs();
     populateNeighborhoods();
+    readPlace();
     applyFilters();
+    // Extra, never required: redraw the table once the other sites' badges arrive.
+    if (globalThis.Family) {
+      globalThis.Family.loadLinks().then(links => { FAMILY = links; if (links) updateTable(); });
+    }
   })
   .catch(err => {
     console.error('Failed to load data.json:', err);
