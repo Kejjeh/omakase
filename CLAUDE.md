@@ -37,8 +37,10 @@ Yelp has no fetcher: refresh is manual, via a deep-research session using `Yelp_
 | `scripts/shared/geo.py` | point-in-polygon neighborhood derivation from coordinates |
 | `scripts/shared/places.py` | Google match trust: collisions + name similarity ≥ 0.80 |
 | `scripts/shared/paths.py` | path helpers used by the step-fetcher scripts |
+| `scripts/shared/google_ledger.py` | counts every billed Places call in the ledger shared with nyc-restaurants and nyc-eats (`~/.nyceats/quota_ledger.json`); stops at 950 per SKU per month |
 | `scripts/data/<cuisine>/` | committed inputs and caches (restaurants.json, *_cache.json, place_id_overrides.json, user_state.json) |
 | `docs/<cuisine>/` | dashboard `index.html` + generated `data.json` |
+| `docs/family.js` | badges from the owner's other sites + `#place=<place_id>` links, from nyc-deals' `links.json`; copied identically from nyc-deals. `data.json` carries `place_id` for trusted Google matches only |
 | `docs/adr/` | 7 ADRs — read the relevant one BEFORE touching anything it covers |
 
 ## Conventions and gotchas

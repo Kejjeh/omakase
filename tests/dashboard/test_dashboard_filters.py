@@ -22,12 +22,13 @@ import pytest
 from jsharness import DASHBOARDS, extract, run_node, source
 
 
-def run_apply_filters(cuisine: str, rows: list[dict], values: dict) -> list[str]:
+def run_apply_filters(cuisine: str, rows: list[dict], values: dict, place: str | None = None) -> list[str]:
     """Return the names surviving applyFilters() with `values` in the boxes."""
     src = source(cuisine)
     script = f"""
 const ALL_DATA = {json.dumps(rows)};
 let filtered = [];
+let PLACE = {json.dumps(place)};
 const VALUES = {json.dumps(values)};
 const document = {{ getElementById: (id) => ({{ value: VALUES[id] ?? '' }}) }};
 function updateStats() {{}}
@@ -46,6 +47,7 @@ def run_update_table(cuisine: str, rows: list[dict], header_count: int = 12) -> 
     src = source(cuisine)
     script = f"""
 const filtered = {json.dumps(rows)};
+let FAMILY = null;
 let sortCol = 'composite_rating';
 let sortAsc = false;
 const out = {{}};
@@ -56,6 +58,7 @@ const document = {{
 }};
 {extract(src, "function escAttr(")}
 {extract(src, "function exclusionTags(")}
+{extract(src, "function familyLinks(")}
 {extract(src, "function updateTable()")}
 updateTable();
 console.log(JSON.stringify(out));
@@ -220,6 +223,7 @@ def test_the_table_is_rendered_before_the_chart(cuisine):
     script = f"""
 const ALL_DATA = {json.dumps([priced("Still Listed", 60)])};
 let filtered = [];
+let PLACE = null;
 const order = [];
 const document = {{ getElementById: () => ({{ value: '' }}) }};
 function updateStats() {{ order.push('stats'); }}
