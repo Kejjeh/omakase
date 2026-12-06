@@ -30,6 +30,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
 from shared import paths
+from shared.google_ledger import QuotaExhausted, reserve, skus_for_details, skus_for_text_search
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from scripts.shared.cities import city_for
@@ -193,6 +194,8 @@ def fetch_by_place_id(place_id, api_key):
     """Look up a pinned listing by id. Deterministic — no fuzzy matching."""
     url = "https://maps.googleapis.com/maps/api/place/details/json"
     params = {"place_id": place_id, "key": api_key, "fields": DETAILS_FIELDS}
+    # Counted in the shared ledger before it is sent; QuotaExhausted stops the run unsent.
+    reserve(skus_for_details(DETAILS_FIELDS))
     try:
         data = requests.get(url, params=params, timeout=10).json()
         if data.get("status") == "OK" and data.get("result"):
@@ -208,6 +211,8 @@ def search_place(name, neighborhood, api_key):
     url = "https://maps.googleapis.com/maps/api/place/textsearch/json"
     query = f"{name} {SEARCH_TYPE} {neighborhood} {SEARCH_CITY}"
     params = {"query": query, "key": api_key}
+    # Counted in the shared ledger before it is sent; QuotaExhausted stops the run unsent.
+    reserve(skus_for_text_search())
 
     try:
         resp = requests.get(url, params=params, timeout=10)
@@ -341,11 +346,18 @@ def main(argv=None):
             print("-> pinned to NO LISTING (detached)")
             continue
 
-        if pinned:
-            result = fetch_by_place_id(pinned, key)
-            pinned_used += 1
-        else:
-            result = search_place(name, hood, key)
+        try:
+            if pinned:
+                result = fetch_by_place_id(pinned, key)
+                pinned_used += 1
+            else:
+                result = search_place(name, hood, key)
+        except QuotaExhausted as e:
+            # Keep what was already paid for, then stop: every later call would be refused too.
+            save_cache(cache)
+            print(f"\nSTOPPED at the monthly cap, nothing sent for {name}: {e}")
+            print(f"Saved the {new_fetches + repaired - 1} lookup(s) made before it to {CACHE_PATH}")
+            sys.exit(2)
         # A failed lookup must not clobber a good cached rating — unless the
         # entry is pinned, where replacing the wrong match is the whole point.
         if result["rating"] is None and entry and entry.get("rating") is not None and not has_pin:
