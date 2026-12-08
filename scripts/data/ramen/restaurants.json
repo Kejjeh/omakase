@@ -1,0 +1,2031 @@
+[
+  {
+    "name": "Ajimi",
+    "neighborhood": "Brooklyn (Bath Beach)",
+    "address": "8500 18th Ave, Brooklyn",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "http://www.ajimiizakaya.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Ajisen Ramen (Chinatown-Two Bridges)",
+    "neighborhood": "Manhattan (Chinatown-Two Bridges)",
+    "address": "14 Mott St, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.ajisenramennyc.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "sushi_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Ajisen Ramen (Midtown South-Flatiron-Union Square)",
+    "neighborhood": "Manhattan (Midtown South-Flatiron-Union Square)",
+    "address": "136 W 28th St, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.ajisenramennyc.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Akura ramen & sushi",
+    "neighborhood": "Manhattan (Upper East Side-Yorkville)",
+    "address": "1588 York Ave, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.akuraramensushi.com/",
+    "google_types": [
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Bua Thai Ramen & Robata Grill",
+    "neighborhood": "Manhattan (Upper East Side-Yorkville)",
+    "address": "1611 2nd Ave, New York",
+    "price_str": "Unlisted",
+    "price_level": null,
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "http://buathairamennyc.com/?y_source=1_MTI4OTk2NTMtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
+    "google_types": [
+      "thai_restaurant"
+    ]
+  },
+  {
+    "name": "cha menya ramen(茶麵屋）",
+    "neighborhood": "Queens (Douglaston-Little Neck)",
+    "address": "251-20 Northern Blvd, Douglaston",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.chamenya.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "asian_fusion_restaurant",
+      "fusion_restaurant",
+      "asian_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Daimaru Ramen 大丸制面",
+    "neighborhood": "Queens (Flushing-Willets Point)",
+    "address": "136-20 Roosevelt Ave, Flushing",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "http://daimaruramen.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "E.A.K. RAMEN and IZAKAYA by Machida Shoten Hell’s Kitchen",
+    "neighborhood": "Manhattan (Hell's Kitchen)",
+    "address": "360 W 46th St, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "http://eakramen.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "FUKUROU BROOKLYN",
+    "neighborhood": "Brooklyn (Bushwick (West))",
+    "address": "105 Wilson Ave, Brooklyn",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.fukuroubrooklyn.getsauce.com/?utm_source=GMB&utm_medium=Website%20button&utm_id=Fukurou%20Brooklyn",
+    "google_types": [
+      "ramen_restaurant",
+      "asian_fusion_restaurant",
+      "fusion_restaurant",
+      "asian_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "FUYU RAMEN AND SAKE",
+    "neighborhood": "Queens (Sunnyside)",
+    "address": "46-17 Queens Blvd, Sunnyside",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "http://fuyuramenandsake.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Hanami Ramen",
+    "neighborhood": "Queens (East Flushing)",
+    "address": "147-07 45th Ave, Flushing",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://order.toasttab.com/online/hanami",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "HinoMaru Ramen",
+    "neighborhood": "Queens (Astoria (North)-Ditmars-Steinway)",
+    "address": "33-18 Ditmars Blvd, Astoria",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.hinomaruramen.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "tapas_restaurant",
+      "asian_restaurant",
+      "vegan_restaurant",
+      "vegetarian_restaurant",
+      "sushi_restaurant",
+      "japanese_restaurant",
+      "spanish_restaurant",
+      "european_restaurant"
+    ]
+  },
+  {
+    "name": "Ichimoku Ramen",
+    "neighborhood": "Brooklyn (Marine Park-Mill Basin-Bergen Beach)",
+    "address": "6606 Avenue U, Brooklyn",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "http://uichimokuramen.fronteats.com/",
+    "google_types": [
+      "japanese_restaurant",
+      "ramen_restaurant"
+    ]
+  },
+  {
+    "name": "Ichiran",
+    "neighborhood": "Manhattan (Midtown South-Flatiron-Union Square)",
+    "address": "132 W 31st St, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.ichiranusa.com/location/ichiran-midtown/",
+    "google_types": [
+      "ramen_restaurant",
+      "noodle_shop",
+      "japanese_restaurant",
+      "chinese_noodle_restaurant"
+    ]
+  },
+  {
+    "name": "ICHIRAN Brooklyn",
+    "neighborhood": "Brooklyn (East Williamsburg)",
+    "address": "374 Johnson Ave, Brooklyn",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.ichiranusa.com/location/ichiran-brooklyn/",
+    "google_types": [
+      "ramen_restaurant",
+      "noodle_shop",
+      "japanese_restaurant",
+      "chinese_noodle_restaurant"
+    ]
+  },
+  {
+    "name": "ICHIRAN Ramen NY Times Square",
+    "neighborhood": "Manhattan (Midtown-Times Square)",
+    "address": "152 W 49th St, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.ichiranusa.com/location/times-square/",
+    "google_types": [
+      "ramen_restaurant",
+      "noodle_shop",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "IPPUDO 5th Avenue",
+    "neighborhood": "Manhattan (Midtown-Times Square)",
+    "address": "24 W 46th St, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.ippudous.com/5th-avenue",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "IPPUDO NY",
+    "neighborhood": "Manhattan (East Village)",
+    "address": "65 4th Ave, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.ippudous.com/east-village",
+    "google_types": [
+      "ramen_restaurant",
+      "asian_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "ippudo V Brookyln",
+    "neighborhood": "Brooklyn (Downtown Brooklyn-DUMBO-Boerum Hill)",
+    "address": "117 Adams St, Brooklyn",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.ippudous.com/ippudov-db",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Ivan Ramen",
+    "neighborhood": "Manhattan (Lower East Side)",
+    "address": "25 Clinton St, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": "recommended",
+    "website": "http://www.ivanramen.com/en/new-york/",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "JiBeiChuan Rice Noodle & Ramen",
+    "neighborhood": "Queens (Bayside)",
+    "address": "42-26 Bell Blvd, Bayside",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.jibeichuanricenoodlenramen.com/",
+    "google_types": [
+      "chinese_noodle_restaurant"
+    ]
+  },
+  {
+    "name": "Jin Noodle and Sushi",
+    "neighborhood": "Queens (Ridgewood)",
+    "address": "66-41 Fresh Pond Rd, Ridgewood",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://jinnoodlesushi.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Jin Ramen Hamilton Heights",
+    "neighborhood": "Manhattan (Hamilton Heights-Sugar Hill)",
+    "address": "3599 Broadway, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.jinramen.com/",
+    "google_types": []
+  },
+  {
+    "name": "Jin Ramen Upper West Side",
+    "neighborhood": "Manhattan (Upper West Side (Central))",
+    "address": "462 Amsterdam Ave, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "http://uws.jinramen.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "asian_restaurant",
+      "noodle_shop",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Jin Ramen West Harlem",
+    "neighborhood": "Manhattan (Morningside Heights)",
+    "address": "3183 Broadway, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://125.jinramen.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "asian_restaurant",
+      "japanese_restaurant",
+      "korean_restaurant"
+    ]
+  },
+  {
+    "name": "Kajiken Ramen",
+    "neighborhood": "Manhattan (Midtown-Times Square)",
+    "address": "1001 6th Ave, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.kajiken-usa.com/",
+    "google_types": [
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Kame (ramen)",
+    "neighborhood": "Manhattan (Midtown South-Flatiron-Union Square)",
+    "address": "330 8th Ave, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "http://www.kamenyc.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Kamisama Ramen",
+    "neighborhood": "Manhattan (East Village)",
+    "address": "230 E 14th St, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": null,
+    "google_types": [
+      "ramen_restaurant",
+      "asian_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Karakatta ramen",
+    "neighborhood": "Manhattan (Greenwich Village)",
+    "address": "230 Thompson St, New York",
+    "price_str": "Unlisted",
+    "price_level": null,
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://karakattaramen.com/?utm_source=google",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Karazishi Botan",
+    "neighborhood": "Brooklyn (Carroll Gardens-Cobble Hill-Gowanus-Red Hook)",
+    "address": "255 Smith St, Brooklyn",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "http://karazishibotan.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_izakaya_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "KEI (Izakaya and Ramen)",
+    "neighborhood": "Manhattan (Chelsea-Hudson Yards)",
+    "address": "193 7th Ave, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://keinyc.com/?utm_source=google",
+    "google_types": [
+      "japanese_restaurant",
+      "tapas_restaurant",
+      "yakitori_restaurant",
+      "japanese_izakaya_restaurant",
+      "ramen_restaurant",
+      "spanish_restaurant",
+      "european_restaurant"
+    ]
+  },
+  {
+    "name": "Kin ramen",
+    "neighborhood": "Manhattan (Midtown-Times Square)",
+    "address": "129 W 56th St, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://kinramen.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_izakaya_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Kogane Ramen",
+    "neighborhood": "Manhattan (Chelsea-Hudson Yards)",
+    "address": "337 W 14th St, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.koganeramenny.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "yakitori_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Koharu Sushi & Ramen",
+    "neighborhood": "Brooklyn (East Williamsburg)",
+    "address": "622 Metropolitan Ave, Brooklyn",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.koharuny.com/",
+    "google_types": [
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "KOHOKU-KU RAMEN",
+    "neighborhood": "Manhattan (Hell's Kitchen)",
+    "address": "709 9th Ave, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.kohoku-kuramen.com/%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%A8%E3%83%BC%E3%82%AF-new-york",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "KOKU RAMEN",
+    "neighborhood": "Manhattan (Midtown South-Flatiron-Union Square)",
+    "address": "2 W 32nd St, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.koku-ramen.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Konoha Yakitori Ramen and Sushi House",
+    "neighborhood": "Brooklyn (Park Slope)",
+    "address": "847B Union St, Brooklyn",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.instagram.com/konoha.yakitori/",
+    "google_types": [
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Kung Fu Little Steamed Buns Ramen",
+    "neighborhood": "Manhattan (East Midtown-Turtle Bay)",
+    "address": "146 E 55th St, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://kungfutogo.com/",
+    "google_types": [
+      "chinese_restaurant",
+      "dumpling_restaurant",
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Kushi Kushi Yaki | Ramen & Yakitori Izakaya",
+    "neighborhood": "Manhattan (Midtown South-Flatiron-Union Square)",
+    "address": "2 W 32nd St, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "http://www.kushikushiyaki.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "yakitori_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Kuu (Financial District-Battery Park City)",
+    "neighborhood": "Manhattan (Financial District-Battery Park City)",
+    "address": "20 John St, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "http://www.kuuramen.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "asian_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Kuu (Upper East Side-Lenox Hill-Roosevelt Island)",
+    "neighborhood": "Manhattan (Upper East Side-Lenox Hill-Roosevelt Island)",
+    "address": "1275 1st Ave, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.kuuramen.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "sushi_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Kyuramen",
+    "neighborhood": "Manhattan (SoHo-Little Italy-Hudson Square)",
+    "address": "132 Bowery, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "http://www.kyuramen.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "KYURAMEN - Bayside",
+    "neighborhood": "Queens (Bayside)",
+    "address": "38-35 Bell Blvd, Bayside",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.kyuramen.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "KYURAMEN - Flushing",
+    "neighborhood": "Queens (Flushing-Willets Point)",
+    "address": "133-42 37th Ave, Flushing",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.kyuramen.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Kyuramen - Forest Hills",
+    "neighborhood": "Queens (Forest Hills)",
+    "address": "108-50 Queens Blvd, Forest Hills",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.kyuramen.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Kyuramen - Long Island City",
+    "neighborhood": "Queens (Long Island City-Hunters Point)",
+    "address": "27-17 42nd Rd, Long Island City",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.kyuramen.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Kyuramen - Times Square",
+    "neighborhood": "Manhattan (Hell's Kitchen)",
+    "address": "315 W 46th St Fl 1, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "http://www.kyuramen.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Kyuramen - Upper West Side",
+    "neighborhood": "Manhattan (Upper West Side-Manhattan Valley)",
+    "address": "2787 Broadway, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.kyuramennewyork.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Lucky rabbit RAMEN",
+    "neighborhood": "Brooklyn (Downtown Brooklyn-DUMBO-Boerum Hill)",
+    "address": "140 Plymouth St #140b, Brooklyn",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "http://lucky-rabbit-ramen-llc.square.site/",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Menkoi Sao",
+    "neighborhood": "Manhattan (West Village)",
+    "address": "7 Cornelia St, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.musthavemenus.com/oo/places/menkoisato-newyork-ny",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Mizu Sushi, Ramen & Grill",
+    "neighborhood": "Manhattan (Upper West Side-Manhattan Valley)",
+    "address": "940 Amsterdam Ave, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.mizu940.com/",
+    "google_types": [
+      "japanese_restaurant",
+      "ramen_restaurant",
+      "sushi_restaurant"
+    ]
+  },
+  {
+    "name": "Momo Ramen",
+    "neighborhood": "Brooklyn (Park Slope)",
+    "address": "78 5th Ave, Brooklyn",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://momoramencorp.com/?utm_source=google",
+    "google_types": [
+      "ramen_restaurant",
+      "tibetan_restaurant",
+      "asian_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Momofuku Noodle Bar (East Village)",
+    "neighborhood": "Manhattan (East Village)",
+    "address": "171 1st Ave, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": "bib-gourmand",
+    "website": "https://momofukunoodlebar.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "noodle_shop",
+      "american_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Momofuku Noodle Bar (Upper West Side-Lincoln Square)",
+    "neighborhood": "Manhattan (Upper West Side-Lincoln Square)",
+    "address": "10 Columbus Cir, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://momofukunoodlebar.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Momosan Ramen & Sake",
+    "neighborhood": "Manhattan (Murray Hill-Kips Bay)",
+    "address": "342 Lexington Ave, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "http://momosanramen.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Mr. Taka Ramen",
+    "neighborhood": "Manhattan (Lower East Side)",
+    "address": "170 Allen St, New York",
+    "price_str": "Unlisted",
+    "price_level": null,
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://mrtaka.com/?utm_source=google",
+    "google_types": [
+      "ramen_restaurant",
+      "noodle_shop",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Muteki Udon & Ramen",
+    "neighborhood": "Brooklyn (Park Slope)",
+    "address": "234 Flatbush Ave, Brooklyn",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "http://www.mutekiudon.com/",
+    "google_types": [
+      "yakitori_restaurant",
+      "asian_restaurant",
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Nakamura",
+    "neighborhood": "Manhattan (Lower East Side)",
+    "address": "172 Delancey St, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "http://www.nakamuranyc.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Nana Ramen",
+    "neighborhood": "Brooklyn (Bedford-Stuyvesant (East))",
+    "address": "330 Malcolm X Blvd, Brooklyn",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "http://www.instagram.com/nana.ramen",
+    "google_types": [
+      "japanese_restaurant",
+      "ramen_restaurant"
+    ]
+  },
+  {
+    "name": "Naruto Ramen (Upper East Side-Carnegie Hill)",
+    "neighborhood": "Manhattan (Upper East Side-Carnegie Hill)",
+    "address": "1596 3rd Ave, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.instagram.com/naruto_ramen_nyc89",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Naruto Ramen (Upper West Side-Manhattan Valley)",
+    "neighborhood": "Manhattan (Upper West Side-Manhattan Valley)",
+    "address": "2634 Broadway, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.instagram.com/naruto_ramen_nyc100/",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Nishida Sho-ten",
+    "neighborhood": "Manhattan (East Midtown-Turtle Bay)",
+    "address": "302 E 49th St, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.nishidashoten.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_izakaya_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Nook Rice Noodle and Ramen",
+    "neighborhood": "Queens (Corona)",
+    "address": "5617 Junction Blvd, Elmhurst",
+    "price_str": "Unlisted",
+    "price_level": null,
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://nookricenoodleramen.com/?utm_source=google",
+    "google_types": [
+      "thai_restaurant",
+      "soup_restaurant",
+      "salad_shop",
+      "vegan_restaurant",
+      "vegetarian_restaurant",
+      "noodle_shop"
+    ]
+  },
+  {
+    "name": "Nounou Noodle Bar",
+    "neighborhood": "Manhattan (East Village)",
+    "address": "71 1st Ave, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "http://www.nounounyc.com/",
+    "google_types": [
+      "noodle_shop",
+      "asian_restaurant",
+      "seafood_restaurant",
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "O Ramen & Dim Sum M Yuki Sushi",
+    "neighborhood": "Manhattan (Chinatown-Two Bridges)",
+    "address": "37 Allen St, New York",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.yukisushioramen.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "dim_sum_restaurant",
+      "cantonese_restaurant",
+      "chinese_restaurant",
+      "sushi_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Oasis",
+    "neighborhood": "Queens (Rockaway Beach-Arverne-Edgemere)",
+    "address": "92-08 Rockaway Beach Blvd, Far Rockaway",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.oasisramenhouseny.com/heqs5oht/restaurant/order-online",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "OKI Poke & Ramen",
+    "neighborhood": "Manhattan (East Midtown-Turtle Bay)",
+    "address": "135 E 45th St, New York",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "http://www.okipokeramen.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "hawaiian_restaurant",
+      "japanese_restaurant",
+      "american_restaurant"
+    ]
+  },
+  {
+    "name": "Okiboru House of Tsukemen",
+    "neighborhood": "Manhattan (Lower East Side)",
+    "address": "117 Orchard St, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://okiboru.com/new-york",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Omakase Ramen",
+    "neighborhood": "Queens (Rego Park)",
+    "address": "95-34 Queens Blvd, Rego Park",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.omakaseramentogo.com/",
+    "google_types": [
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Oodles",
+    "neighborhood": "Brooklyn (Bushwick (West))",
+    "address": "1298 Myrtle Ave, Brooklyn",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://oodlesnyc.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Peng's Noodle Folk",
+    "neighborhood": "Manhattan (Upper East Side-Carnegie Hill)",
+    "address": "1016 Lexington Ave, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.pengsnoodlefolk.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "noodle_shop",
+      "chinese_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "RAIRAIKEN UPTOWN",
+    "neighborhood": "Manhattan (Manhattanville-West Harlem)",
+    "address": "1467 Amsterdam Ave, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "http://www.rairaikenharlem.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Ramen By Ra",
+    "neighborhood": "Manhattan (East Village)",
+    "address": "70 E 1st St, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.ramenbyra.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Ramen DANBO Park Slope",
+    "neighborhood": "Brooklyn (Park Slope)",
+    "address": "52 7th Ave, Brooklyn",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "http://ramendanbo.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "vegan_restaurant",
+      "vegetarian_restaurant",
+      "noodle_shop",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Ramen DANBO West Village",
+    "neighborhood": "Manhattan (West Village)",
+    "address": "48 Carmine St, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://ramendanbo.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "vegan_restaurant",
+      "vegetarian_restaurant",
+      "noodle_shop",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Ramen Goku - Park Ave South",
+    "neighborhood": "Manhattan (Murray Hill-Kips Bay)",
+    "address": "435 Park Ave S, New York",
+    "price_str": "Unlisted",
+    "price_level": null,
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://ramengokunyc.com/?utm_source=google",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Ramen Ishida",
+    "neighborhood": "Manhattan (Lower East Side)",
+    "address": "122 Ludlow St, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.ramenishida.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "noodle_shop",
+      "soup_restaurant",
+      "vegan_restaurant",
+      "vegetarian_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Ramen Ishida Chelsea",
+    "neighborhood": "Manhattan (Chelsea-Hudson Yards)",
+    "address": "104 8th Ave, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://ramenishidachelsea.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "RAMEN KU-RAKU",
+    "neighborhood": "Manhattan (Washington Heights (South))",
+    "address": "3952 Broadway, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://ramenkuraku.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Ramen Misoya West Village",
+    "neighborhood": "Manhattan (West Village)",
+    "address": "535 Hudson Street (entrance on, Charles St, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.misoyanyc.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "vegetarian_restaurant",
+      "seafood_restaurant",
+      "japanese_restaurant",
+      "korean_restaurant"
+    ]
+  },
+  {
+    "name": "Ramen Momoko",
+    "neighborhood": "Manhattan (Midtown-Times Square)",
+    "address": "58 W 56th St 1st floor, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": null,
+    "google_types": [
+      "japanese_restaurant",
+      "ramen_restaurant"
+    ]
+  },
+  {
+    "name": "Ramen Spot made in NY (Brooklyn)",
+    "neighborhood": "Brooklyn (Greenpoint)",
+    "address": "760 Manhattan Ave, Brooklyn",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": null,
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Ramen Spot Made in NY (LIC)",
+    "neighborhood": "Queens (Long Island City-Hunters Point)",
+    "address": "45-12 23rd St, Long Island City",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": null,
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Ramen Takumi",
+    "neighborhood": "Manhattan (Greenwich Village)",
+    "address": "1 University Pl, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.grubhub.com/restaurant/ramen-takumi-1-university-pl-new-york/291554",
+    "google_types": [
+      "ramen_restaurant",
+      "asian_restaurant",
+      "noodle_shop",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Ramen Thukpa- Brooklyn",
+    "neighborhood": "Brooklyn (Downtown Brooklyn-DUMBO-Boerum Hill)",
+    "address": "535 Atlantic Ave, Brooklyn",
+    "price_str": "Unlisted",
+    "price_level": null,
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://ramenthukpa.com/?utm_source=google",
+    "google_types": [
+      "ramen_restaurant",
+      "dumpling_restaurant",
+      "tibetan_restaurant",
+      "asian_fusion_restaurant",
+      "fusion_restaurant",
+      "asian_restaurant",
+      "vegetarian_restaurant",
+      "noodle_shop",
+      "japanese_restaurant",
+      "family_restaurant"
+    ]
+  },
+  {
+    "name": "Real Kung Fu Little Steamed Buns Ramen",
+    "neighborhood": "Manhattan (Hell's Kitchen)",
+    "address": "811 8th Ave, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": "bib-gourmand",
+    "website": "http://www.kfkitchennyc.com/",
+    "google_types": [
+      "chinese_noodle_restaurant",
+      "dumpling_restaurant",
+      "asian_fusion_restaurant",
+      "fusion_restaurant",
+      "asian_restaurant",
+      "chinese_restaurant",
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Samurai Papa",
+    "neighborhood": "Brooklyn (Bedford-Stuyvesant (West))",
+    "address": "594 Lafayette Ave, Brooklyn",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "http://www.samuraipapabk.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Seichou Ramen",
+    "neighborhood": "Queens (Elmhurst)",
+    "address": "85-07 Whitney Ave, Elmhurst",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://seichouramen.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Sensei Ramen&Izakaya",
+    "neighborhood": "Queens (Astoria (East)-Woodside (North))",
+    "address": "31-85 42nd St, Astoria",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "http://senseiramenizakaya.com/",
+    "google_types": [
+      "japanese_izakaya_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Shinka Ramen & Sake Bar",
+    "neighborhood": "Manhattan (Chinatown-Two Bridges)",
+    "address": "93 Bowery, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "http://shinkaramen.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Shobu Ramen & Izakaya",
+    "neighborhood": "Queens (Kew Gardens Hills)",
+    "address": "153-15 Union Tpke, Flushing",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "http://www.kayskitchen.club/",
+    "google_types": [
+      "asian_restaurant"
+    ]
+  },
+  {
+    "name": "Showa era Izakaya Ramen Sushi",
+    "neighborhood": "Manhattan (Hell's Kitchen)",
+    "address": "767 9th Ave, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.showaeranyc.com/",
+    "google_types": [
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Shuya",
+    "neighborhood": "Manhattan (Murray Hill-Kips Bay)",
+    "address": "517 3rd Ave, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://shuyas.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Sozai Japanese Restaurant (Izakaya Ramen)",
+    "neighborhood": "Manhattan (Midtown-Times Square)",
+    "address": "19 W 45th St, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.sozainyc.com/",
+    "google_types": [
+      "japanese_restaurant",
+      "asian_restaurant",
+      "japanese_izakaya_restaurant",
+      "sushi_restaurant",
+      "ramen_restaurant"
+    ]
+  },
+  {
+    "name": "SSRP Ramen",
+    "neighborhood": "Brooklyn (Prospect Heights)",
+    "address": "565 Vanderbilt Ave, Brooklyn",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "http://www.ssrpnyc.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Sugoi Ramen & Izakaya",
+    "neighborhood": "Manhattan (East Harlem (South))",
+    "address": "1621 Lexington Ave, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://sugoiramenizakaya.toast.site/",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Suram Sushi & Ramen (Chelsea-Hudson Yards)",
+    "neighborhood": "Manhattan (Chelsea-Hudson Yards)",
+    "address": "483 10th Ave, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.suramsushi.com/",
+    "google_types": [
+      "sushi_restaurant",
+      "seafood_restaurant",
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Suram Sushi & Ramen (Upper West Side-Lincoln Square)",
+    "neighborhood": "Manhattan (Upper West Side-Lincoln Square)",
+    "address": "21 West End Ave, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.suramsushi.com/",
+    "google_types": [
+      "sushi_restaurant",
+      "seafood_restaurant",
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Sushi Tokyo Manhattan",
+    "neighborhood": "Manhattan (Upper West Side (Central))",
+    "address": "660 Amsterdam Ave, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://sushitokyonyc.com/",
+    "google_types": [
+      "sushi_restaurant",
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Susukino Ramen",
+    "neighborhood": "Manhattan (Financial District-Battery Park City)",
+    "address": "34 Water St, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.linhospitality.com/susukinoramen",
+    "google_types": [
+      "ramen_restaurant",
+      "sushi_restaurant",
+      "noodle_shop",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Susuru Ramen",
+    "neighborhood": "Queens (Astoria (Central))",
+    "address": "33-19 36th Ave, Long Island City",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "http://www.susururamen.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Tabata Ramen",
+    "neighborhood": "Manhattan (Upper East Side-Lenox Hill-Roosevelt Island)",
+    "address": "1435 2nd Ave, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.tabatanyc.com/",
+    "google_types": [
+      "japanese_restaurant",
+      "asian_restaurant",
+      "ramen_restaurant"
+    ]
+  },
+  {
+    "name": "TabeTomo",
+    "neighborhood": "Manhattan (East Village)",
+    "address": "131 Avenue A, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "http://tabetomonyc.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Taichi Bubble Tea, Ramen & Poke",
+    "neighborhood": "Bronx (Pelham Gardens)",
+    "address": "2485 Eastchester Rd, Bronx",
+    "price_str": "Unlisted",
+    "price_level": null,
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.taichibubbletearamenpoke.com/",
+    "google_types": [
+      "hawaiian_restaurant",
+      "ramen_restaurant",
+      "japanese_restaurant",
+      "american_restaurant"
+    ]
+  },
+  {
+    "name": "Taishoken NYC",
+    "neighborhood": "Manhattan (East Village)",
+    "address": "92 2nd Ave, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "http://www.nyc-taishoken.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Takumen",
+    "neighborhood": "Queens (Long Island City-Hunters Point)",
+    "address": "5-50 50th Ave, Long Island City",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "http://www.takumenlic.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_izakaya_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Tamashii Ramen (Astoria (Central))",
+    "neighborhood": "Queens (Astoria (Central))",
+    "address": "29-05 Broadway, Astoria",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "http://www.tamashiiny.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Tamashii Ramen (Forest Hills)",
+    "neighborhood": "Queens (Forest Hills)",
+    "address": "71-34 Austin St, Forest Hills",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "http://tamashiiny.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Tampopo Ramen",
+    "neighborhood": "Manhattan (Washington Heights (North))",
+    "address": "823 W 181st St, New York",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.tampoporamennyc.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "soup_restaurant",
+      "asian_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Tanoshii Ramen",
+    "neighborhood": "Brooklyn (Bay Ridge)",
+    "address": "7718 5th Ave, Brooklyn",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": null,
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Tenichi Ramen",
+    "neighborhood": "Brooklyn (Park Slope)",
+    "address": "382 7th Ave, Brooklyn",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.tenichiramen.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "sushi_restaurant",
+      "asian_restaurant",
+      "chinese_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Teppen Ramen",
+    "neighborhood": "Manhattan (East Midtown-Turtle Bay)",
+    "address": "159 E 55th St, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "http://www.teppenramen.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Teriyaki Hee Japanese Grill & Ramen",
+    "neighborhood": "Brooklyn (Sunset Park (West))",
+    "address": "5718 5th Ave, Brooklyn",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.teriyakiheegrillandramen.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Three Bowls Ramen",
+    "neighborhood": "Queens (Woodside)",
+    "address": "63-28 Roosevelt Ave, Woodside",
+    "price_str": "Unlisted",
+    "price_level": null,
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://threebowlramen.com/?utm_source=google",
+    "google_types": [
+      "ramen_restaurant",
+      "asian_restaurant",
+      "noodle_shop",
+      "japanese_restaurant",
+      "korean_restaurant"
+    ]
+  },
+  {
+    "name": "TONCHIN BROOKLYN",
+    "neighborhood": "Brooklyn (Williamsburg)",
+    "address": "109 N 3rd St, Brooklyn",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.tonchinus.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "TONCHIN NEW YORK",
+    "neighborhood": "Manhattan (Midtown-Times Square)",
+    "address": "13 W 36th St., New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": "bib-gourmand",
+    "website": "https://tonchinus.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_izakaya_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "TONCHINETTE",
+    "neighborhood": "Manhattan (Midtown-Times Square)",
+    "address": "424 5th Ave, New York",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "http://tonchinette.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "TORIBRO Ramen",
+    "neighborhood": "Manhattan (Hell's Kitchen)",
+    "address": "366 W 52nd St, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://toribroramen.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Unoriginal Noodles",
+    "neighborhood": "Brooklyn (Sunset Park (West))",
+    "address": "687 6th Ave, Brooklyn",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.unoriginalnoodles.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Vine Ramen & Bar",
+    "neighborhood": "Brooklyn (Fort Greene)",
+    "address": "81 Fleet Pl, Brooklyn",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "http://vinebk.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Waza Sushi + Ramen",
+    "neighborhood": "Brooklyn (Clinton Hill)",
+    "address": "485 Myrtle Ave, Brooklyn",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://wazasushi.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "sushi_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Yanagi Sushi & Ramen",
+    "neighborhood": "Queens (Queensbridge-Ravenswood-Dutch Kills)",
+    "address": "38-01 31st St, Long Island City",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://yanagi.nyc/",
+    "google_types": [
+      "sushi_restaurant",
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Yasubee Authentic Ramen (Flushing-Willets Point)",
+    "neighborhood": "Queens (Flushing-Willets Point)",
+    "address": "136-17 39th Ave, Queens",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": null,
+    "google_types": [
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Yasubee Authentic Ramen (Midtown South-Flatiron-Union Square)",
+    "neighborhood": "Manhattan (Midtown South-Flatiron-Union Square)",
+    "address": "253 W 26th St, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://www.yasubee.us/",
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Yoi Ramen & tea",
+    "neighborhood": "Manhattan (Murray Hill-Kips Bay)",
+    "address": "573 2nd Ave, New York",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "http://yoiramentea.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "asian_fusion_restaurant",
+      "fusion_restaurant",
+      "asian_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Zen Ramen & Sushi",
+    "neighborhood": "Manhattan (Midtown-Times Square)",
+    "address": "150 W 36th St., New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://zenramensushiny.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "sushi_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Zurutto Ramen",
+    "neighborhood": "Manhattan (East Midtown-Turtle Bay)",
+    "address": "990 2nd Ave, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": null,
+    "google_types": [
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Zutto Japanese Ramen Sushi Bar",
+    "neighborhood": "Manhattan (SoHo-Little Italy-Hudson Square)",
+    "address": "384 Broome St, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Ramen",
+    "michelin": null,
+    "website": "https://zuttonyc.com/",
+    "google_types": [
+      "japanese_restaurant",
+      "seafood_restaurant",
+      "sushi_restaurant",
+      "ramen_restaurant"
+    ]
+  }
+]

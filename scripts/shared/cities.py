@@ -100,6 +100,11 @@ CITY_BY_CUISINE = {
     "italian": NEW_YORK,
     "philly": PHILADELPHIA,
     "kensington": PHILADELPHIA,
+    # Seeded from NYC Eats' discovered places (ADR 0008).
+    "pizza": NEW_YORK,
+    "ramen": NEW_YORK,
+    "bagels": NEW_YORK,
+    "dimsum": NEW_YORK,
 }
 
 

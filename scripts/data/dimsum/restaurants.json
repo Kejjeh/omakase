@@ -1,0 +1,1573 @@
+[
+  {
+    "name": "53",
+    "neighborhood": "Manhattan (Midtown-Times Square)",
+    "address": "53 W 53rd St, New York",
+    "price_str": "$$$$",
+    "price_level": "$$$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": "recommended",
+    "website": "https://53-nyc.com/?utm_source=GoogleBusinessProfile&utm_medium=organic_search&utm_campaign=gbp_website",
+    "google_types": [
+      "fine_dining_restaurant",
+      "dim_sum_restaurant",
+      "asian_fusion_restaurant",
+      "fusion_restaurant",
+      "asian_restaurant",
+      "cantonese_restaurant",
+      "chinese_restaurant"
+    ]
+  },
+  {
+    "name": "Asian Jewels",
+    "neighborhood": "Queens (Flushing-Willets Point)",
+    "address": "133-30 39th Ave, Flushing",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": "recommended",
+    "website": "http://www.asianjewelsny.com/",
+    "google_types": [
+      "chinese_restaurant",
+      "dim_sum_restaurant",
+      "asian_restaurant",
+      "seafood_restaurant",
+      "cantonese_restaurant"
+    ]
+  },
+  {
+    "name": "Baodega 小杨生煎",
+    "neighborhood": "Manhattan (Midtown South-Flatiron-Union Square)",
+    "address": "7 W 20th St, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://www.baodegaonline.com/",
+    "google_types": [
+      "dim_sum_restaurant",
+      "cantonese_restaurant",
+      "chinese_restaurant"
+    ]
+  },
+  {
+    "name": "Bite & Sip",
+    "neighborhood": "Manhattan (East Village)",
+    "address": "114 E 1st St, New York",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "http://www.biteandsiporder.com/",
+    "google_types": [
+      "chinese_restaurant",
+      "dim_sum_restaurant",
+      "cantonese_restaurant"
+    ]
+  },
+  {
+    "name": "Blue Blossom 青花",
+    "neighborhood": "Manhattan (Midtown-Times Square)",
+    "address": "108 W 39th St, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://www.blue-blossomny.com/",
+    "google_types": [
+      "chinese_restaurant",
+      "dim_sum_restaurant",
+      "asian_restaurant",
+      "cantonese_restaurant"
+    ]
+  },
+  {
+    "name": "Breeze",
+    "neighborhood": "Brooklyn (Greenpoint)",
+    "address": "595 Manhattan Ave, Brooklyn",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://breezebk.com/",
+    "google_types": [
+      "dim_sum_restaurant",
+      "cantonese_restaurant",
+      "chinese_restaurant"
+    ]
+  },
+  {
+    "name": "Buddakan",
+    "neighborhood": "Manhattan (Chelsea-Hudson Yards)",
+    "address": "75 9th Ave, New York",
+    "price_str": "$$$$",
+    "price_level": "$$$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://www.buddakannyc.com/?utm_source=GoogleBusinessProfile&utm_medium=Website&utm_campaign=MapLabs",
+    "google_types": [
+      "dim_sum_restaurant",
+      "asian_fusion_restaurant",
+      "fusion_restaurant",
+      "asian_restaurant",
+      "cantonese_restaurant",
+      "chinese_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "CHELI FLUSHING",
+    "neighborhood": "Queens (Flushing-Willets Point)",
+    "address": "133-42 39th Ave Ste 102, Flushing",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "http://www.che-li.com/",
+    "google_types": [
+      "chinese_restaurant",
+      "dim_sum_restaurant",
+      "asian_fusion_restaurant",
+      "fusion_restaurant",
+      "asian_restaurant",
+      "cantonese_restaurant"
+    ]
+  },
+  {
+    "name": "CHELI MANHATTAN 浙里",
+    "neighborhood": "Manhattan (East Village)",
+    "address": "19 St Marks Pl, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": "bib-gourmand",
+    "website": "http://www.che-li.com/",
+    "google_types": [
+      "chinese_restaurant",
+      "dim_sum_restaurant",
+      "cantonese_restaurant"
+    ]
+  },
+  {
+    "name": "DAO Dim Sum & Chinese Cuisine（Manhattan)",
+    "neighborhood": "Manhattan (Midtown South-Flatiron-Union Square)",
+    "address": "177 Madison Ave, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": null,
+    "google_types": [
+      "chinese_restaurant",
+      "dim_sum_restaurant",
+      "dumpling_restaurant",
+      "asian_restaurant",
+      "cantonese_restaurant",
+      "chinese_noodle_restaurant"
+    ]
+  },
+  {
+    "name": "Deluxe Green Bo",
+    "neighborhood": "Manhattan (Chinatown-Two Bridges)",
+    "address": "66 Bayard St, New York",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://deluxegreentogo.com/",
+    "google_types": [
+      "chinese_restaurant",
+      "dim_sum_restaurant",
+      "dumpling_restaurant",
+      "asian_restaurant",
+      "cantonese_restaurant"
+    ]
+  },
+  {
+    "name": "Dim Sum Bloom Bayside",
+    "neighborhood": "Queens (Bay Terrace-Clearview)",
+    "address": "208-06 Cross Island Pkwy, Bayside",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "http://www.dimsumbloom.com/",
+    "google_types": [
+      "chinese_restaurant"
+    ]
+  },
+  {
+    "name": "Dim Sum Bloom Manhattan 98st",
+    "neighborhood": "Manhattan (Upper West Side (Central))",
+    "address": "2596 Broadway, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "http://www.dimsumbloom.com/",
+    "google_types": [
+      "chinese_restaurant",
+      "dim_sum_restaurant",
+      "cantonese_restaurant"
+    ]
+  },
+  {
+    "name": "Dim Sum Chelsea",
+    "neighborhood": "Manhattan (Chelsea-Hudson Yards)",
+    "address": "236 8th Ave, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://www.dimsumchelsea.com/",
+    "google_types": [
+      "dim_sum_restaurant",
+      "cantonese_restaurant",
+      "dumpling_restaurant",
+      "chinese_restaurant"
+    ]
+  },
+  {
+    "name": "Dim Sum Palace (Chinatown-Two Bridges)",
+    "neighborhood": "Manhattan (Chinatown-Two Bridges)",
+    "address": "27 Division St, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "http://www.dimsumpalace.com/",
+    "google_types": [
+      "chinese_restaurant",
+      "dim_sum_restaurant",
+      "cantonese_restaurant"
+    ]
+  },
+  {
+    "name": "Dim Sum Palace (Financial District-Battery Park City)",
+    "neighborhood": "Manhattan (Financial District-Battery Park City)",
+    "address": "123 William St, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://dimsumpalace.com/",
+    "google_types": [
+      "chinese_restaurant",
+      "dim_sum_restaurant",
+      "cantonese_restaurant"
+    ]
+  },
+  {
+    "name": "Dim Sum Palace (Hell's Kitchen)",
+    "neighborhood": "Manhattan (Hell's Kitchen)",
+    "address": "334 W 46th St, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://www.dimsumpalace.com/",
+    "google_types": [
+      "dim_sum_restaurant",
+      "cantonese_restaurant",
+      "chinese_restaurant"
+    ]
+  },
+  {
+    "name": "Dim Sum Palace (Long Island City-Hunters Point)",
+    "neighborhood": "Queens (Long Island City-Hunters Point)",
+    "address": "24-28 Jackson Ave, Long Island City",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://dimsumpalace.com/",
+    "google_types": [
+      "cantonese_restaurant",
+      "dim_sum_restaurant",
+      "chinese_restaurant"
+    ]
+  },
+  {
+    "name": "Dim Sum Palace (Midtown South-Flatiron-Union Square)",
+    "neighborhood": "Manhattan (Midtown South-Flatiron-Union Square)",
+    "address": "33 W 33rd St, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://www.dimsumpalace.com/",
+    "google_types": [
+      "chinese_restaurant",
+      "dim_sum_restaurant",
+      "cantonese_restaurant"
+    ]
+  },
+  {
+    "name": "Dim Sum Palace (Midtown-Times Square)",
+    "neighborhood": "Manhattan (Midtown-Times Square)",
+    "address": "28 W 56th St, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://www.dimsumpalace.com/",
+    "google_types": [
+      "chinese_restaurant",
+      "dim_sum_restaurant",
+      "asian_restaurant",
+      "cantonese_restaurant"
+    ]
+  },
+  {
+    "name": "Dim Sum Sam (Financial District-Battery Park City)",
+    "neighborhood": "Manhattan (Financial District-Battery Park City)",
+    "address": "123 William St, New York",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://dimsumsam.us/",
+    "google_types": [
+      "dim_sum_restaurant",
+      "fast_food_restaurant",
+      "cantonese_restaurant",
+      "chinese_restaurant"
+    ]
+  },
+  {
+    "name": "Dim Sum Sam (Midtown South-Flatiron-Union Square)",
+    "neighborhood": "Manhattan (Midtown South-Flatiron-Union Square)",
+    "address": "28 E 23rd St, New York",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://dimsumsam.us/",
+    "google_types": [
+      "dim_sum_restaurant",
+      "cantonese_restaurant",
+      "chinese_restaurant"
+    ]
+  },
+  {
+    "name": "Dim Sum Sam (Midtown-Times Square)",
+    "neighborhood": "Manhattan (Midtown-Times Square)",
+    "address": "240 W 40th St, New York",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://dimsumsam.us/",
+    "google_types": [
+      "cantonese_restaurant",
+      "dim_sum_restaurant",
+      "chinese_restaurant"
+    ]
+  },
+  {
+    "name": "Dim Sum Sam (Upper West Side (Central))",
+    "neighborhood": "Manhattan (Upper West Side (Central))",
+    "address": "2485 Broadway, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://dimsumsam.us/",
+    "google_types": [
+      "dim_sum_restaurant",
+      "cantonese_restaurant",
+      "chinese_restaurant"
+    ]
+  },
+  {
+    "name": "Dimsum Garden",
+    "neighborhood": "Manhattan (East Midtown-Turtle Bay)",
+    "address": "1068 2nd Ave, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "http://daodimsum.com/",
+    "google_types": [
+      "chinese_restaurant",
+      "dim_sum_restaurant",
+      "dumpling_restaurant",
+      "cantonese_restaurant"
+    ]
+  },
+  {
+    "name": "Din's Kitchen",
+    "neighborhood": "Brooklyn (Sunset Park (Central))",
+    "address": "5210 7th Ave, Brooklyn",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://www.dinskitchen.com/",
+    "google_types": [
+      "chinese_restaurant",
+      "dim_sum_restaurant",
+      "cantonese_restaurant"
+    ]
+  },
+  {
+    "name": "Dong Lai Pavilion 東來閣",
+    "neighborhood": "Manhattan (Upper West Side (Central))",
+    "address": "102 W 86th St, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://www.donglaipavilion.com/",
+    "google_types": [
+      "chinese_restaurant",
+      "dim_sum_restaurant",
+      "asian_fusion_restaurant",
+      "fusion_restaurant",
+      "asian_restaurant",
+      "cantonese_restaurant"
+    ]
+  },
+  {
+    "name": "East Wind Snack Shop",
+    "neighborhood": "Brooklyn (Park Slope)",
+    "address": "417 7th Ave, Brooklyn",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "http://www.eastwindsnackshop.com/",
+    "google_types": [
+      "chinese_restaurant",
+      "dumpling_restaurant",
+      "dim_sum_restaurant",
+      "cantonese_restaurant",
+      "asian_restaurant"
+    ]
+  },
+  {
+    "name": "Easy Joy (Hot Pot, BBQ Skewers, Dim Sum) 意中人火锅烧烤点心",
+    "neighborhood": "Manhattan (SoHo-Little Italy-Hudson Square)",
+    "address": "145 Mulberry St, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "http://www.easyjoybuffet.com/",
+    "google_types": [
+      "chinese_restaurant",
+      "dim_sum_restaurant",
+      "cantonese_restaurant",
+      "hot_pot_restaurant"
+    ]
+  },
+  {
+    "name": "Eaton Cafe",
+    "neighborhood": "Queens (Elmhurst)",
+    "address": "89-08 Queens Blvd, Elmhurst",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://order.mealkeyway.com/customer/release/index?mid=42654562304d5a6e3348556a61674c742f414f456a773d3d#/main",
+    "google_types": [
+      "asian_fusion_restaurant",
+      "dim_sum_restaurant",
+      "fusion_restaurant",
+      "asian_restaurant",
+      "cake_shop",
+      "cantonese_restaurant",
+      "chinese_restaurant",
+      "ramen_restaurant",
+      "japanese_restaurant",
+      "thai_restaurant"
+    ]
+  },
+  {
+    "name": "Emperor Dumpling (293 7th Ave)",
+    "neighborhood": "Manhattan (Midtown South-Flatiron-Union Square)",
+    "address": "293 7th Ave, New York",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://nydumpling.com/7th-ave?utm_source=google",
+    "google_types": [
+      "dumpling_restaurant",
+      "sushi_restaurant",
+      "dim_sum_restaurant",
+      "cantonese_restaurant",
+      "fast_food_restaurant",
+      "asian_fusion_restaurant",
+      "asian_restaurant",
+      "fusion_restaurant",
+      "chinese_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Emperor Dumpling (818-820 6th Ave)",
+    "neighborhood": "Manhattan (Midtown South-Flatiron-Union Square)",
+    "address": "818-820 6th Ave, New York",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://nydumpling.com/6th-ave?utm_source=google",
+    "google_types": [
+      "dumpling_restaurant",
+      "dim_sum_restaurant",
+      "asian_fusion_restaurant",
+      "fusion_restaurant",
+      "asian_restaurant",
+      "cantonese_restaurant",
+      "chinese_restaurant",
+      "chinese_noodle_restaurant"
+    ]
+  },
+  {
+    "name": "Emperor Dumpling (East Harlem (South))",
+    "neighborhood": "Manhattan (East Harlem (South))",
+    "address": "1396 Madison Ave, New York",
+    "price_str": "Unlisted",
+    "price_level": null,
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://nydumpling.com/madison?utm_source=google",
+    "google_types": [
+      "dumpling_restaurant",
+      "dim_sum_restaurant",
+      "asian_fusion_restaurant",
+      "fusion_restaurant",
+      "asian_restaurant",
+      "cantonese_restaurant",
+      "chinese_restaurant"
+    ]
+  },
+  {
+    "name": "Emperor Dumpling (Midtown-Times Square)",
+    "neighborhood": "Manhattan (Midtown-Times Square)",
+    "address": "United States, New York, 8th Ave, US邮政编码: 10036",
+    "price_str": "Unlisted",
+    "price_level": null,
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://nydumpling.com/8th-ave?utm_source=google",
+    "google_types": [
+      "dumpling_restaurant",
+      "chinese_noodle_restaurant",
+      "dim_sum_restaurant",
+      "fast_food_restaurant",
+      "cantonese_restaurant",
+      "asian_fusion_restaurant",
+      "fusion_restaurant",
+      "asian_restaurant",
+      "chinese_restaurant"
+    ]
+  },
+  {
+    "name": "Emperor Dumpling (Murray Hill-Kips Bay)",
+    "neighborhood": "Manhattan (Murray Hill-Kips Bay)",
+    "address": "United States, New York, 3rd Ave, US邮政编码: 10017",
+    "price_str": "Unlisted",
+    "price_level": null,
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://nydumpling.com/3rd-ave?utm_source=google",
+    "google_types": [
+      "dumpling_restaurant",
+      "dim_sum_restaurant",
+      "asian_fusion_restaurant",
+      "fusion_restaurant",
+      "asian_restaurant",
+      "cantonese_restaurant",
+      "chinese_restaurant"
+    ]
+  },
+  {
+    "name": "Evergreen On 38 - 绿杨村餐厅",
+    "neighborhood": "Manhattan (Midtown-Times Square)",
+    "address": "10 E 38th St, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://www.evergreenon38.com/",
+    "google_types": [
+      "chinese_restaurant",
+      "dim_sum_restaurant",
+      "cantonese_restaurant"
+    ]
+  },
+  {
+    "name": "Excellent Dumpling House",
+    "neighborhood": "Manhattan (Chelsea-Hudson Yards)",
+    "address": "165 W 23rd St, New York",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "http://369dumpling.com/",
+    "google_types": [
+      "dim_sum_restaurant",
+      "cantonese_restaurant",
+      "dumpling_restaurant",
+      "chinese_restaurant"
+    ]
+  },
+  {
+    "name": "Fish Village",
+    "neighborhood": "Queens (College Point)",
+    "address": "20-07 127th St Fl 3, College Point",
+    "price_str": "$$$$",
+    "price_level": "$$$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://usseafood.net/",
+    "google_types": [
+      "seafood_restaurant",
+      "dim_sum_restaurant",
+      "cantonese_restaurant",
+      "chinese_restaurant"
+    ]
+  },
+  {
+    "name": "GOLDEN WUISH (THE DUCKHOUSE)",
+    "neighborhood": "Manhattan (Financial District-Battery Park City)",
+    "address": "6 Platt St, New York",
+    "price_str": "Unlisted",
+    "price_level": null,
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://goldenwuish.com/",
+    "google_types": [
+      "asian_restaurant",
+      "dim_sum_restaurant",
+      "fusion_restaurant",
+      "cantonese_restaurant",
+      "chinese_restaurant"
+    ]
+  },
+  {
+    "name": "Grandma's Home 外婆家",
+    "neighborhood": "Manhattan (Midtown South-Flatiron-Union Square)",
+    "address": "56 W 22nd St, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://www.grandmashome.us/",
+    "google_types": [
+      "chinese_restaurant",
+      "dim_sum_restaurant",
+      "asian_restaurant",
+      "cantonese_restaurant"
+    ]
+  },
+  {
+    "name": "Hey Yuet 喜粤",
+    "neighborhood": "Manhattan (Midtown South-Flatiron-Union Square)",
+    "address": "251 W 26th St, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "http://www.heyyuet.com/",
+    "google_types": [
+      "dim_sum_restaurant",
+      "cantonese_restaurant",
+      "chinese_restaurant"
+    ]
+  },
+  {
+    "name": "Hi Sunny Restaurant Salad&Dimsum 花园轻食",
+    "neighborhood": "Manhattan (Midtown South-Flatiron-Union Square)",
+    "address": "342 7th Ave, New York",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://www.hisunnyrestaurantny.com/",
+    "google_types": [
+      "dim_sum_restaurant",
+      "cantonese_restaurant",
+      "chinese_restaurant"
+    ]
+  },
+  {
+    "name": "HUPO琥珀 | Best Szechuan Food in LIC",
+    "neighborhood": "Queens (Long Island City-Hunters Point)",
+    "address": "10-07 50th Ave, Long Island City",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": "bib-gourmand",
+    "website": "https://hupo.nyc/?utm_source=google",
+    "google_types": [
+      "chinese_restaurant",
+      "dim_sum_restaurant",
+      "cantonese_restaurant"
+    ]
+  },
+  {
+    "name": "Hutong New York",
+    "neighborhood": "Manhattan (East Midtown-Turtle Bay)",
+    "address": "Inside Beacon Courtyard, 731 Lexington Ave, New York",
+    "price_str": "$$$$",
+    "price_level": "$$$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://www.hutong-nyc.com/?utm_source=gbp&utm_medium=organic&utm_campaign=gbp-website",
+    "google_types": [
+      "chinese_restaurant",
+      "dim_sum_restaurant",
+      "cantonese_restaurant"
+    ]
+  },
+  {
+    "name": "Joe’s Steam Rice Roll",
+    "neighborhood": "Queens (Flushing-Willets Point)",
+    "address": "136-20 Roosevelt Ave #4, Flushing",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": null,
+    "google_types": [
+      "dim_sum_restaurant",
+      "fast_food_restaurant",
+      "cantonese_restaurant",
+      "chinese_restaurant"
+    ]
+  },
+  {
+    "name": "JoyFu Dim Sum 新百福",
+    "neighborhood": "Manhattan (SoHo-Little Italy-Hudson Square)",
+    "address": "109 Mulberry St, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://www.joyfudimsumny.com/",
+    "google_types": [
+      "dim_sum_restaurant",
+      "cantonese_restaurant",
+      "chinese_restaurant"
+    ]
+  },
+  {
+    "name": "Kungfu Kitchen - Times Square",
+    "neighborhood": "Manhattan (Midtown-Times Square)",
+    "address": "610 8th Ave, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://kfkitchennyc.com/",
+    "google_types": [
+      "chinese_restaurant",
+      "dim_sum_restaurant",
+      "dumpling_restaurant",
+      "asian_fusion_restaurant",
+      "fusion_restaurant",
+      "asian_restaurant",
+      "noodle_shop",
+      "cantonese_restaurant",
+      "ramen_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Lady Chow Kitchen",
+    "neighborhood": "Manhattan (SoHo-Little Italy-Hudson Square)",
+    "address": "171 Hester St, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://ladychowkitchenny.com/?utm_source=Google&utm_medium=Organic&utm_campaign=GMB",
+    "google_types": [
+      "chinese_restaurant",
+      "dim_sum_restaurant",
+      "dumpling_restaurant",
+      "asian_restaurant",
+      "cantonese_restaurant"
+    ]
+  },
+  {
+    "name": "Lao Ke Le Shanghai Cuisine Restaurant - Soup Dumplings Dim Sum Wonton",
+    "neighborhood": "Queens (Flushing-Willets Point)",
+    "address": "136-20 Roosevelt Ave unit 219, Flushing",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "http://www.laokeleshanghai.com/",
+    "google_types": [
+      "chinese_restaurant"
+    ]
+  },
+  {
+    "name": "LAO YU YUAN DUMPLING HOUSE",
+    "neighborhood": "Queens (Flushing-Willets Point)",
+    "address": "42-35 Main St Ste 1M, Flushing",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": null,
+    "google_types": [
+      "dim_sum_restaurant",
+      "cantonese_restaurant",
+      "noodle_shop",
+      "chinese_restaurant"
+    ]
+  },
+  {
+    "name": "Mr Wu Dim Sum & Tea (Union Square)",
+    "neighborhood": "Manhattan (Greenwich Village)",
+    "address": "126 University Pl, New York",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://order.toasttab.com/online/mr-wu-dim-sum-126-university-pl",
+    "google_types": []
+  },
+  {
+    "name": "Mr Wu Dim Sum (Times Square)",
+    "neighborhood": "Manhattan (Midtown-Times Square)",
+    "address": "750 7th Ave, New York",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://order.tastyfuture.com/menu?store=3099382621249",
+    "google_types": [
+      "dim_sum_restaurant",
+      "asian_restaurant",
+      "cantonese_restaurant",
+      "chinese_noodle_restaurant",
+      "chinese_restaurant",
+      "dumpling_restaurant"
+    ]
+  },
+  {
+    "name": "MáLà Project Bryant Park",
+    "neighborhood": "Manhattan (Midtown-Times Square)",
+    "address": "41 W 46th St, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "http://malaproject.com/",
+    "google_types": [
+      "chinese_restaurant",
+      "dim_sum_restaurant",
+      "asian_restaurant",
+      "vegan_restaurant",
+      "vegetarian_restaurant",
+      "cantonese_restaurant",
+      "hot_pot_restaurant"
+    ]
+  },
+  {
+    "name": "MáLà Project Greenpoint",
+    "neighborhood": "Brooklyn (Greenpoint)",
+    "address": "603 Manhattan Ave, Brooklyn",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://www.malaproject.com/",
+    "google_types": [
+      "chinese_restaurant",
+      "dim_sum_restaurant",
+      "asian_restaurant",
+      "vegan_restaurant",
+      "vegetarian_restaurant",
+      "cantonese_restaurant",
+      "family_restaurant"
+    ]
+  },
+  {
+    "name": "MáLà Project Midtown East",
+    "neighborhood": "Manhattan (East Midtown-Turtle Bay)",
+    "address": "245 E 53rd St, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "http://malaproject.com/",
+    "google_types": [
+      "chinese_restaurant",
+      "dim_sum_restaurant",
+      "asian_restaurant",
+      "vegan_restaurant",
+      "vegetarian_restaurant",
+      "cantonese_restaurant",
+      "hot_pot_restaurant"
+    ]
+  },
+  {
+    "name": "Nom Wah Tea Parlor",
+    "neighborhood": "Manhattan (Chinatown-Two Bridges)",
+    "address": "13 Doyers St, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "http://www.nomwah.com/",
+    "google_types": [
+      "dim_sum_restaurant",
+      "cantonese_restaurant",
+      "chinese_restaurant"
+    ]
+  },
+  {
+    "name": "O Ramen & Dim Sum M Yuki Sushi",
+    "neighborhood": "Manhattan (Chinatown-Two Bridges)",
+    "address": "37 Allen St, New York",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://www.yukisushioramen.com/",
+    "google_types": [
+      "ramen_restaurant",
+      "dim_sum_restaurant",
+      "cantonese_restaurant",
+      "chinese_restaurant",
+      "sushi_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Oh Dumplings",
+    "neighborhood": "Brooklyn (Downtown Brooklyn-DUMBO-Boerum Hill)",
+    "address": "6 Bergen St, Brooklyn",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "http://ohdumplings.com/",
+    "google_types": [
+      "chinese_restaurant",
+      "chinese_noodle_restaurant",
+      "dumpling_restaurant",
+      "dim_sum_restaurant",
+      "cantonese_restaurant"
+    ]
+  },
+  {
+    "name": "Ollie's Chinese Noodle Shop & Grille (成都印象)",
+    "neighborhood": "Manhattan (Upper West Side-Manhattan Valley)",
+    "address": "2705 Broadway, New York",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://ollieseats.com/ollies-chinese-food-nyc-upper-west-side",
+    "google_types": [
+      "chinese_restaurant",
+      "dim_sum_restaurant",
+      "asian_restaurant",
+      "noodle_shop",
+      "cantonese_restaurant",
+      "chinese_noodle_restaurant"
+    ]
+  },
+  {
+    "name": "Ollie’s To Go: Upper East Side",
+    "neighborhood": "Manhattan (Upper East Side-Lenox Hill-Roosevelt Island)",
+    "address": "307 E 77th St, New York",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://ollieseats.com/ollies-to-go-chinese-food-upper-east-side",
+    "google_types": [
+      "chinese_restaurant",
+      "chinese_noodle_restaurant",
+      "asian_restaurant",
+      "dim_sum_restaurant",
+      "cantonese_restaurant",
+      "noodle_shop"
+    ]
+  },
+  {
+    "name": "Ollie’s To Go: Upper West Side",
+    "neighborhood": "Manhattan (Upper West Side (Central))",
+    "address": "2425 Broadway, New York",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://ollieseats.com/ollies-to-go-chinese-food-upper-west-side",
+    "google_types": [
+      "chinese_restaurant",
+      "dim_sum_restaurant",
+      "asian_restaurant",
+      "noodle_shop",
+      "cantonese_restaurant",
+      "chinese_noodle_restaurant"
+    ]
+  },
+  {
+    "name": "P.F. Chang's",
+    "neighborhood": "Manhattan (Greenwich Village)",
+    "address": "113 University Pl, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://locations.pfchangs.com/ny/newyork/113-university-place.html?utm_source=google_gbp&utm_medium=organic",
+    "google_types": [
+      "chinese_restaurant",
+      "dim_sum_restaurant",
+      "asian_restaurant",
+      "cantonese_restaurant",
+      "sushi_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Palm Street",
+    "neighborhood": "Manhattan (Financial District-Battery Park City)",
+    "address": "41 John St, New York",
+    "price_str": "Unlisted",
+    "price_level": null,
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://resy.com/cities/new-york-ny/venues/palm-street",
+    "google_types": [
+      "chinese_restaurant",
+      "chinese_noodle_restaurant",
+      "dim_sum_restaurant",
+      "cantonese_restaurant",
+      "asian_fusion_restaurant",
+      "fusion_restaurant",
+      "asian_restaurant",
+      "brunch_restaurant"
+    ]
+  },
+  {
+    "name": "Petite Dumpling",
+    "neighborhood": "Brooklyn (Park Slope)",
+    "address": "276 5th Ave, Brooklyn",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "http://www.petitedumpling.com/",
+    "google_types": [
+      "dumpling_restaurant",
+      "dim_sum_restaurant",
+      "cantonese_restaurant",
+      "chinese_restaurant"
+    ]
+  },
+  {
+    "name": "Ping",
+    "neighborhood": "Manhattan (Chinatown-Two Bridges)",
+    "address": "22 Mott St, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "http://pingsnewyork.com/",
+    "google_types": [
+      "dim_sum_restaurant",
+      "cantonese_restaurant",
+      "seafood_restaurant",
+      "chinese_restaurant"
+    ]
+  },
+  {
+    "name": "RedFarm (Upper West Side (Central))",
+    "neighborhood": "Manhattan (Upper West Side (Central))",
+    "address": "2170 Broadway, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "http://www.redfarmnyc.com/",
+    "google_types": [
+      "chinese_restaurant",
+      "brunch_restaurant",
+      "dim_sum_restaurant",
+      "asian_fusion_restaurant",
+      "fusion_restaurant",
+      "asian_restaurant",
+      "cantonese_restaurant"
+    ]
+  },
+  {
+    "name": "RedFarm (West Village)",
+    "neighborhood": "Manhattan (West Village)",
+    "address": "529 Hudson St, New York",
+    "price_str": "$$$",
+    "price_level": "$$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://www.redfarmnyc.com/location/west-village/",
+    "google_types": [
+      "chinese_restaurant",
+      "fine_dining_restaurant",
+      "dim_sum_restaurant",
+      "dumpling_restaurant",
+      "asian_restaurant",
+      "cantonese_restaurant"
+    ]
+  },
+  {
+    "name": "Ren 稔",
+    "neighborhood": "Brooklyn (East Williamsburg)",
+    "address": "623 Grand St, Brooklyn",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://www.renbrooklyn.com/",
+    "google_types": [
+      "chinese_restaurant",
+      "dim_sum_restaurant",
+      "cantonese_restaurant"
+    ]
+  },
+  {
+    "name": "Shanghai You Garden",
+    "neighborhood": "Queens (Flushing-Willets Point)",
+    "address": "135-33 40th Rd, Flushing",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://www.shanghaiyougardennyc.com/",
+    "google_types": [
+      "dim_sum_restaurant",
+      "dumpling_restaurant",
+      "asian_restaurant",
+      "cantonese_restaurant",
+      "chinese_restaurant",
+      "chinese_noodle_restaurant"
+    ]
+  },
+  {
+    "name": "Simply Noodles & Dim Sum Bryant Park",
+    "neighborhood": "Manhattan (Midtown-Times Square)",
+    "address": "110 W 40th St Store 4, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://simplynoodlesdimsum.com/",
+    "google_types": [
+      "dim_sum_restaurant",
+      "ramen_restaurant",
+      "chinese_noodle_restaurant",
+      "cantonese_restaurant",
+      "chinese_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "Steam",
+    "neighborhood": "Manhattan (Greenwich Village)",
+    "address": "470 6th Ave, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://steam-nyc.com/",
+    "google_types": [
+      "chinese_restaurant",
+      "noodle_shop",
+      "asian_fusion_restaurant",
+      "asian_restaurant",
+      "fusion_restaurant",
+      "dim_sum_restaurant",
+      "cantonese_restaurant"
+    ]
+  },
+  {
+    "name": "Steam Box Rice Roll",
+    "neighborhood": "Brooklyn (Bensonhurst)",
+    "address": "6517 18th Ave #1A, Brooklyn",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "http://www.steamboxriceroll.com/",
+    "google_types": [
+      "chinese_restaurant",
+      "dim_sum_restaurant",
+      "noodle_shop",
+      "cantonese_restaurant",
+      "chinese_noodle_restaurant"
+    ]
+  },
+  {
+    "name": "SupperBowl X Dim Sum Bloom",
+    "neighborhood": "Manhattan (Lower East Side)",
+    "address": "250 Grand St, New York",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": null,
+    "google_types": []
+  },
+  {
+    "name": "Supreme Restaurant",
+    "neighborhood": "Manhattan (SoHo-Little Italy-Hudson Square)",
+    "address": "100 Mott St, New York",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://supremerestaurant.nyc/",
+    "google_types": [
+      "chinese_restaurant",
+      "dim_sum_restaurant",
+      "cantonese_restaurant"
+    ]
+  },
+  {
+    "name": "Sushi Teriyaki Shogun",
+    "neighborhood": "Queens (Astoria (East)-Woodside (North))",
+    "address": "45-06 30th Ave., Astoria",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "http://order.shogunsushiteriyaki.com/",
+    "google_types": [
+      "japanese_restaurant",
+      "dim_sum_restaurant",
+      "sushi_restaurant",
+      "cantonese_restaurant",
+      "chinese_restaurant",
+      "ramen_restaurant"
+    ]
+  },
+  {
+    "name": "Sushi Yoshi",
+    "neighborhood": "Brooklyn (Williamsburg)",
+    "address": "2 Havemeyer St, Brooklyn",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "http://www.sushiyoshiny.com/",
+    "google_types": [
+      "japanese_restaurant",
+      "dim_sum_restaurant",
+      "cantonese_restaurant",
+      "chinese_restaurant"
+    ]
+  },
+  {
+    "name": "Tang By Mr Sun 唐",
+    "neighborhood": "Manhattan (Upper East Side-Carnegie Hill)",
+    "address": "1442 3rd Ave, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://www.tangbymrsun.com/",
+    "google_types": [
+      "asian_restaurant",
+      "dim_sum_restaurant",
+      "asian_fusion_restaurant",
+      "fusion_restaurant",
+      "cantonese_restaurant",
+      "chinese_restaurant"
+    ]
+  },
+  {
+    "name": "The Original Buddha Bodai Kosher Vegetarian Restaurant 佛菩提",
+    "neighborhood": "Manhattan (Chinatown-Two Bridges)",
+    "address": "5 Mott St, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "http://buddha-bodai.com/",
+    "google_types": [
+      "vegetarian_restaurant",
+      "dim_sum_restaurant",
+      "vegan_restaurant",
+      "cantonese_restaurant",
+      "chinese_restaurant"
+    ]
+  },
+  {
+    "name": "Tipsy Shanghai 蘇杭餐厅",
+    "neighborhood": "Manhattan (Murray Hill-Kips Bay)",
+    "address": "594 3rd Ave, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://www.tipsy-shanghai.com/",
+    "google_types": [
+      "chinese_restaurant",
+      "dim_sum_restaurant",
+      "dumpling_restaurant",
+      "asian_restaurant",
+      "noodle_shop",
+      "cantonese_restaurant"
+    ]
+  },
+  {
+    "name": "Tri Dim Shanghai West [UWS] Restaurant and Bar 鼎豐",
+    "neighborhood": "Manhattan (Upper West Side (Central))",
+    "address": "467 Columbus Ave, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://tridimshanghai.net/",
+    "google_types": [
+      "chinese_restaurant",
+      "brunch_restaurant",
+      "dim_sum_restaurant",
+      "dumpling_restaurant",
+      "asian_restaurant",
+      "cantonese_restaurant",
+      "chinese_noodle_restaurant"
+    ]
+  },
+  {
+    "name": "Ugly Dumpling",
+    "neighborhood": "Bronx (Co-op City)",
+    "address": "270 Baychester Ave, Bronx",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://uglydumpling.us/bayplaza-ny/",
+    "google_types": [
+      "chinese_restaurant",
+      "chicken_wings_restaurant",
+      "chinese_noodle_restaurant",
+      "asian_restaurant",
+      "dumpling_restaurant",
+      "soup_restaurant",
+      "dim_sum_restaurant",
+      "cantonese_restaurant"
+    ]
+  },
+  {
+    "name": "uluh",
+    "neighborhood": "Manhattan (East Village)",
+    "address": "152A 2nd Ave, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://www.uluhny.com/",
+    "google_types": [
+      "dim_sum_restaurant",
+      "asian_fusion_restaurant",
+      "asian_restaurant",
+      "fusion_restaurant",
+      "cantonese_restaurant",
+      "chinese_restaurant"
+    ]
+  },
+  {
+    "name": "Uncle Lou",
+    "neighborhood": "Manhattan (Chinatown-Two Bridges)",
+    "address": "73 Mulberry St, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "http://www.unclelounyc.com/",
+    "google_types": [
+      "cantonese_restaurant",
+      "brunch_restaurant",
+      "dim_sum_restaurant",
+      "asian_restaurant",
+      "chinese_restaurant",
+      "family_restaurant"
+    ]
+  },
+  {
+    "name": "Upon The Palace",
+    "neighborhood": "Manhattan (Tribeca-Civic Center)",
+    "address": "317 Greenwich St, New York",
+    "price_str": "Unlisted",
+    "price_level": null,
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "http://uponthepalace.com/",
+    "google_types": [
+      "chinese_restaurant",
+      "dim_sum_restaurant",
+      "asian_fusion_restaurant",
+      "fusion_restaurant",
+      "asian_restaurant",
+      "sushi_restaurant",
+      "cantonese_restaurant",
+      "japanese_restaurant"
+    ]
+  },
+  {
+    "name": "W4 Noodle house",
+    "neighborhood": "Manhattan (Greenwich Village)",
+    "address": "144 W 4th St, New York",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://w4noodlehouseny.com/",
+    "google_types": [
+      "chinese_restaurant",
+      "dim_sum_restaurant",
+      "asian_restaurant",
+      "cantonese_restaurant",
+      "chinese_noodle_restaurant"
+    ]
+  },
+  {
+    "name": "Wei’s - Fort Greene",
+    "neighborhood": "Brooklyn (Clinton Hill)",
+    "address": "884 Fulton St, Brooklyn",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "https://www.instagram.com/weis_nyc/",
+    "google_types": [
+      "chinese_restaurant",
+      "dim_sum_restaurant",
+      "cantonese_restaurant"
+    ]
+  },
+  {
+    "name": "Yeh’s Bao",
+    "neighborhood": "Manhattan (Financial District-Battery Park City)",
+    "address": "38 Rector St, New York",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": "http://www.yehsbao.com/",
+    "google_types": [
+      "asian_fusion_restaurant",
+      "dim_sum_restaurant",
+      "dumpling_restaurant",
+      "chinese_noodle_restaurant",
+      "asian_restaurant",
+      "cantonese_restaurant",
+      "fusion_restaurant",
+      "chinese_restaurant"
+    ]
+  },
+  {
+    "name": "Yozi 游子老鸭粉丝馆",
+    "neighborhood": "Queens (Flushing-Willets Point)",
+    "address": "41-28 Main St, Flushing",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Dim Sum",
+    "michelin": null,
+    "website": null,
+    "google_types": [
+      "dim_sum_restaurant",
+      "cantonese_restaurant",
+      "chinese_restaurant"
+    ]
+  }
+]

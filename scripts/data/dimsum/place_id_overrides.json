@@ -1,0 +1,360 @@
+{
+  "_README": [
+    "Hand-pinned Google Places matches (ADR 0006). For this list they are written by",
+    "scripts/import_from_nyc_eats.py from NYC Eats' discovered places (ADR 0008), so a",
+    "step2 refresh looks each place up by id rather than searching its name.",
+    "Regenerated on every import: do not hand-edit; rule a row off with EXCLUDED_PLACE_IDS."
+  ],
+  "53": {
+    "place_id": "ChIJQ2rWiydZwokRKb1IcXrXZ-E",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing '53'."
+  },
+  "Asian Jewels": {
+    "place_id": "ChIJ2aw2iQ5gwokRDiwmsI9YhnE",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Asian Jewels'."
+  },
+  "Baodega 小杨生煎": {
+    "place_id": "ChIJyyYAdGhZwokRyaCxKMa04Rc",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Baodega 小杨生煎'."
+  },
+  "Bite & Sip": {
+    "place_id": "ChIJH-O55p1ZwokRVohwwF9inIk",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Bite & Sip'."
+  },
+  "Blue Blossom 青花": {
+    "place_id": "ChIJqUhk46pZwokRXc7fykQ9lGc",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Blue Blossom 青花'."
+  },
+  "Breeze": {
+    "place_id": "ChIJayMXxXBZwokRq41Uj462dS0",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Breeze'."
+  },
+  "Buddakan": {
+    "place_id": "ChIJCwZXPr9ZwokR5m9eTycIFk8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Buddakan'."
+  },
+  "CHELI FLUSHING": {
+    "place_id": "ChIJYVvVYJ5hwokR-KpQ6FHfdG4",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'CHELI FLUSHING'."
+  },
+  "CHELI MANHATTAN 浙里": {
+    "place_id": "ChIJn7k4jxlZwokRhDkNH9383-o",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'CHELI MANHATTAN 浙里'."
+  },
+  "DAO Dim Sum & Chinese Cuisine（Manhattan)": {
+    "place_id": "ChIJ5y21FQBZwokR1Jd7r6tL4Wk",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'DAO Dim Sum & Chinese Cuisine（Manhattan)'."
+  },
+  "Deluxe Green Bo": {
+    "place_id": "ChIJB9obBCdawokR_I47fRFPBhc",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Deluxe Green Bo'."
+  },
+  "Dim Sum Bloom Bayside": {
+    "place_id": "ChIJAZ0gmrqLwokRzlo8dYx28ko",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Dim Sum Bloom Bayside'."
+  },
+  "Dim Sum Bloom Manhattan 98st": {
+    "place_id": "ChIJA_lAtEX3wokRxOLSUI6Br-0",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Dim Sum Bloom Manhattan 98st'."
+  },
+  "Dim Sum Chelsea": {
+    "place_id": "ChIJdWZOjltZwokRGNmzUVbCLZg",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Dim Sum Chelsea'."
+  },
+  "Dim Sum Palace (Chinatown-Two Bridges)": {
+    "place_id": "ChIJm6U7h4VbwokRGhi7qBdh2Yg",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Dim Sum Palace'."
+  },
+  "Dim Sum Palace (Financial District-Battery Park City)": {
+    "place_id": "ChIJO4Rc0HZbwokRzNWaYptrYVw",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Dim Sum Palace'."
+  },
+  "Dim Sum Palace (Hell's Kitchen)": {
+    "place_id": "ChIJg5jn8FNYwokRwH-IWxB2gb8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Dim Sum Palace'."
+  },
+  "Dim Sum Palace (Long Island City-Hunters Point)": {
+    "place_id": "ChIJP0EuaQBZwokRwp_CTTmZqLc",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Dim Sum Palace'."
+  },
+  "Dim Sum Palace (Midtown South-Flatiron-Union Square)": {
+    "place_id": "ChIJc2a0FwtZwokREjQkmAKTQdY",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Dim Sum Palace'."
+  },
+  "Dim Sum Palace (Midtown-Times Square)": {
+    "place_id": "ChIJTyNpIfpYwokRcssjMXnap50",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Dim Sum Palace'."
+  },
+  "Dim Sum Sam (Financial District-Battery Park City)": {
+    "place_id": "ChIJ_9ONv2NbwokRbNckJQxh6p0",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Dim Sum Sam'."
+  },
+  "Dim Sum Sam (Midtown South-Flatiron-Union Square)": {
+    "place_id": "ChIJU6xu8H5ZwokRZGryaPME3TA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Dim Sum Sam'."
+  },
+  "Dim Sum Sam (Midtown-Times Square)": {
+    "place_id": "ChIJ4Tdm4l5ZwokRwxDIw60nbXE",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Dim Sum Sam'."
+  },
+  "Dim Sum Sam (Upper West Side (Central))": {
+    "place_id": "ChIJDfhAdn5ZwokRmVCWSbBuxRg",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Dim Sum Sam'."
+  },
+  "Dimsum Garden": {
+    "place_id": "ChIJGZw1biJZwokRDe756Z7uNhE",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Dimsum Garden'."
+  },
+  "Din's Kitchen": {
+    "place_id": "ChIJ-Re2SS1bwokRIxlWv4yIqQM",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Din's Kitchen'."
+  },
+  "Dong Lai Pavilion 東來閣": {
+    "place_id": "ChIJq9hpM-lZwokRLCabub9puj4",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Dong Lai Pavilion 東來閣'."
+  },
+  "East Wind Snack Shop": {
+    "place_id": "ChIJtVuOhx5bwokR14FF8JEG6j8",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'East Wind Snack Shop'."
+  },
+  "Easy Joy (Hot Pot, BBQ Skewers, Dim Sum) 意中人火锅烧烤点心": {
+    "place_id": "ChIJhRc3tYlZwokRbR4dwpc-0qI",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Easy Joy (Hot Pot, BBQ Skewers, Dim Sum) 意中人火锅烧烤点心'."
+  },
+  "Eaton Cafe": {
+    "place_id": "ChIJ3Si9bhZfwokRB31qARWnua8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Eaton Cafe'."
+  },
+  "Emperor Dumpling (293 7th Ave)": {
+    "place_id": "ChIJs7ZhWPtZwokRpLkvZ7otlwI",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Emperor Dumpling'."
+  },
+  "Emperor Dumpling (818-820 6th Ave)": {
+    "place_id": "ChIJSa42lf9ZwokRINYCJrd1XeU",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Emperor Dumpling'."
+  },
+  "Emperor Dumpling (East Harlem (South))": {
+    "place_id": "ChIJ2d7DMQBZwokRy1ZGZBSOy9A",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Emperor Dumpling'."
+  },
+  "Emperor Dumpling (Midtown-Times Square)": {
+    "place_id": "ChIJM9j-gVRYwokRYAgXthaEImg",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Emperor Dumpling'."
+  },
+  "Emperor Dumpling (Murray Hill-Kips Bay)": {
+    "place_id": "ChIJ0Zz-CmtZwokRvBvghTHjlsk",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Emperor Dumpling'."
+  },
+  "Evergreen On 38 - 绿杨村餐厅": {
+    "place_id": "ChIJqVQEsABZwokRe05WcVpIuFc",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Evergreen On 38 - 绿杨村餐厅'."
+  },
+  "Excellent Dumpling House": {
+    "place_id": "ChIJXYBsLLtZwokRyw6niVSWJvc",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Excellent Dumpling House'."
+  },
+  "Fish Village": {
+    "place_id": "ChIJ1XjTxKyKwokREUzYwej-QLM",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Fish Village'."
+  },
+  "GOLDEN WUISH (THE DUCKHOUSE)": {
+    "place_id": "ChIJWTpRmOFbwokRsLumvic0iY4",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'GOLDEN WUISH (THE DUCKHOUSE)'."
+  },
+  "Grandma's Home 外婆家": {
+    "place_id": "ChIJG6UKFLRZwokR0zfgsrYFJCA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Grandma's Home 外婆家'."
+  },
+  "Hey Yuet 喜粤": {
+    "place_id": "ChIJYcwEztJZwokRR-uTBjwHrSs",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Hey Yuet 喜粤'."
+  },
+  "Hi Sunny Restaurant Salad&Dimsum 花园轻食": {
+    "place_id": "ChIJDXAddMlZwokRzNN6hu7bENc",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Hi Sunny Restaurant Salad&Dimsum 花园轻食'."
+  },
+  "HUPO琥珀 | Best Szechuan Food in LIC": {
+    "place_id": "ChIJkzwxb_VZwokRCQbOg1hggOw",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'HUPO琥珀 | Best Szechuan Food in LIC'."
+  },
+  "Hutong New York": {
+    "place_id": "ChIJweMOgwxZwokRm_BlZ1YAiZc",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Hutong New York'."
+  },
+  "Joe’s Steam Rice Roll": {
+    "place_id": "ChIJW4wPyxFgwokRpnSXQ3iZDDw",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Joe’s Steam Rice Roll'."
+  },
+  "JoyFu Dim Sum 新百福": {
+    "place_id": "ChIJFZq8R6xbwokRsYVBY_L3g4Q",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'JoyFu Dim Sum 新百福'."
+  },
+  "Kungfu Kitchen - Times Square": {
+    "place_id": "ChIJ2_UcxqxZwokRf5dbeh2oSe8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Kungfu Kitchen - Times Square'."
+  },
+  "Lady Chow Kitchen": {
+    "place_id": "ChIJTaspD4pZwokR7j1duSP59gY",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Lady Chow Kitchen'."
+  },
+  "Lao Ke Le Shanghai Cuisine Restaurant - Soup Dumplings Dim Sum Wonton": {
+    "place_id": "ChIJZwX3DNthwokRizCzfKQyhw4",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Lao Ke Le Shanghai Cuisine Restaurant - Soup Dumplings Dim Sum Wonton'."
+  },
+  "LAO YU YUAN DUMPLING HOUSE": {
+    "place_id": "ChIJqyDf1WVhwokR1QIaMopcBag",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'LAO YU YUAN DUMPLING HOUSE'."
+  },
+  "Mr Wu Dim Sum & Tea (Union Square)": {
+    "place_id": "ChIJU7BSOFlZwokRCbBBNcv3tqY",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Mr Wu Dim Sum & Tea (Union Square)'."
+  },
+  "Mr Wu Dim Sum (Times Square)": {
+    "place_id": "ChIJN35fHtNZwokRPrTuS-W69iU",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Mr Wu Dim Sum (Times Square)'."
+  },
+  "MáLà Project Bryant Park": {
+    "place_id": "ChIJuyQyqf9YwokRSlObfXst7sQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'MáLà Project Bryant Park'."
+  },
+  "MáLà Project Greenpoint": {
+    "place_id": "ChIJlc0Qm1xZwokRREsqzm8pGg0",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'MáLà Project Greenpoint'."
+  },
+  "MáLà Project Midtown East": {
+    "place_id": "ChIJc4JAM8hZwokRMyWkNxrTDN8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'MáLà Project Midtown East'."
+  },
+  "Nom Wah Tea Parlor": {
+    "place_id": "ChIJqwvF8CZawokRwi6ijQhRGD0",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Nom Wah Tea Parlor'."
+  },
+  "O Ramen & Dim Sum M Yuki Sushi": {
+    "place_id": "ChIJcyP529hZwokR30axJSxdIZ8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'O Ramen & Dim Sum M Yuki Sushi'."
+  },
+  "Oh Dumplings": {
+    "place_id": "ChIJd0O2A6lbwokRSTYzS3p_bkY",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Oh Dumplings'."
+  },
+  "Ollie's Chinese Noodle Shop & Grille (成都印象)": {
+    "place_id": "ChIJZ09rriX2wokRT1wN_QfWXuk",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Ollie's Chinese Noodle Shop & Grille (成都印象)'."
+  },
+  "Ollie’s To Go: Upper East Side": {
+    "place_id": "ChIJFRm_st5ZwokR8Qu2MRuky0M",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Ollie’s To Go: Upper East Side'."
+  },
+  "Ollie’s To Go: Upper West Side": {
+    "place_id": "ChIJpw8VhYZYwokRAqf_-P2PXvU",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Ollie’s To Go: Upper West Side'."
+  },
+  "P.F. Chang's": {
+    "place_id": "ChIJo38KVJhZwokRE2rgx66zurQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'P.F. Chang's'."
+  },
+  "Palm Street": {
+    "place_id": "ChIJqzcAQwBbwokRk1OLl0dxvyU",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Palm Street'."
+  },
+  "Petite Dumpling": {
+    "place_id": "ChIJ4-IVVENbwokRCB-6SOq3hvE",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Petite Dumpling'."
+  },
+  "Ping": {
+    "place_id": "ChIJA6Cf7iZawokRhqozCeR3RmI",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Ping'."
+  },
+  "RedFarm (Upper West Side (Central))": {
+    "place_id": "ChIJ50n4UohYwokRLrnKpXxjuFE",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'RedFarm'."
+  },
+  "RedFarm (West Village)": {
+    "place_id": "ChIJx3LV_bWAj4ARlW17cSsmwp4",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'RedFarm'."
+  },
+  "Ren 稔": {
+    "place_id": "ChIJc-xFUwBZwokRrUF1SuR-LRQ",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Ren 稔'."
+  },
+  "Shanghai You Garden": {
+    "place_id": "ChIJH8LwGw5gwokRk9ncph3wEUI",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Shanghai You Garden'."
+  },
+  "Simply Noodles & Dim Sum Bryant Park": {
+    "place_id": "ChIJJ2sSmJZZwokRJVb7pRLEQOw",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Simply Noodles & Dim Sum Bryant Park'."
+  },
+  "Steam": {
+    "place_id": "ChIJJYRLYrtZwokRuRmuvnMPaYE",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Steam'."
+  },
+  "Steam Box Rice Roll": {
+    "place_id": "ChIJJ8ze7_xFwokRqJWfQ4-f4aY",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Steam Box Rice Roll'."
+  },
+  "SupperBowl X Dim Sum Bloom": {
+    "place_id": "ChIJ4R0_LUJZwokREEU987t3RXQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'SupperBowl X Dim Sum Bloom'."
+  },
+  "Supreme Restaurant": {
+    "place_id": "ChIJHT2IhidawokR29hLR-IQb8k",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Supreme Restaurant'."
+  },
+  "Sushi Teriyaki Shogun": {
+    "place_id": "ChIJLSnLWVZfwokRQKYuy-5_gVM",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Sushi Teriyaki Shogun'."
+  },
+  "Sushi Yoshi": {
+    "place_id": "ChIJ_ZW1-VNZwokRHsc0ZNL_D8k",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Sushi Yoshi'."
+  },
+  "Tang By Mr Sun 唐": {
+    "place_id": "ChIJBbw5N5lZwokRNPlNOvCQFaw",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Tang By Mr Sun 唐'."
+  },
+  "The Original Buddha Bodai Kosher Vegetarian Restaurant 佛菩提": {
+    "place_id": "ChIJw3YulCZawokRGh4ZyOycnic",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'The Original Buddha Bodai Kosher Vegetarian Restaurant 佛菩提'."
+  },
+  "Tipsy Shanghai 蘇杭餐厅": {
+    "place_id": "ChIJ7UNgV8tZwokRM1hF8E977xA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Tipsy Shanghai 蘇杭餐厅'."
+  },
+  "Tri Dim Shanghai West [UWS] Restaurant and Bar 鼎豐": {
+    "place_id": "ChIJW4bcFvNZwokRK3DMQUgnm-c",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Tri Dim Shanghai West [UWS] Restaurant and Bar 鼎豐'."
+  },
+  "Ugly Dumpling": {
+    "place_id": "ChIJm-uESOyNwokRIqEWshau1do",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Ugly Dumpling'."
+  },
+  "uluh": {
+    "place_id": "ChIJ0SLgu3ZZwokRI7lEBkiDtJE",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'uluh'."
+  },
+  "Uncle Lou": {
+    "place_id": "ChIJSRT5b9ZbwokRYilWRG4jYaY",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Uncle Lou'."
+  },
+  "Upon The Palace": {
+    "place_id": "ChIJkwgJJKNbwokRUsRbctOaqhg",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Upon The Palace'."
+  },
+  "W4 Noodle house": {
+    "place_id": "ChIJJWyeYZFZwokR5WKCISe7MVE",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'W4 Noodle house'."
+  },
+  "Wei’s - Fort Greene": {
+    "place_id": "ChIJ-xGvV_xbwokRgHfFrsrjNPc",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Wei’s - Fort Greene'."
+  },
+  "Yeh’s Bao": {
+    "place_id": "ChIJPwLeYgBbwokRu5nXLxOj3XY",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Yeh’s Bao'."
+  },
+  "Yozi 游子老鸭粉丝馆": {
+    "place_id": "ChIJMcjdDxJgwokRLizZIDSUPAc",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Yozi 游子老鸭粉丝馆'."
+  }
+}

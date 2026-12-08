@@ -1,0 +1,1113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Home-screen app: the manifest, plus the icon iOS uses for Add to Home Screen. -->
+<link rel="manifest" href="../app.webmanifest">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Rankings">
+<meta name="theme-color" content="#F7F3EC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1a1612" media="(prefers-color-scheme: dark)">
+<title>The Bagel Report</title>
+<script src="../family.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js">
+</script>
+<style>
+:root {
+  /* Light mode (default) */
+  --bg: #F7F3EC;
+  --bg-secondary: #EFEAE0;
+  --text: #1a1612;
+  --text-secondary: #514d47;
+  --text-dim: #87837c;
+  --border: #D9D3C7;
+  --border-strong: #B8B0A2;
+  --accent-primary: #B04A2C;
+  --accent-secondary: #D88A4A;
+  --accent-positive: #5C7A50;
+  --accent-orange: #E89020;
+  --card-bg: #FFFCF6;
+  --hover-bg: rgba(176, 74, 44, 0.06);
+
+  /* Charts */
+  --chart-grid: rgba(26, 22, 18, 0.08);
+  --chart-text: #514d47;
+}
+
+html.dark-mode {
+  --bg: #15110d;
+  --bg-secondary: #1f1a14;
+  --text: #F7F3EC;
+  --text-secondary: #CFC9BF;
+  --text-dim: #8a8580;
+  --border: #3a342c;
+  --border-strong: #524a3f;
+  --accent-primary: #F08760;
+  --accent-secondary: #E8A968;
+  --accent-positive: #A8C58D;
+  --accent-orange: #FFB84D;
+  --card-bg: #28221b;
+  --hover-bg: rgba(240, 135, 96, 0.10);
+  --chart-grid: rgba(247, 243, 236, 0.08);
+  --chart-text: #CFC9BF;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica Neue, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  min-height: 100vh;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.masthead {
+  text-align: center;
+  padding: 40px 20px 20px;
+  border-bottom: 2px solid var(--border);
+  margin-bottom: 40px;
+}
+
+.masthead-title {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 3.2rem;
+  font-style: italic;
+  font-weight: normal;
+  margin: 0 0 8px;
+  letter-spacing: -0.02em;
+  color: var(--text);
+}
+
+.masthead-meta {
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  margin-bottom: 20px;
+}
+
+.theme-toggle {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 1000;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  width: 44px;
+  height: 44px;
+  border-radius: 22px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  transition: all 0.3s ease;
+}
+
+.theme-toggle:hover {
+  background: var(--bg-secondary);
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px 40px;
+}
+
+.section-label {
+  font-size: 0.65rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  margin: 40px 0 20px;
+  display: block;
+}
+
+.stats-bar {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 24px;
+  margin-bottom: 40px;
+  padding: 0;
+}
+
+.stat-card {
+  background: var(--card-bg);
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 2px;
+}
+
+.stat-value {
+  font-size: 2.4rem;
+  font-weight: 600;
+  color: var(--accent-primary);
+  margin: 0 0 8px;
+  line-height: 1;
+}
+
+.stat-label {
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+.filters-section {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  padding: 24px;
+  margin-bottom: 40px;
+  border-radius: 2px;
+}
+
+.filters-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 16px;
+}
+
+.filter-group[hidden] { display: none; }
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  /* A <select> is as wide as its longest <option> unless told otherwise, and
+     "Brooklyn (Bath Beach)" is wider than a phone. Without this the grid track
+     stretches to fit it and drags the whole page into horizontal scroll. */
+  min-width: 0;
+}
+
+.filter-group label {
+  font-size: 0.65rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  margin-bottom: 6px;
+  display: block;
+}
+
+.filter-group select,
+.filter-group input {
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  font-size: 0.85rem;
+  border-radius: 2px;
+  transition: border-color 0.2s ease;
+  font-family: inherit;
+  width: 100%;
+  min-width: 0;
+}
+
+.filter-group select:focus,
+.filter-group input:focus {
+  outline: none;
+  border-color: var(--accent-primary);
+  background: var(--bg-secondary);
+}
+
+.legend {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  margin: 30px 0;
+  flex-wrap: wrap;
+  padding: 20px 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+.legend-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.chart-container {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  padding: 24px;
+  margin: 40px 0;
+  border-radius: 2px;
+  position: relative;
+  height: 500px;
+}
+
+.table-section {
+  margin: 40px 0;
+}
+
+.table-container {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  overflow-x: auto;
+  border-radius: 2px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.8rem;
+}
+
+thead {
+  background: var(--bg-secondary);
+  border-bottom: 2px solid var(--border-strong);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+th {
+  padding: 12px 10px;
+  text-align: left;
+  cursor: pointer;
+  user-select: none;
+  white-space: nowrap;
+  font-weight: 600;
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text);
+  transition: background-color 0.2s ease;
+}
+
+th:hover {
+  background: var(--border);
+  color: var(--accent-primary);
+}
+
+th.sorted-asc::after {
+  content: ' ↑';
+  color: var(--accent-primary);
+}
+
+th.sorted-desc::after {
+  content: ' ↓';
+  color: var(--accent-primary);
+}
+
+td {
+  padding: 12px 10px;
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+  color: var(--text);
+}
+
+tbody tr {
+  transition: background-color 0.15s ease;
+}
+
+tbody tr:hover {
+  background: var(--hover-bg);
+}
+
+.src-badge {
+  display: inline-block;
+  padding: 3px 7px;
+  border-radius: 2px;
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.src-3 {
+  background: var(--accent-primary);
+  color: white;
+}
+
+.src-2 {
+  background: var(--accent-primary);
+  color: white;
+  opacity: 0.7;
+}
+
+.src-1 {
+  background: var(--border);
+  color: var(--text);
+  opacity: 0.6;
+}
+
+.visited-badge {
+  background: var(--accent-primary);
+  color: white;
+  padding: 2px 6px;
+  border-radius: 2px;
+  font-size: 0.65rem;
+  font-weight: 600;
+  margin-left: 4px;
+  letter-spacing: 0.05em;
+}
+
+.friend-badge {
+  background: var(--accent-orange);
+  color: var(--text);
+  padding: 2px 6px;
+  border-radius: 2px;
+  font-size: 0.65rem;
+  font-weight: 600;
+  margin-left: 4px;
+  letter-spacing: 0.05em;
+}
+
+.spec-badge {
+  display: inline-block;
+  padding: 2px 6px;
+  border-radius: 2px;
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  margin-right: 4px;
+}
+
+.spec-aw {
+  background: #B04A2C;
+  color: #FFFCF6;
+}
+
+.spec-a {
+  background: #D88A4A;
+  color: #FFFCF6;
+}
+
+.spec-w {
+  background: var(--bg-secondary);
+  color: var(--accent-primary);
+  border: 1px solid var(--accent-primary);
+}
+
+.closed-badge {
+  background: var(--text-dim);
+  color: var(--card-bg);
+  padding: 2px 6px;
+  border-radius: 2px;
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  margin-left: 4px;
+}
+
+.row-closed { opacity: 0.45; }
+
+/* Temporarily dark is not the same as gone — distinct badge, and the row is
+   only half-dimmed because the restaurant may well reopen. */
+.temp-badge {
+  background: var(--accent-secondary);
+  color: var(--card-bg);
+  padding: 2px 6px;
+  border-radius: 2px;
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  margin-left: 4px;
+}
+
+.row-temp-closed { opacity: 0.7; }
+
+/* Badges from the owner's other sites (../family.js): NYC Eats score, award, Deal. */
+.family { margin-top: 4px; font-size: 0.75rem; color: var(--text-secondary); }
+.family a { color: var(--accent-primary); }
+.place-note { margin: 0 0 12px; font-size: 0.85rem; color: var(--text-secondary); }
+.place-note a { color: var(--accent-primary); }
+
+/* A Rating source withheld from the blend because its Google Places match
+   describes a different business. The badge carries the reason, because a
+   missing rating and a rejected one look identical otherwise. */
+.excluded-badge {
+  background: var(--bg-secondary);
+  color: var(--accent-orange);
+  border: 1px dashed var(--accent-orange);
+  padding: 2px 6px;
+  border-radius: 2px;
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  margin-left: 4px;
+  cursor: help;
+}
+
+/* No trusted Rating source left at all — rankable on nothing, so it is not
+   ranked. Shown rather than hidden, so the gap is visible and fixable. */
+.unrated-badge {
+  background: var(--text-dim);
+  color: var(--card-bg);
+  padding: 2px 6px;
+  border-radius: 2px;
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  margin-left: 4px;
+  cursor: help;
+}
+
+.row-unrated { opacity: 0.6; }
+
+/* A closure asserted by hand rather than derived from Google. */
+.closed-badge[data-source="manual"] { outline: 1px dashed var(--text-dim); }
+
+.format-badge {
+  background: var(--bg-secondary);
+  color: var(--accent-secondary);
+  border: 1px solid var(--accent-secondary);
+  padding: 2px 6px;
+  border-radius: 2px;
+  font-size: 0.58rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  margin-left: 4px;
+  text-transform: uppercase;
+}
+
+.walk-close {
+  color: var(--accent-positive);
+  font-weight: 600;
+}
+
+.walk-mid {
+  color: var(--text);
+}
+
+.walk-far {
+  color: var(--text-dim);
+}
+
+.stat-note {
+  margin-top: 6px;
+  font-size: 0.6rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+}
+
+.empty-row td {
+  padding: 36px 20px;
+  text-align: center;
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+
+.chart-fallback {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  text-align: center;
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+}
+
+#data-table th:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: -2px;
+}
+
+@media (max-width: 768px) {
+  .masthead-title {
+    font-size: 2rem;
+  }
+
+  .stats-bar {
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+
+  .filters-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .chart-container {
+    height: 350px;
+  }
+
+  .legend {
+    gap: 12px;
+    font-size: 0.7rem;
+  }
+
+  table {
+    font-size: 0.75rem;
+  }
+
+  th, td {
+    padding: 8px 6px;
+  }
+
+  .theme-toggle {
+    top: 10px;
+    right: 10px;
+    width: 40px;
+    height: 40px;
+    border-radius: 20px;
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .stats-bar {
+    grid-template-columns: 1fr;
+  }
+
+  .legend {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .masthead {
+    padding: 30px 15px 15px;
+    margin-bottom: 20px;
+  }
+
+  .container {
+    padding: 0 15px 30px;
+  }
+}
+</style>
+</head>
+<body>
+
+<button class="theme-toggle" id="theme-toggle" title="Toggle dark mode">🌙</button>
+
+<div class="masthead">
+  <a href="../" style="position:absolute; top:20px; left:20px; font-size:0.7rem; letter-spacing:0.12em; text-transform:uppercase; color:var(--text-secondary); text-decoration:none;">← All cuisines</a>
+  <h1 class="masthead-title">The Bagel Report</h1>
+  <div class="masthead-meta">NYC Bagel • Google ratings from NYC Eats' discovery • December 2026</div>
+</div>
+
+<div class="container">
+
+<span class="section-label">The Leaderboard</span>
+<div class="stats-bar">
+  <div class="stat-card"><div class="stat-value" id="stat-count">0</div><div class="stat-label">Restaurants</div></div>
+  <div class="stat-card"><div class="stat-value" id="stat-avg-rating">0.00</div><div class="stat-label">Avg Composite</div><div class="stat-note" id="stat-rating-note"></div></div>
+  <div class="stat-card"><div class="stat-value" id="stat-avg-price">$0</div><div class="stat-label">Avg Price</div></div>
+  <div class="stat-card"><div class="stat-value" id="stat-best-value">-</div><div class="stat-label">Best Value</div></div>
+</div>
+
+<span class="section-label">Filters</span>
+<div class="filters-section">
+  <div class="filters-grid">
+    <div class="filter-group"><label>Borough</label><select id="f-borough"><option value="">All</option></select></div>
+    <div class="filter-group"><label>Neighborhood</label><select id="f-neighborhood"><option value="">All</option></select></div>
+    <div class="filter-group" hidden><label>Min Price ($pp)</label><input type="number" id="f-price-min" placeholder="0" min="0"></div>
+    <div class="filter-group" hidden><label>Max Price ($pp)</label><input type="number" id="f-price-max" placeholder="any" min="0"></div>
+    <div class="filter-group"><label>Price Level</label><select id="f-price-level"><option value="">All</option><option value="$">$</option><option value="$$">$$</option><option value="$$$">$$$</option><option value="$$$$">$$$$</option></select></div>
+    <div class="filter-group"><label>Min Sources</label><select id="f-sources"><option value="1">1+</option><option value="0">Incl. unrated</option><option value="2">2+</option><option value="3">3</option></select></div>
+    <div class="filter-group"><label>Visited</label><select id="f-visited"><option value="">All</option><option value="yes">Visited Only</option><option value="no">Not Visited</option></select></div>
+    <div class="filter-group"><label>Min Rating %ile</label><input type="number" id="f-pctl-min" placeholder="0" min="0" max="100"></div>
+    <div class="filter-group"><label>Min Composite</label><input type="number" id="f-rating-min" placeholder="0" min="0" max="5" step="0.1"></div>
+    <div class="filter-group" hidden><label>Max Walk to 456</label><input type="number" id="f-walk-max" placeholder="any" min="0"></div>
+    <div class="filter-group" hidden><label>Subtype</label><select id="f-subtype"><option value="">All</option></select></div>
+    <div class="filter-group"><label>Michelin</label><select id="f-michelin"><option value="">All</option><option value="any">Any (incl. Bib)</option><option value="bib-gourmand">Bib Gourmand+</option><option value="1-star">1 Star+</option></select></div>
+    <div class="filter-group" hidden><label>Vintage</label><select id="f-vintage"><option value="">All</option><option value="institution">Institution (20+)</option><option value="established">Established (5-20)</option><option value="recent">Recent (&lt;5)</option><option value="new">New (2024-26)</option></select></div>
+    <div class="filter-group"><label>Hide closed</label><select id="f-closed"><option value="yes">Yes</option><option value="">Show all</option></select></div>
+  </div>
+</div>
+
+<div class="legend">
+  <div class="legend-item"><div class="legend-dot" style="background:var(--accent-primary)"></div>3 sources</div>
+  <div class="legend-item"><div class="legend-dot" style="background:var(--accent-secondary)"></div>2 sources</div>
+  <div class="legend-item"><div class="legend-dot" style="background:var(--text-dim)"></div>1 source</div>
+  <div class="legend-item"><span class="excluded-badge">G EXCLUDED</span>Google match could not be verified — rating withheld</div>
+  <div class="legend-item"><span class="unrated-badge">UNRATED</span>No trusted rating source — not ranked</div>
+  <div class="legend-item"><div class="legend-dot" style="background:var(--accent-positive); border: 2px solid var(--accent-positive);"></div>Visited</div>
+  <div class="legend-item"><span class="spec-badge spec-aw">★</span>1-Star+</div>
+  <div class="legend-item"><span class="spec-badge spec-a">BIB</span>Bib Gourmand</div>
+  <div class="legend-item"><span class="spec-badge spec-w">REC</span>Michelin Recommended</div>
+</div>
+
+<span class="section-label">Price vs Rating</span>
+<div class="chart-container">
+  <canvas id="chart"></canvas>
+</div>
+
+<span class="section-label">All Restaurants</span>
+<p class="place-note" id="place-note" hidden>Showing the one restaurant you followed a link to. <a href="#">Show all restaurants</a></p>
+<div class="table-section">
+  <div class="table-container">
+    <table id="data-table">
+      <thead>
+        <tr>
+          <th data-col="name">Restaurant</th>
+          <th data-col="_hood">Neighborhood</th>
+          <th data-col="min_price">Price</th>
+          <th data-col="composite_rating">Composite</th>
+          <th data-col="google_wilson">Google</th>
+          <th data-col="yelp_wilson">Yelp</th>
+          <th data-col="infatuation_5">Infat.</th>
+          <th data-col="n_sources">Src</th>
+          <th data-col="value_score">Value</th>
+          <th data-col="rating_percentile">R.Pctl</th>
+          <th data-col="subway_walk_min">4/5/6</th>
+          <th data-col="subtype">Subtype</th>
+          <th data-col="michelin">Michelin</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+</div>
+
+</div>
+
+<script>
+
+let ALL_DATA = [];
+// A Google place_id from a #place= link on another of the owner's sites (../family.js).
+// While set, the table shows that one restaurant and nothing else.
+let PLACE = null;
+// What the owner's other sites say about each restaurant (nyc-deals' links.json), or null.
+let FAMILY = null;
+
+let filtered = [...ALL_DATA];
+let sortCol = 'composite_rating';
+let sortAsc = false;
+let chart;
+
+// Mirrors display() in scripts/shared/geo.py — keep the two in step.
+// Neighborhood is derived from the restaurant's coordinates via NYC NTA
+// boundaries. A restaurant we could not place (outside NYC, or not found on
+// Google) still shows its hand-typed label, but marked: that label was wrong
+// often enough that it must never read as verified.
+const UNVERIFIED_SUFFIX = ' (unverified)';
+
+function hoodLabel(r) {
+  if (r.borough && r.nta_name) return `${r.borough} (${r.nta_name})`;
+  if (r.neighborhood_raw) return r.neighborhood_raw + UNVERIFIED_SUFFIX;
+  return '';
+}
+
+function cssVar(name) {
+  return getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+}
+
+function getColor(r) {
+  if (r.visited) return cssVar('--accent-positive');
+  if (r.n_sources >= 3) return cssVar('--accent-primary');
+  if (r.n_sources >= 2) return cssVar('--accent-secondary');
+  return cssVar('--text-dim');
+}
+
+// Boroughs come from the data now rather than a hardcoded list, so the filter
+// can't drift from what the dataset actually contains.
+function populateBoroughs() {
+  const sel = document.getElementById('f-borough');
+  const boroughs = [...new Set(ALL_DATA.map(r => r.borough).filter(Boolean))].sort();
+  boroughs.forEach(b => { const o = document.createElement('option'); o.value = b; o.textContent = b; sel.appendChild(o); });
+}
+
+function populateNeighborhoods() {
+  const sel = document.getElementById('f-neighborhood');
+  const hoods = [...new Set(ALL_DATA.map(r => r._hood).filter(Boolean))].sort();
+  hoods.forEach(h => { const o = document.createElement('option'); o.value = h; o.textContent = h; sel.appendChild(o); });
+  const ssel = document.getElementById('f-subtype');
+  const subs = [...new Set(ALL_DATA.map(r => r.subtype).filter(Boolean))].sort();
+  subs.forEach(s => { const o = document.createElement('option'); o.value = s; o.textContent = s; ssel.appendChild(o); });
+}
+
+const MICH_ORDER = {'none':0,'recommended':1,'bib-gourmand':2,'1-star':3,'2-star':4,'3-star':5};
+
+// An empty box means "no bound"; a typed 0 means zero. Reading these with
+// `|| 0` / `|| 9999` made a Max Price of 0 mean "no maximum", so typing it
+// widened the results instead of emptying them.
+function priceBound(id) {
+  const raw = document.getElementById(id).value.trim();
+  if (raw === '') return null;
+  const n = parseFloat(raw);
+  return Number.isFinite(n) ? n : null;
+}
+
+function applyFilters() {
+  const borough = document.getElementById('f-borough').value;
+  const hood = document.getElementById('f-neighborhood').value;
+  const pMin = priceBound('f-price-min');
+  const pMax = priceBound('f-price-max');
+  const priceLevel = document.getElementById('f-price-level').value;
+  const rawMinSrc = parseInt(document.getElementById('f-sources').value);
+  const minSrc = isNaN(rawMinSrc) ? 1 : rawMinSrc;
+  const visited = document.getElementById('f-visited').value;
+  const pctlMin = parseFloat(document.getElementById('f-pctl-min').value) || 0;
+  const ratingMin = parseFloat(document.getElementById('f-rating-min').value) || 0;
+  const walkMax = parseFloat(document.getElementById('f-walk-max').value);
+  const subtype = document.getElementById('f-subtype').value;
+  const michelin = document.getElementById('f-michelin').value;
+  const vintage = document.getElementById('f-vintage').value;
+  const hideClosed = document.getElementById('f-closed').value === 'yes';
+
+  filtered = ALL_DATA.filter(r => {
+    if (PLACE) return r.place_id === PLACE;
+    if (hideClosed && r.closed) return false;
+    if (borough && r.borough !== borough) return false;
+    if (hood && r._hood !== hood) return false;
+    // An unknown price is not a free one. A row with no price cannot be shown
+    // to sit inside a price range, so a bound excludes it — the same rule the
+    // walk-time filter below already applies to an unknown walk time.
+    if (pMin != null || pMax != null) {
+      if (r.min_price == null) return false;
+      if (pMin != null && r.min_price < pMin) return false;
+      if (pMax != null && r.min_price > pMax) return false;
+    }
+    if (priceLevel && r.price_level !== priceLevel) return false;
+    if ((r.n_sources || 0) < minSrc) return false;
+    if (visited === 'yes' && !r.visited) return false;
+    if (visited === 'no' && r.visited) return false;
+    if ((r.rating_percentile || 0) < pctlMin) return false;
+    if ((r.composite_rating || 0) < ratingMin) return false;
+    if (!isNaN(walkMax) && (r.subway_walk_min == null || r.subway_walk_min > walkMax)) return false;
+    if (subtype && r.subtype !== subtype) return false;
+    if (michelin) {
+      const have = MICH_ORDER[r.michelin] || 0;
+      if (michelin === 'any' && have < MICH_ORDER['recommended']) return false;
+      if (michelin === 'bib-gourmand' && have < MICH_ORDER['bib-gourmand']) return false;
+      if (michelin === '1-star' && have < MICH_ORDER['1-star']) return false;
+    }
+    if (vintage && r.vintage !== vintage) return false;
+    return true;
+  });
+
+  updateStats();
+  // The table is the report; the chart is decoration. Render the table first so
+  // a chart failure cannot take the restaurant list down with it.
+  updateTable();
+  updateChart();
+}
+
+function updateStats() {
+  document.getElementById('stat-count').textContent = filtered.length;
+  if (filtered.length === 0) {
+    document.getElementById('stat-avg-rating').textContent = '-';
+    document.getElementById('stat-avg-price').textContent = '-';
+    document.getElementById('stat-best-value').textContent = '-';
+    setRatingNote(0, 0);
+    return;
+  }
+  const rated = filtered.filter(r => r.composite_rating != null);
+  const avgR = rated.length
+    ? rated.reduce((s,r) => s + r.composite_rating, 0) / rated.length
+    : null;
+  const withPrice = filtered.filter(r => r.min_price != null);
+  const avgP = withPrice.length ? withPrice.reduce((s,r) => s + r.min_price, 0) / withPrice.length : null;
+  // Value score rewards cheap, so a single unverified rating can top the list
+  // on one source alone. Require corroboration; fall back to the whole set
+  // only if the filters leave nothing corroborated.
+  // A row with no trusted rating has no value score either (ADR 0007), and a
+  // missing price leaves it unscored too. Neither is a candidate: reduce over
+  // rows that were actually measured, and say so when there are none.
+  const eligible = filtered.filter(r => r.composite_rating != null && r.value_score != null);
+  const corroborated = eligible.filter(r => (r.n_sources||0) >= 2);
+  const pool = corroborated.length ? corroborated : eligible;
+  const best = pool.length ? pool.reduce((a,b) => b.value_score > a.value_score ? b : a) : null;
+  document.getElementById('stat-avg-rating').textContent = avgR == null ? '-' : avgR.toFixed(2);
+  // No known price is not an average of zero.
+  document.getElementById('stat-avg-price').textContent = avgP == null ? '-' : '$' + Math.round(avgP);
+  // The count includes rows whose rating was withheld (ADR 0007); this average
+  // cannot. Say which of the two numbers it is over.
+  setRatingNote(rated.length, filtered.length);
+  document.getElementById('stat-best-value').textContent = best ? best.name : '-';
+}
+
+function setRatingNote(ratedCount, total) {
+  const note = document.getElementById('stat-rating-note');
+  if (!note) return;
+  note.textContent = (total && ratedCount !== total) ? `over ${ratedCount} of ${total} rated` : '';
+}
+
+function priceJitter(r) {
+  // Spread tier-bucketed prices visually using a deterministic offset per restaurant.
+  // Width scales with the tier so $130 places jitter wider than $18 places.
+  if (!r.min_price) return 0;
+  let h = 0;
+  for (const ch of (r.name || '')) h = (h * 31 + ch.charCodeAt(0)) | 0;
+  const width = Math.max(3, r.min_price * 0.08);
+  return r.min_price + ((h % 1000) / 999 - 0.5) * 2 * width;
+}
+
+// Chart.js comes from a CDN. When it does not arrive — offline, a blocked
+// domain, a script blocker, a corporate proxy — `new Chart(...)` throws, and
+// that exception used to abort applyFilters() before updateTable() ran: the
+// page rendered its stat cards above a permanently empty restaurant list, a
+// dependency failure wearing the costume of an empty filter.
+function updateChart() {
+  if (typeof Chart === 'undefined') { chartUnavailable(); return; }
+  try {
+    drawChart();
+  } catch (err) {
+    console.error('Chart render failed:', err);
+    chartUnavailable();
+  }
+}
+
+function chartUnavailable() {
+  const box = document.querySelector('.chart-container');
+  if (!box || box.dataset.unavailable) return;
+  box.dataset.unavailable = '1';
+  box.innerHTML = '<p class="chart-fallback">Price vs rating chart unavailable — it needs Chart.js, which did not load. Every restaurant is still listed below.</p>';
+}
+
+function drawChart() {
+  const accentPos = cssVar('--accent-positive');
+  const cardBg = cssVar('--card-bg');
+  const plotted = filtered.filter(r => r.composite_rating != null);
+  const datasets = [{
+    data: plotted.map(r => ({
+      x: priceJitter(r),
+      y: r.composite_rating,
+      r: Math.max(4, Math.min(25, Math.sqrt(r.review_count || 50) * 1.5)),
+      label: r.name,
+      restaurant: r
+    })),
+    backgroundColor: plotted.map(r => getColor(r)),
+    borderColor: plotted.map(r => r.visited ? accentPos : cardBg),
+    borderWidth: plotted.map(r => r.visited ? 2.5 : 1),
+  }];
+
+  const gridColor = cssVar('--chart-grid');
+  const textColor = cssVar('--chart-text');
+
+  if (chart) {
+    chart.data.datasets = datasets;
+    chart.options.scales.x.grid.color = gridColor;
+    chart.options.scales.x.ticks.color = textColor;
+    chart.options.scales.x.title.color = textColor;
+    chart.options.scales.y.grid.color = gridColor;
+    chart.options.scales.y.ticks.color = textColor;
+    chart.options.scales.y.title.color = textColor;
+    chart.update();
+  } else {
+    chart = new Chart(document.getElementById('chart'), {
+      type: 'bubble',
+      data: { datasets },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: { display: false },
+          tooltip: {
+            callbacks: {
+              label: ctx => {
+                const r = ctx.raw.restaurant;
+                return [
+                  r.name,
+                  `Composite: ${(r.composite_rating||0).toFixed(2)} | Price: $${r.min_price||'?'}`,
+                  `Sources: ${r.sources} | Value Pctl: ${(r.value_percentile||0).toFixed(0)}%`
+                ];
+              }
+            }
+          }
+        },
+        scales: {
+          x: { title: { display: true, text: 'Price ($)', color: textColor }, grid: { color: gridColor }, ticks: { color: textColor } },
+          y: { title: { display: true, text: 'Composite Rating', color: textColor }, grid: { color: gridColor }, ticks: { color: textColor }, min: 3.0, max: 5.0 }
+        }
+      }
+    });
+  }
+}
+
+// An untrusted Places match's rating belongs to another business, so the
+// pipeline withholds it (ADR 0007). Say so on the row: an unexplained gap
+// between the Google column and the composite reads as a bug.
+function exclusionTags(r) {
+  const ex = r.excluded_sources || [];
+  let tags = ex.map(e => {
+    const code = (e.source || '?')[0].toUpperCase();
+    return ` <span class="excluded-badge" title="${escAttr(e.detail || '')}">${code} EXCLUDED</span>`;
+  }).join('');
+  if (r.composite_rating == null) {
+    const why = ex.length
+      ? ex.map(e => e.detail).join('; ')
+      : 'No rating source covers this restaurant.';
+    tags += ` <span class="unrated-badge" title="${escAttr('Not ranked \u2014 no trusted rating source. ' + why)}">UNRATED</span>`;
+  }
+  return tags;
+}
+
+// The owner's other sites on this row (NYC Eats score, award, Deal), joined by
+// place_id, which is published only for a trusted Google match. Every label and
+// URL is escaped: this table is built as an HTML string.
+function familyLinks(r) {
+  const F = globalThis.Family;
+  if (!FAMILY || !F || !r.place_id) return '';
+  const badges = F.badgesFor(FAMILY, r.place_id, ['bagels']);
+  if (!badges.length) return '';
+  return '<div class="family">' + badges.map(b =>
+    `<a href="${escAttr(b.url)}" title="${escAttr(b.site)}">${escAttr(b.label)}</a>`).join(' · ') + '</div>';
+}
+
+function escAttr(s) {
+  return String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+}
+
+function updateTable() {
+  const sorted = [...filtered].sort((a,b) => {
+    let av = a[sortCol], bv = b[sortCol];
+    if (av == null) av = sortAsc ? Infinity : -Infinity;
+    if (bv == null) bv = sortAsc ? Infinity : -Infinity;
+    if (typeof av === 'string') return sortAsc ? av.localeCompare(bv) : bv.localeCompare(av);
+    return sortAsc ? av - bv : bv - av;
+  });
+
+  const tbody = document.querySelector('#data-table tbody');
+  if (!sorted.length) {
+    // An empty <tbody> under a full header row reads as a broken page. Say that
+    // the filters matched nothing, and name the ones most likely responsible.
+    const cols = document.querySelectorAll('#data-table thead th').length;
+    tbody.innerHTML = `<tr class="empty-row"><td colspan="${cols}">No restaurants match these filters.<br>Try widening the price range, lowering Min Sources, or setting Hide closed to &quot;Show all&quot;.</td></tr>`;
+    return;
+  }
+  tbody.innerHTML = sorted.map(r => {
+    const srcClass = r.n_sources >= 3 ? 'src-3' : r.n_sources >= 2 ? 'src-2' : 'src-1';
+    let michBadge = '';
+    const m = r.michelin || 'none';
+    if (m === '1-star' || m === '2-star' || m === '3-star') michBadge = `<span class="spec-badge spec-aw" title="Michelin ${m}">★</span>`;
+    else if (m === 'bib-gourmand') michBadge = `<span class="spec-badge spec-a" title="Michelin Bib Gourmand">BIB</span>`;
+    else if (m === 'recommended') michBadge = `<span class="spec-badge spec-w" title="Michelin Recommended">REC</span>`;
+    const manualClose = r.closed_override !== null && r.closed_override !== undefined;
+    const closedTag = r.closed
+      ? ` <span class="closed-badge" data-source="${manualClose ? 'manual' : 'google'}" title="${manualClose ? 'Marked closed by hand' : 'Google reports permanently closed'}">CLOSED</span>`
+      : (r.temporarily_closed ? ' <span class="temp-badge" title="Google reports temporarily closed">TEMP CLOSED</span>' : '');
+    const rowClass = r.closed ? ' class="row-closed"' : (r.temporarily_closed ? ' class="row-temp-closed"' : (r.composite_rating == null ? ' class="row-unrated"' : ''));
+    return `<tr${rowClass}>
+      <td>${r.name}${r.visited ? ' <span class="visited-badge">✓</span>' : ''}${closedTag}${exclusionTags(r)}${familyLinks(r)}</td>
+      <td>${r._hood || ''}</td>
+      <td>${r.min_price ? '$' + r.min_price : (r.price_level || '-')}</td>
+      <td><strong>${r.composite_rating ? r.composite_rating.toFixed(2) : '-'}</strong></td>
+      <td>${r.google_wilson ? r.google_wilson.toFixed(2) : '-'}</td>
+      <td>${r.yelp_wilson ? r.yelp_wilson.toFixed(2) : '-'}</td>
+      <td>${r.infatuation_5 ? r.infatuation_5.toFixed(2) : '-'}</td>
+      <td><span class="src-badge ${srcClass}">${r.sources || 'none'}</span></td>
+      <td>${r.value_score != null ? r.value_score.toFixed(2) : '-'}</td>
+      <td>${r.rating_percentile != null ? r.rating_percentile.toFixed(0) + '%' : '-'}</td>
+      <td>${r.subway_walk_min != null ? r.subway_walk_min + 'm' : '-'}</td>
+      <td>${r.subtype || '-'}</td>
+      <td>${michBadge || '-'}</td>
+    </tr>`;
+  }).join('');
+}
+
+// Sort on header click — and on Enter/Space. A header that answers only a
+// mouse leaves a keyboard user with one fixed ordering and no way past it.
+document.querySelectorAll('#data-table th').forEach(th => {
+  th.tabIndex = 0;
+  th.setAttribute('aria-sort', 'none');
+  const sortByThisColumn = () => {
+    const col = th.dataset.col;
+    if (sortCol === col) sortAsc = !sortAsc;
+    else { sortCol = col; sortAsc = false; }
+    document.querySelectorAll('#data-table th').forEach(t => {
+      t.classList.remove('sorted-asc','sorted-desc');
+      t.setAttribute('aria-sort', 'none');
+    });
+    th.classList.add(sortAsc ? 'sorted-asc' : 'sorted-desc');
+    th.setAttribute('aria-sort', sortAsc ? 'ascending' : 'descending');
+    updateTable();
+  };
+  th.addEventListener('click', sortByThisColumn);
+  th.addEventListener('keydown', e => {
+    if (e.key === 'Enter' || e.key === ' ' || e.key === 'Spacebar') {
+      e.preventDefault();
+      sortByThisColumn();
+    }
+  });
+});
+
+// Filter event listeners
+document.querySelectorAll('.filters select, .filters input').forEach(el => {
+  el.addEventListener('change', applyFilters);
+  el.addEventListener('input', applyFilters);
+});
+
+// Init
+// Theme toggle functionality
+const themeToggle = document.getElementById('theme-toggle');
+const html = document.documentElement;
+
+// Initialize theme from localStorage or system preference
+function initTheme() {
+  const saved = localStorage.getItem('theme-mode');
+  if (saved) {
+    if (saved === 'dark') html.classList.add('dark-mode');
+    themeToggle.textContent = saved === 'dark' ? '☀️' : '🌙';
+  } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+    html.classList.add('dark-mode');
+    themeToggle.textContent = '☀️';
+  }
+}
+
+themeToggle.addEventListener('click', () => {
+  html.classList.toggle('dark-mode');
+  const isDark = html.classList.contains('dark-mode');
+  themeToggle.textContent = isDark ? '☀️' : '🌙';
+  localStorage.setItem('theme-mode', isDark ? 'dark' : 'light');
+  if (chart) updateChart();
+});
+
+initTheme();
+
+// Initialize the app
+// Attach filter listeners
+['f-borough', 'f-neighborhood', 'f-price-min', 'f-price-max', 'f-price-level', 'f-sources', 'f-visited', 'f-pctl-min', 'f-rating-min', 'f-walk-max', 'f-subtype', 'f-michelin', 'f-vintage', 'f-closed'].forEach(id => {
+  document.getElementById(id).addEventListener('change', applyFilters);
+  document.getElementById(id).addEventListener('input', applyFilters);
+});
+
+
+// A link from another of the owner's sites opens one restaurant: #place=<place_id>.
+// Only one this list holds; an unknown id is ignored rather than emptying the table.
+function readPlace() {
+  const id = globalThis.Family ? globalThis.Family.placeFromHash(location.hash) : null;
+  PLACE = id && ALL_DATA.some(r => r.place_id === id) ? id : null;
+  const note = document.getElementById('place-note');
+  if (note) note.hidden = !PLACE;
+}
+addEventListener('hashchange', () => { readPlace(); applyFilters(); });
+
+// Fetch dashboard data and initialize
+fetch('data.json')
+  .then(r => {
+    // Stamp the masthead from the data file's own Last-Modified rather than a
+    // hardcoded month — a date typed by hand goes stale the next time the
+    // pipeline runs, and this page gets shared.
+    const lm = r.headers.get('Last-Modified');
+    if (lm) {
+      const when = new Date(lm).toLocaleDateString('en-US', {month: 'long', year: 'numeric'});
+      const meta = document.querySelector('.masthead-meta');
+      if (meta) meta.textContent = meta.textContent.replace(/[A-Z][a-z]+ \d{4}$/, when);
+    }
+    return r.json();
+  })
+  .then(data => {
+    // Compose the display label once so filtering, rendering and the
+    // sort-by-column path (which reads r[col]) all share one value.
+    ALL_DATA = data.map(r => ({ ...r, _hood: hoodLabel(r) }));
+    populateBoroughs();
+    populateNeighborhoods();
+    readPlace();
+    applyFilters();
+    // Extra, never required: redraw the table once the other sites' badges arrive.
+    if (globalThis.Family) {
+      globalThis.Family.loadLinks().then(links => { FAMILY = links; if (links) updateTable(); });
+    }
+  })
+  .catch(err => {
+    console.error('Failed to load data.json:', err);
+    document.body.insertAdjacentHTML('afterbegin',
+      '<p style="padding:1em;background:#fee;color:#900">Failed to load data.json. If opening locally, run <code>python -m http.server</code> in <code>docs/</code> and visit <code>http://localhost:8000/bagels/</code>.</p>');
+  });
+</script>
+
+</body>
+</html>
