@@ -1,1 +1,626 @@
-{}
+{
+  "34th Bagels & More": {
+    "rating": null,
+    "not_found": true
+  },
+  "72nd Eatery": {
+    "rating": null,
+    "not_found": true
+  },
+  "All American Bagel & Barista II": {
+    "rating": null,
+    "not_found": true
+  },
+  "Apollo Bagels": {
+    "rating": 8.0,
+    "infatuation_name": "Apollo Bagels",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/apollo-bagels",
+    "slug_used": "apollo-bagels"
+  },
+  "Avenue U Bagels": {
+    "rating": null,
+    "not_found": true
+  },
+  "Avenue x Bagels Deli": {
+    "rating": null,
+    "not_found": true
+  },
+  "B&B BAGELS": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bagel Blvd": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bagel Boy (Bay Ridge)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bagel Boy (Sheepshead Bay-Manhattan Beach-Gerritsen Beach)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bagel Buffet": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bagel Chef": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bagel Club": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bagel Corner": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bagel Express": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bagel Market (East Midtown-Turtle Bay)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bagel Market (Financial District-Battery Park City)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bagel Market (Midtown-Times Square)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bagel Nest": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bagel Oasis": {
+    "rating": 8.2,
+    "infatuation_name": "Bagel Oasis",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/bagel-oasis",
+    "slug_used": "bagel-oasis"
+  },
+  "Bagel Parlor": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bagel Pub": {
+    "rating": 7.8,
+    "infatuation_name": "Bagel Pub",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/bagel-pub",
+    "slug_used": "bagel-pub"
+  },
+  "Bagel Shop": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bagel Shoppe": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bagel Street": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bagel Time": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bagel to Sandwich": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bagel Villa": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bagel World Park Slope": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bagelette": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bagels & Brew": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bagels & Co": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bagels & Co.": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bagels & Schmear": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bagels and Cream": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bagels N\u2019 More": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bagels On Bartow": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bagelworks": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bagizza Bagels & Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bake a Bagel": {
+    "rating": null,
+    "not_found": true
+  },
+  "Baker's Dozen": {
+    "rating": null,
+    "not_found": true
+  },
+  "Baker's Dozen Bagels": {
+    "rating": null,
+    "not_found": true
+  },
+  "Best Bagel & Coffee": {
+    "rating": 7.8,
+    "infatuation_name": "Best Bagel & Coffee",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/best-bagel-and-coffee",
+    "slug_used": "best-bagel-and-coffee"
+  },
+  "Between the Bagel NY": {
+    "rating": null,
+    "not_found": true
+  },
+  "BK Bagels": {
+    "rating": null,
+    "not_found": true
+  },
+  "BO's Bagels": {
+    "rating": 8.3,
+    "infatuation_name": "Bo's Bagels",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/bos-bagels",
+    "slug_used": "bos-bagels"
+  },
+  "Broad Nosh Bagels (314 W 58th St)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Broad Nosh Bagels (877 8th Ave)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Broad Nosh Bagels (Midtown-Times Square)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Broad Nosh Bagels (Upper West Side (Central))": {
+    "rating": null,
+    "not_found": true
+  },
+  "Broadway Bagel": {
+    "rating": null,
+    "not_found": true
+  },
+  "Brooklyn Bagel & Coffee Company (Chelsea-Hudson Yards)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Brooklyn Bagel & Coffee Company (Greenwich Village)": {
+    "rating": null,
+    "not_found": true
+  },
+  "BROOKLYN BAGEL BP": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bunch O' Bagels": {
+    "rating": null,
+    "not_found": true
+  },
+  "Buongiorno Bagels & Caf\u00e9": {
+    "rating": null,
+    "not_found": true
+  },
+  "Cropsey Bagels": {
+    "rating": null,
+    "not_found": true
+  },
+  "Dyker Park Bagels": {
+    "rating": null,
+    "not_found": true
+  },
+  "Empire Bagels": {
+    "rating": 8.5,
+    "infatuation_name": "Empire Bagels",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/empire-bagels",
+    "slug_used": "empire-bagels"
+  },
+  "Ess-a-Bagel (Midtown South-Flatiron-Union Square)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Ess-a-Bagel (Stuyvesant Town-Peter Cooper Village)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Ess-a-Bagel Time Out Market New York": {
+    "rating": null,
+    "not_found": true
+  },
+  "Fallsburg Bagels + Cafe": {
+    "rating": null,
+    "not_found": true
+  },
+  "Gourmet Bagel": {
+    "rating": null,
+    "not_found": true
+  },
+  "H & L Bagels": {
+    "rating": null,
+    "not_found": true
+  },
+  "Have A Bagel on Bushwick Ave.": {
+    "rating": null,
+    "not_found": true
+  },
+  "Have A Bagel on Havemeyer": {
+    "rating": null,
+    "not_found": true
+  },
+  "Heaven's Hot Bagels": {
+    "rating": null,
+    "not_found": true
+  },
+  "Heena Bagel": {
+    "rating": null,
+    "not_found": true
+  },
+  "Hillside Hot Bagels Inc.": {
+    "rating": null,
+    "not_found": true
+  },
+  "Holesome Bagels": {
+    "rating": null,
+    "not_found": true
+  },
+  "Hot Bagel (Bay Ridge)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Hot Bagel (Kensington)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Hot Bagels (Borough Park)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Hot Bagels (South Williamsburg)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Hot Bagels (Spring Creek-Starrett City)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Hot Bagels and Bialys": {
+    "rating": null,
+    "not_found": true
+  },
+  "House Of Bagels": {
+    "rating": null,
+    "not_found": true
+  },
+  "Jerusalem Bagels": {
+    "rating": null,
+    "not_found": true
+  },
+  "Jewel Bagels": {
+    "rating": null,
+    "not_found": true
+  },
+  "Johny's Luncheonette": {
+    "rating": null,
+    "not_found": true
+  },
+  "Knickerbocker Bagel": {
+    "rating": 8.0,
+    "infatuation_name": "Knickerbocker Bagel",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/knickerbocker-bagel",
+    "slug_used": "knickerbocker-bagel"
+  },
+  "Kosher Bagel Hole": {
+    "rating": null,
+    "not_found": true
+  },
+  "Kossar's Bagels & Bialys": {
+    "rating": null,
+    "not_found": true
+  },
+  "La Bagel Delight": {
+    "rating": null,
+    "not_found": true
+  },
+  "La Bagel Delight at Dumbo": {
+    "rating": null,
+    "not_found": true
+  },
+  "La Luna Cafe": {
+    "rating": null,
+    "not_found": true
+  },
+  "Lamar's Bagel Express": {
+    "rating": null,
+    "not_found": true
+  },
+  "Leo's Bagels": {
+    "rating": null,
+    "not_found": true
+  },
+  "Leon's Bagels": {
+    "rating": null,
+    "not_found": true
+  },
+  "Liberty Bagels 5th Ave": {
+    "rating": null,
+    "not_found": true
+  },
+  "Liberty Bagels Flatiron": {
+    "rating": null,
+    "not_found": true
+  },
+  "Liberty Bagels Jackson Heights": {
+    "rating": null,
+    "not_found": true
+  },
+  "Liberty Bagels Midtown": {
+    "rating": 8.1,
+    "infatuation_name": "Liberty Bagels Midtown",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/liberty-bagels-midtown",
+    "slug_used": "liberty-bagels-midtown"
+  },
+  "Liberty Bagels Wall Street": {
+    "rating": null,
+    "not_found": true
+  },
+  "LIC Bagel": {
+    "rating": null,
+    "not_found": true
+  },
+  "LIC Bagels & Deli": {
+    "rating": null,
+    "not_found": true
+  },
+  "Line Bagels": {
+    "rating": null,
+    "not_found": true
+  },
+  "Lots O Bagels": {
+    "rating": null,
+    "not_found": true
+  },
+  "Lula Bagel": {
+    "rating": null,
+    "not_found": true
+  },
+  "Main Street Bagels": {
+    "rating": null,
+    "not_found": true
+  },
+  "Metro Bagel & Cafe": {
+    "rating": null,
+    "not_found": true
+  },
+  "Modern Bread and Bagel": {
+    "rating": 7.8,
+    "infatuation_name": "Modern Bread & Bagel",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/modern-bread-and-bagel",
+    "slug_used": "modern-bread-and-bagel"
+  },
+  "Moses Bagels & More": {
+    "rating": null,
+    "not_found": true
+  },
+  "My Favorite Bagel": {
+    "rating": null,
+    "not_found": true
+  },
+  "New York City Bagel & Coffee House (Astoria (Central))": {
+    "rating": null,
+    "not_found": true
+  },
+  "New York City Bagel & Coffee House (Astoria (East)-Woodside (North))": {
+    "rating": null,
+    "not_found": true
+  },
+  "New York City Bagel & Coffee House (Astoria (North)-Ditmars-Steinway)": {
+    "rating": null,
+    "not_found": true
+  },
+  "NY Bagels & Cafe": {
+    "rating": null,
+    "not_found": true
+  },
+  "NY Jumbo Bagels": {
+    "rating": null,
+    "not_found": true
+  },
+  "Oh Bagel Coney": {
+    "rating": null,
+    "not_found": true
+  },
+  "Oh!Bagels Cafe": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pio Bagel On 9th": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pio Bagel West": {
+    "rating": null,
+    "not_found": true
+  },
+  "PIZZA DAA ROMA & BAGEL": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pop's Bagels Nolita": {
+    "rating": null,
+    "not_found": true
+  },
+  "PopUp Bagels": {
+    "rating": 7.5,
+    "infatuation_name": "Popup Bagels",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/popup-bagels",
+    "slug_used": "popup-bagels"
+  },
+  "Rego Bagel": {
+    "rating": null,
+    "not_found": true
+  },
+  "Rico Bagel": {
+    "rating": null,
+    "not_found": true
+  },
+  "Riverdale Bagels": {
+    "rating": null,
+    "not_found": true
+  },
+  "Rocco's Bagels, Deli & Grill": {
+    "rating": null,
+    "not_found": true
+  },
+  "Rolen Bagels": {
+    "rating": null,
+    "not_found": true
+  },
+  "Sam's Bagels": {
+    "rating": null,
+    "not_found": true
+  },
+  "Schmearable": {
+    "rating": null,
+    "not_found": true
+  },
+  "SHM Bagel & Coffee Shop": {
+    "rating": null,
+    "not_found": true
+  },
+  "Simon's Deli & Bagels": {
+    "rating": null,
+    "not_found": true
+  },
+  "Simply Nova": {
+    "rating": null,
+    "not_found": true
+  },
+  "Slim\u2019s BAYSIDE": {
+    "rating": null,
+    "not_found": true
+  },
+  "Sunset Bagels": {
+    "rating": null,
+    "not_found": true
+  },
+  "Tal Bagels (Gramercy)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Tal Bagels (Upper East Side-Carnegie Hill)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Terrace Bagels": {
+    "rating": null,
+    "not_found": true
+  },
+  "The Brothers Bagels": {
+    "rating": null,
+    "not_found": true
+  },
+  "Toast & Roast Bagels and Coffee": {
+    "rating": null,
+    "not_found": true
+  },
+  "Tompkins Square Bagels | East Village Bagels": {
+    "rating": null,
+    "not_found": true
+  },
+  "Tompkins Square Bagels | Union Square Bagel Shop": {
+    "rating": null,
+    "not_found": true
+  },
+  "Utopia Bagels (Bay Terrace-Clearview)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Utopia Bagels (Murray Hill-Kips Bay)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Williamsburg Bagel": {
+    "rating": null,
+    "not_found": true
+  },
+  "Williamsburg Bagel & Bakery - Kosher": {
+    "rating": null,
+    "not_found": true
+  },
+  "Wow Bagel": {
+    "rating": null,
+    "not_found": true
+  },
+  "Zee Bagels": {
+    "rating": null,
+    "not_found": true
+  },
+  "Zucker's Bagels & Smoked Fish": {
+    "rating": null,
+    "not_found": true
+  },
+  "Black Seed Bagels - Nolita": {
+    "rating": null,
+    "not_found": true
+  },
+  "Hudson Bagel": {
+    "rating": null,
+    "not_found": true
+  },
+  "The Bagel Spot": {
+    "rating": null,
+    "not_found": true
+  }
+}
