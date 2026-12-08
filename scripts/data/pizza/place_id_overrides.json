@@ -1,0 +1,3516 @@
+{
+  "_README": [
+    "Hand-pinned Google Places matches (ADR 0006). For this list they are written by",
+    "scripts/import_from_nyc_eats.py from NYC Eats' discovered places (ADR 0008), so a",
+    "step2 refresh looks each place up by id rather than searching its name.",
+    "Regenerated on every import: do not hand-edit; rule a row off with EXCLUDED_PLACE_IDS."
+  ],
+  "$1 Pizza": {
+    "place_id": "ChIJ2ZkZWa9ZwokRaROCGrQs7WQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing '$1 Pizza'."
+  },
+  "$1.50 Fresh Pizza (143 W 40th St)": {
+    "place_id": "ChIJlVxSR6tZwokR0WPDTeK2cq8",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing '$1.50 Fresh Pizza'."
+  },
+  "$1.50 Fresh Pizza (151 E 43rd St)": {
+    "place_id": "ChIJqZ32VQJZwokRtOhaLwaBFic",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing '$1.50 Fresh Pizza'."
+  },
+  "$1.50 Fresh Pizza (1723 Broadway)": {
+    "place_id": "ChIJxwasBPhYwokRBtqwfxiHwd0",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing '$1.50 Fresh Pizza'."
+  },
+  "$1.50 Fresh Pizza (473 Lexington Ave)": {
+    "place_id": "ChIJ2anxfwJZwokRH54cR9u5fwI",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing '$1.50 Fresh Pizza'."
+  },
+  "$1.50 Fresh Pizza (East Village)": {
+    "place_id": "ChIJo6nHrIRZwokRA7ghD-QV808",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing '$1.50 Fresh Pizza'."
+  },
+  "$1.50 Fresh Pizza (Tribeca-Civic Center)": {
+    "place_id": "ChIJyZZP5VJYwokROjfikBGrpzA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing '$1.50 Fresh Pizza'."
+  },
+  "$1.50 Slice Pizza": {
+    "place_id": "ChIJLVpEggzzwokRD2PxbkzCzdM",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing '$1.50 Slice Pizza'."
+  },
+  "1.50 Pizza Store": {
+    "place_id": "ChIJB024cABZwokR9uBxTdQTSM4",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing '1.50 Pizza Store'."
+  },
+  "109 Pizzeria": {
+    "place_id": "ChIJexiIXTX1wokRG1p1DFumVq0",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing '109 Pizzeria'."
+  },
+  "2 Bros Pizza (Chelsea-Hudson Yards)": {
+    "place_id": "ChIJ1x6n_axZwokRwVtestFkcV0",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing '2 Bros Pizza'."
+  },
+  "2 Bros Pizza (Financial District-Battery Park City)": {
+    "place_id": "ChIJX6y6BXlbwokRghRX4NKUGSA",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing '2 Bros Pizza'."
+  },
+  "2 Bros Pizza (Hell's Kitchen)": {
+    "place_id": "ChIJPRdZtlJYwokRQhH8ZKfvI1w",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing '2 Bros Pizza'."
+  },
+  "2 Bros. Pizza (Chelsea-Hudson Yards)": {
+    "place_id": "ChIJfTX5qaVZwokRH8-1IyeBViY",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing '2 Bros. Pizza'."
+  },
+  "2 Bros. Pizza (Midtown-Times Square)": {
+    "place_id": "ChIJm0uXrf9YwokR1Twh_AjvHzI",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing '2 Bros. Pizza'."
+  },
+  "2 Doors Cafe and Pizzeria": {
+    "place_id": "ChIJQ7fnY45ZwokR7Sjri9qPdF8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing '2 Doors Cafe and Pizzeria'."
+  },
+  "2 PaiZan’s Pizzeria Cucina": {
+    "place_id": "ChIJVT2KbgCNwokRr_YnlOlbyV8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing '2 PaiZan’s Pizzeria Cucina'."
+  },
+  "257 7 ave Ciao Bella restauran pizzeria": {
+    "place_id": "ChIJBTjDMqVZwokRfQpBfB9XzUY",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing '257 7 ave Ciao Bella restauran pizzeria'."
+  },
+  "314 - pizza,pasta&cocktailbar": {
+    "place_id": "ChIJx1MYBV_3wokRjeYHCXgKrJ8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing '314 - pizza,pasta&cocktailbar'."
+  },
+  "4 BOY PIZZA": {
+    "place_id": "ChIJY2cXt-5ZwokRcL_azM1vWyQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing '4 BOY PIZZA'."
+  },
+  "42nd Street Pizza and Restaurant": {
+    "place_id": "ChIJnbALD0xYwokRX9Z_ygcuFPw",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing '42nd Street Pizza and Restaurant'."
+  },
+  "99¢ Mega Pizza": {
+    "place_id": "ChIJ-Wf0pQj2wokRQ7KR9bLd1mY",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing '99¢ Mega Pizza'."
+  },
+  "A-1 Pizza Shop": {
+    "place_id": "ChIJkQXjJetbwokRib_RC1IYJEk",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'A-1 Pizza Shop'."
+  },
+  "Abaita - Kosher Dairy": {
+    "place_id": "ChIJEWKPJ_1YwokRoIcOxfVTe4Q",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Abaita - Kosher Dairy'."
+  },
+  "Abitino's Pizza Rock Center": {
+    "place_id": "ChIJscxIR1JZwokRH_qBBTOb31w",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Abitino's Pizza Rock Center'."
+  },
+  "Ace's Pizza": {
+    "place_id": "ChIJMTXf1ChZwokR2WKzrREy78s",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Ace's Pizza'."
+  },
+  "Ace's Pizza Bushwick": {
+    "place_id": "ChIJox_5IxdfwokRYMEnjCOptFU",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Ace's Pizza Bushwick'."
+  },
+  "Ace's Pizza Rock Center": {
+    "place_id": "ChIJvcKC7PxZwokRYgo9FMn7HZ8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Ace's Pizza Rock Center'."
+  },
+  "Acerra Brick Oven Pizza": {
+    "place_id": "ChIJ44guVf9YwokRTJPqDY_-sHk",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Acerra Brick Oven Pizza'."
+  },
+  "Addeo's Riverdale Pizza": {
+    "place_id": "ChIJS_bog07ywokRpKHQ3e2AF6c",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Addeo's Riverdale Pizza'."
+  },
+  "Adoro Lei": {
+    "place_id": "ChIJ52zVPfNZwokRmHrrJBCTr6Q",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Adoro Lei'."
+  },
+  "Adrienne's Pizzabar": {
+    "place_id": "ChIJYaLtJRRawokRjw4GeC7pTdk",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Adrienne's Pizzabar'."
+  },
+  "Ai Fiori": {
+    "place_id": "ChIJMYIE-KlZwokRZuFHn8jkNuo",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Ai Fiori'."
+  },
+  "Airways Pizza Restaurant": {
+    "place_id": "ChIJ82xKlZlfwokRacG_JIkdb90",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Airways Pizza Restaurant'."
+  },
+  "AJ's Pizzeria & Restaurant": {
+    "place_id": "ChIJMXVUftJawokRB459ToWLbbo",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'AJ's Pizzeria & Restaurant'."
+  },
+  "Alba's Pizzeria & Restaurant": {
+    "place_id": "ChIJZ3R2HcdgwokRTCPzcWRKjro",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Alba's Pizzeria & Restaurant'."
+  },
+  "Alba’s Pizza & Restaurant": {
+    "place_id": "ChIJeaUtoWhfwokRSEYUh2yFQUI",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Alba’s Pizza & Restaurant'."
+  },
+  "Aldo’s Pizzeria & Restaurant": {
+    "place_id": "ChIJF1JLbYpdwokR95VdW7tKMRQ",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Aldo’s Pizzeria & Restaurant'."
+  },
+  "Alfie's Pizzeria & Restaurant": {
+    "place_id": "ChIJ2ZuRY65gwokRWpuJgckwVTY",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Alfie's Pizzeria & Restaurant'."
+  },
+  "Alphonso’s Pizzeria Trattoria": {
+    "place_id": "ChIJXaipQdVbwokRgt5MFGFyguA",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Alphonso’s Pizzeria Trattoria'."
+  },
+  "Alvo Pizza": {
+    "place_id": "ChIJef0sMB9bwokR7K45S5Z6os8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Alvo Pizza'."
+  },
+  "AMA LA VITA": {
+    "place_id": "ChIJ3TeIvYZZwokRbOi6eKhTbXg",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'AMA LA VITA'."
+  },
+  "Amnon's Kosher Pizza": {
+    "place_id": "ChIJi9IXAS1FwokRzW4igeHSUkg",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Amnon's Kosher Pizza'."
+  },
+  "Amore Pizza": {
+    "place_id": "ChIJjTFV6wNgwokR3Vtyb77DlCE",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Amore Pizza'."
+  },
+  "Amore Pizza Café": {
+    "place_id": "ChIJee63opJZwokRXyB_4CQerxE",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Amore Pizza Café'."
+  },
+  "Anas cafe": {
+    "place_id": "ChIJi_ZJAS5ZwokRCjBbKlMtfq0",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Anas cafe'."
+  },
+  "ANDIAMO PIZZA (688 6th Ave)": {
+    "place_id": "ChIJFzq0oyBZwokRUPWXVH39hDA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'ANDIAMO PIZZA'."
+  },
+  "ANDIAMO PIZZA (818 6th Ave)": {
+    "place_id": "ChIJvxSJw4VZwokRI_KM0rv6Ths",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'ANDIAMO PIZZA'."
+  },
+  "ANDIAMO PIZZA (Gramercy)": {
+    "place_id": "ChIJkbC15FpZwokRgHmMMiGqxsA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'ANDIAMO PIZZA'."
+  },
+  "Andrea's Pizza": {
+    "place_id": "ChIJQ9aamCFZwokRSQEkxQYj7yY",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Andrea's Pizza'."
+  },
+  "Andrew Bellucci's Pizzeria": {
+    "place_id": "ChIJNeDWwbJfwokRN8Y1yFDTbLA",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Andrew Bellucci's Pizzeria'."
+  },
+  "Angela's Pizzeria": {
+    "place_id": "ChIJS1Vb18NdwokRi6zVQZL6Wo0",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Angela's Pizzeria'."
+  },
+  "Angelo's Coal Oven Pizzeria": {
+    "place_id": "ChIJVTtHRfdYwokRnbMmdpG2Mw0",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Angelo's Coal Oven Pizzeria'."
+  },
+  "Angelo's Pizza": {
+    "place_id": "ChIJCTvSdPhYwokR5PDoOE7VuCc",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Angelo's Pizza'."
+  },
+  "Angelo's Pizzeria": {
+    "place_id": "ChIJTYxAlUdbwokRMQlxQzzmIP4",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Angelo's Pizzeria'."
+  },
+  "Angie's Cafe & Pizza": {
+    "place_id": "ChIJa4QXf9v1wokRBkH_7sHrnZ8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Angie's Cafe & Pizza'."
+  },
+  "Anna Bella Pizza Café": {
+    "place_id": "ChIJ2WdLVF1FwokRnXaM68svAHg",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Anna Bella Pizza Café'."
+  },
+  "Apicius Pizzeria": {
+    "place_id": "ChIJaSbCCWVfwokRXW1gf11bZX4",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Apicius Pizzeria'."
+  },
+  "Ariana's Pizza": {
+    "place_id": "ChIJHeh10MRZwokRJ8k0ZExGdJQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Ariana's Pizza'."
+  },
+  "Armando's Pizza": {
+    "place_id": "ChIJX0r5NkBcwokReYwufrIkZX4",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Armando's Pizza'."
+  },
+  "Armonie": {
+    "place_id": "ChIJAegfRg_2wokRroyIUtH76Ww",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Armonie'."
+  },
+  "Arthur Ave Crust & Kitchen": {
+    "place_id": "ChIJVTVTU4D0wokR_gVPmXeGUeg",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Arthur Ave Crust & Kitchen'."
+  },
+  "Artichoke Basille's Pizza (Gramercy)": {
+    "place_id": "ChIJEWDhF55ZwokRx4atQITM9VU",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Artichoke Basille's Pizza'."
+  },
+  "Artichoke Basille's Pizza (Greenwich Village)": {
+    "place_id": "ChIJ10EpKJJZwokRUjIWaunOQbI",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Artichoke Basille's Pizza'."
+  },
+  "Artistic Pizza": {
+    "place_id": "ChIJ6Z4y_YFZwokRA7uPY5o-TL0",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Artistic Pizza'."
+  },
+  "ASTORIA FAMILY PIZZA": {
+    "place_id": "ChIJAZH-ol5fwokRVn-xDjuhAqQ",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'ASTORIA FAMILY PIZZA'."
+  },
+  "Astoria Pizza Factory": {
+    "place_id": "ChIJn-CYaGNfwokR3ZV_OKEcGmk",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Astoria Pizza Factory'."
+  },
+  "Austin Street Pizza": {
+    "place_id": "ChIJW2Zo1fxfwokRthTEDh62wtA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Austin Street Pizza'."
+  },
+  "Ave-Z Deli & Pizza": {
+    "place_id": "ChIJ9yrpC1BEwokR-SyojT_4_u8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Ave-Z Deli & Pizza'."
+  },
+  "Avellino Ristorante & Pizzeria": {
+    "place_id": "ChIJd7Vs1DBewokRSlQzyitbW28",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Avellino Ristorante & Pizzeria'."
+  },
+  "AvenUe Pizza": {
+    "place_id": "ChIJo32N0MRFwokR1Kfb1mUET0E",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'AvenUe Pizza'."
+  },
+  "Backyard Pizza Cafe": {
+    "place_id": "ChIJSaDLJVlFwokRNUgZUUoFzFM",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Backyard Pizza Cafe'."
+  },
+  "Bad Boys Pizza": {
+    "place_id": "ChIJz7m74gZFwokRuLjI1bpIKWY",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Bad Boys Pizza'."
+  },
+  "Baggios Pizzeria": {
+    "place_id": "ChIJzWGMeY5ZwokRLbXd-N8xqkk",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Baggios Pizzeria'."
+  },
+  "Bagizza Bagels & Pizza": {
+    "place_id": "ChIJMS2KqeVZwokRhw8iy2uJS3U",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Bagizza Bagels & Pizza'."
+  },
+  "Balera": {
+    "place_id": "ChIJ6-9kbQBZwokR7RTDKFGG5Zc",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Balera'."
+  },
+  "Bardolino Pizza": {
+    "place_id": "ChIJvS0NW6ZYwokR7NpQSoJVJMg",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Bardolino Pizza'."
+  },
+  "Barrio Slice": {
+    "place_id": "ChIJPx7UEZRhwokRXzhGxlgz3cw",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Barrio Slice'."
+  },
+  "Basil Brick Oven Pizza": {
+    "place_id": "ChIJBSr4IERfwokRcEJsVonYyqQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Basil Brick Oven Pizza'."
+  },
+  "Battle Hill Tavern": {
+    "place_id": "ChIJkelk8gxbwokR17locqfa3O8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Battle Hill Tavern'."
+  },
+  "Bay Ridge Pizza": {
+    "place_id": "ChIJY3yj-ltFwokRaUpJk43bCdw",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Bay Ridge Pizza'."
+  },
+  "Bedford Pizza": {
+    "place_id": "ChIJqY-ilnnzwokR745O4UzYWuA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Bedford Pizza'."
+  },
+  "Bedstuy Mike's Pizza": {
+    "place_id": "ChIJ9YH38_FbwokRyCjlPp73O-4",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Bedstuy Mike's Pizza'."
+  },
+  "Bella Donna Pizza tacos": {
+    "place_id": "ChIJMbv0jf5fwokRMgrwx__aIGQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Bella Donna Pizza tacos'."
+  },
+  "Bella Donna Pizzeria Maspeth": {
+    "place_id": "ChIJSaiBQ5hewokREqsKrzY0TpI",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Bella Donna Pizzeria Maspeth'."
+  },
+  "Bella Napoli Pizzeria": {
+    "place_id": "ChIJnbApzN3ywokRAGFdq401ItI",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Bella Napoli Pizzeria'."
+  },
+  "Bella Pizza": {
+    "place_id": "ChIJXUUa3X30wokR-6wG6HeWVMs",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Bella Pizza'."
+  },
+  "Bella Roma": {
+    "place_id": "ChIJuTzdCFdFwokRZR5lxdtfL_Y",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Bella Roma'."
+  },
+  "Bellerose Famous Pizza": {
+    "place_id": "ChIJ3yZOgGxiwokRfWsndjgXrTs",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Bellerose Famous Pizza'."
+  },
+  "Bellerose Famous Pizza- Main Street": {
+    "place_id": "ChIJVULy2uxgwokRXw79JJWvjgI",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Bellerose Famous Pizza- Main Street'."
+  },
+  "Bellucci Pizza": {
+    "place_id": "ChIJh7Q4imxfwokRc67jqCdnSWc",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Bellucci Pizza'."
+  },
+  "Benjy's Kosher Pizza Dairy Restaurant & Sushi Bar": {
+    "place_id": "ChIJPd38-4xgwokRoLeMtiWt88M",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Benjy's Kosher Pizza Dairy Restaurant & Sushi Bar'."
+  },
+  "Benny's Brick Oven Kosher Pizza": {
+    "place_id": "ChIJFftJdNxhwokRZ93bxT-PmUM",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Benny's Brick Oven Kosher Pizza'."
+  },
+  "Benny's Brick Oven Pizza": {
+    "place_id": "ChIJt2Ck1rhEwokRdGJETQCwi6c",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Benny's Brick Oven Pizza'."
+  },
+  "Benny's Famous Pizza": {
+    "place_id": "ChIJv_TSW9RawokR1tRrEEjtpcM",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Benny's Famous Pizza'."
+  },
+  "Benvenuto Pizza": {
+    "place_id": "ChIJvaRGjSn1wokRNrnpyd30sdo",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Benvenuto Pizza'."
+  },
+  "Berlina Cafe & Pizza": {
+    "place_id": "ChIJi5i5-ExZwokRqWdVXKDeM64",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Berlina Cafe & Pizza'."
+  },
+  "Best Bite Pizza": {
+    "place_id": "ChIJ0U9meAD1wokRJ-fGw1Bl1sw",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Best Bite Pizza'."
+  },
+  "Best Italian Pizza (Fordham Heights)": {
+    "place_id": "ChIJx32ybYfzwokRnbuBV6Ip44Q",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Best Italian Pizza'."
+  },
+  "Best Italian Pizza (Mott Haven-Port Morris)": {
+    "place_id": "ChIJv2i7vsj1wokR0jb5jwwCRg8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Best Italian Pizza'."
+  },
+  "Best Pizza & Chicken": {
+    "place_id": "ChIJdTXMmR1FwokRNehkqpSZUOA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Best Pizza & Chicken'."
+  },
+  "Best Pizza (East Williamsburg)": {
+    "place_id": "ChIJgXDSfPZZwokREP1ba0RmgEk",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Best Pizza'."
+  },
+  "Best Pizza (Williamsburg)": {
+    "place_id": "ChIJb2B_avZZwokRAva5mKW4lVg",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Best Pizza'."
+  },
+  "Best Pizza on first": {
+    "place_id": "ChIJ63h1TL5ZwokR0gWcw4cDEcA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Best Pizza on first'."
+  },
+  "Big Cheese Pizza": {
+    "place_id": "ChIJIZyGLT_0wokRTFRaS9QB_HM",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Big Cheese Pizza'."
+  },
+  "BK Pizza (Brownsville)": {
+    "place_id": "ChIJ2ZAII6BdwokRgww7YsOT1oI",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'BK Pizza'."
+  },
+  "BK Pizza (Bushwick (East))": {
+    "place_id": "ChIJjfPgt5ldwokR2cricKCvj7o",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'BK Pizza'."
+  },
+  "BK PIZZA&Fried Chicken": {
+    "place_id": "ChIJ5zEtJi1dwokRgwK-G48HmM8",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'BK PIZZA&Fried Chicken'."
+  },
+  "Bklyn's Pizza": {
+    "place_id": "ChIJ_fW1xG1FwokR0E21f4jupjQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Bklyn's Pizza'."
+  },
+  "Blaze Pizza": {
+    "place_id": "ChIJT2HW0T1hwokRNfG39svPeBo",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Blaze Pizza'."
+  },
+  "Bleecker Street Pizza": {
+    "place_id": "ChIJrXXKn5NZwokR78g0ipCnY60",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Bleecker Street Pizza'."
+  },
+  "Blinks Deli & Pizza": {
+    "place_id": "ChIJd9OpbdZewokRS_HWSPn8_gk",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Blinks Deli & Pizza'."
+  },
+  "Bocconcini Pizzeria & Restaurant": {
+    "place_id": "ChIJuykH4SiJwokR7Cf3lOytVD4",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Bocconcini Pizzeria & Restaurant'."
+  },
+  "Bona Pizza (Flatbush)": {
+    "place_id": "ChIJp_z19khbwokRdtA1hH7Onew",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Bona Pizza'."
+  },
+  "Bona Pizza (Melrose)": {
+    "place_id": "ChIJS1CiWbH1wokRuH1dVSO27R0",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Bona Pizza'."
+  },
+  "Brado NYC Thin Crust Pizza": {
+    "place_id": "ChIJAb3Rh0VawokRx-YS_0eBweU",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Brado NYC Thin Crust Pizza'."
+  },
+  "Bravo Pizza": {
+    "place_id": "ChIJ_050uq9ZwokRMGsTwRIZMpQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Bravo Pizza'."
+  },
+  "Bravo Pizza (K)": {
+    "place_id": "ChIJ44UCRgBZwokRyhoc8_xjPkA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Bravo Pizza (K)'."
+  },
+  "Bravo Pizza Queens": {
+    "place_id": "ChIJC57_KIpgwokR-FZp7TLDgsw",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Bravo Pizza Queens'."
+  },
+  "Briciola Pizza Bar": {
+    "place_id": "ChIJyzikTg9ZwokRXuzjioiuMB4",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Briciola Pizza Bar'."
+  },
+  "Broadway Joe's Pizza": {
+    "place_id": "ChIJT5ttc6XzwokRAVLWuswSh4c",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Broadway Joe's Pizza'."
+  },
+  "Broadway Pizza": {
+    "place_id": "ChIJRQK6pg5cwokRuhvm0gRIXiU",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Broadway Pizza'."
+  },
+  "Broni & Belle's Pizzeria": {
+    "place_id": "ChIJX_iVBABZwokR2cFT4_SpN98",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Broni & Belle's Pizzeria'."
+  },
+  "Bronx NY Pizza": {
+    "place_id": "ChIJY4ZpggzzwokRCka37np-Jzs",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Bronx NY Pizza'."
+  },
+  "Brooklyn DOP": {
+    "place_id": "ChIJnX_OINlbwokR8DEjtfXUSQY",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Brooklyn DOP'."
+  },
+  "Brooklyn DOP FastLife": {
+    "place_id": "ChIJ-5Cdcb9bwokRhp-lZGCZFV0",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Brooklyn DOP FastLife'."
+  },
+  "Brooklyn Pizza Crew": {
+    "place_id": "ChIJra9WCp1bwokRI1jSPu3z_0U",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Brooklyn Pizza Crew'."
+  },
+  "Brooklyn's Homeslice Pizzeria II": {
+    "place_id": "ChIJEbCmU6hbwokRni55Fy0cePM",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Brooklyn's Homeslice Pizzeria II'."
+  },
+  "Brother's Pizzeria": {
+    "place_id": "ChIJ38jGM0pfwokRMP0l8I6U76o",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Brother's Pizzeria'."
+  },
+  "Brothers Pizza": {
+    "place_id": "ChIJpZL09-VawokRnFQ18Rc7onk",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Brothers Pizza'."
+  },
+  "Buonissima Pizza Pasta": {
+    "place_id": "ChIJyalt5BtFwokRC9ef1w9-bnM",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Buonissima Pizza Pasta'."
+  },
+  "Burek Pizza": {
+    "place_id": "ChIJB4iY2CdcwokRNKd3Uj3h50g",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Burek Pizza'."
+  },
+  "Burrata Basil Pizza": {
+    "place_id": "ChIJATiUsIZZwokRV2MKA_392ug",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Burrata Basil Pizza'."
+  },
+  "Cafe 58 Pizzeria & Grill": {
+    "place_id": "ChIJSZNrUKxawokRpkXXovUlt4c",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Cafe 58 Pizzeria & Grill'."
+  },
+  "Cafe Renaissance": {
+    "place_id": "ChIJa131y-1EwokRoqYAP5ddMOM",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Cafe Renaissance'."
+  },
+  "Cafe Rose Brooklyn": {
+    "place_id": "ChIJG-SaffREwokRy2Hrpp1q4jA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Cafe Rose Brooklyn'."
+  },
+  "Caffe Rustico": {
+    "place_id": "ChIJayzdduqKwokRAp_Lpr3BImw",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Caffe Rustico'."
+  },
+  "Café 28": {
+    "place_id": "ChIJAUlBxeRbwokRDF0myTjYtOA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Café 28'."
+  },
+  "Campania": {
+    "place_id": "ChIJoYjfK4ZPwokRcIKefiKm53A",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Campania'."
+  },
+  "Capizzi": {
+    "place_id": "ChIJURgSuVJYwokRyUTyhXB9K4c",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Capizzi'."
+  },
+  "Carlo's Pizza (Middle Village)": {
+    "place_id": "ChIJadLodmVewokRmyyNlLKVIuY",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Carlo's Pizza'."
+  },
+  "Carlo's Pizza (Ridgewood)": {
+    "place_id": "ChIJw30jbiBcwokRTyuWXzRuwhI",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Carlo's Pizza'."
+  },
+  "Carmine's": {
+    "place_id": "ChIJ0YA601ZZwokRW4RhFNly9xw",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Carmine's'."
+  },
+  "Carnegie Pizza": {
+    "place_id": "ChIJLxR6enFZwokRKCjzHCDzAIo",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Carnegie Pizza'."
+  },
+  "Carve Cafe & Pizza": {
+    "place_id": "ChIJwUX4c1RYwokR8bJBRpy9QnU",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Carve Cafe & Pizza'."
+  },
+  "Casa Caribe Pizza": {
+    "place_id": "ChIJZbtvyVxdwokRba5Val2oBy0",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Casa Caribe Pizza'."
+  },
+  "Casa Mulberry": {
+    "place_id": "ChIJVb7rdNJbwokRnB8l8gUSDNE",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Casa Mulberry'."
+  },
+  "Casa Theodoro": {
+    "place_id": "ChIJB5ni0hZfwokR4slzAfA4wk4",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Casa Theodoro'."
+  },
+  "Casabianca Family Italian Ristorante And Pizzeria": {
+    "place_id": "ChIJO1vw31tYwokRUNixVTBGP7g",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Casabianca Family Italian Ristorante And Pizzeria'."
+  },
+  "Cascarino's Brick Oven Pizzeria & Ristorante": {
+    "place_id": "ChIJI0na47iKwokRt6EXtCZ-BWo",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Cascarino's Brick Oven Pizzeria & Ristorante'."
+  },
+  "Castell's": {
+    "place_id": "ChIJ0cJFiNRFwokR_HXlkrmhf8g",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Castell's'."
+  },
+  "Castle Chicken & Pizza": {
+    "place_id": "ChIJx2JVW3D0wokRZJiFjWSZ9oM",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Castle Chicken & Pizza'."
+  },
+  "Caterina Pizza": {
+    "place_id": "ChIJV8VDCbZdwokRlOSFf9rSitw",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Caterina Pizza'."
+  },
+  "Caterinas Pizzeria": {
+    "place_id": "ChIJuRuz_qtdwokRn1o7jOE4pfk",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Caterinas Pizzeria'."
+  },
+  "Cello's Pizzeria": {
+    "place_id": "ChIJk2fCTABZwokReWk49svZ0LE",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Cello's Pizzeria'."
+  },
+  "Cento Uno Pizzeria": {
+    "place_id": "ChIJZTN2AQhFwokRSysXWIrhwCU",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Cento Uno Pizzeria'."
+  },
+  "Centre Pizzeria & Restaurant": {
+    "place_id": "ChIJmXMhIueJwokR-dKhkkoB-DM",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Centre Pizzeria & Restaurant'."
+  },
+  "Centro Pizza": {
+    "place_id": "ChIJ0-Tzd79YwokRLm5deyXQwB4",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Centro Pizza'."
+  },
+  "Centro Pizza Bar & Italian Kitchen": {
+    "place_id": "ChIJjVQ6DCRZwokRfxCMy-8Hh74",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Centro Pizza Bar & Italian Kitchen'."
+  },
+  "Cestra's Pizza": {
+    "place_id": "ChIJ7YGbKj-LwokR0ShdWBFMBC0",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Cestra's Pizza'."
+  },
+  "Cestra's Pizza III": {
+    "place_id": "ChIJ_9Tt3rL0wokRzZytIPWLDZg",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Cestra's Pizza III'."
+  },
+  "Champion Pizza (Astoria (Central))": {
+    "place_id": "ChIJi0os0txfwokRGRefm0dJiZI",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Champion Pizza'."
+  },
+  "Champion Pizza (Chinatown-Two Bridges)": {
+    "place_id": "ChIJsyx3SSpawokRDNUUDnVRFCw",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Champion Pizza'."
+  },
+  "Champion Pizza (Flushing-Willets Point)": {
+    "place_id": "ChIJ56KOXZxhwokR2U7uuw9X9Rg",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Champion Pizza'."
+  },
+  "Champion Pizza (Rego Park)": {
+    "place_id": "ChIJqSFJoTVfwokR5rGxpB85qeA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Champion Pizza'."
+  },
+  "Champion Pizza -Jackson Heights": {
+    "place_id": "ChIJ66_o1sNfwokRsjd3I_PYu8s",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Champion Pizza -Jackson Heights'."
+  },
+  "Charlie’s Pizza": {
+    "place_id": "ChIJrWvBr9TzwokRmFFd6DScLbY",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Charlie’s Pizza'."
+  },
+  "Chiara's": {
+    "place_id": "ChIJ_QcCRwZbwokR_D4TKNg6f6c",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Chiara's'."
+  },
+  "Chrissy’s Pizza": {
+    "place_id": "ChIJr3K-RdZZwokR_tVCYQVzHQc",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Chrissy’s Pizza'."
+  },
+  "Circle Pizza": {
+    "place_id": "ChIJW1FgRsH0wokRN-1Ld4zMgKA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Circle Pizza'."
+  },
+  "Ciro's": {
+    "place_id": "ChIJOw31kCtowokRGiVoXpcWtRM",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Ciro's'."
+  },
+  "City Island Pizza Company": {
+    "place_id": "ChIJg6fo4giNwokRpzVy1dSgTn8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'City Island Pizza Company'."
+  },
+  "Coco's Pizzeria Restaurant": {
+    "place_id": "ChIJq0Lgwr1dwokRhOsf6lBM6hM",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Coco's Pizzeria Restaurant'."
+  },
+  "Corona Pizza": {
+    "place_id": "ChIJG891Oc5fwokRqPrx5jbE-Ss",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Corona Pizza'."
+  },
+  "Country Bay Pizza": {
+    "place_id": "ChIJ___PFV6LwokRrjScJYclyHw",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Country Bay Pizza'."
+  },
+  "Court Square Pizza": {
+    "place_id": "ChIJ3fEFEQBZwokRIYR6LTNuJwI",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Court Square Pizza'."
+  },
+  "Cozie's Pizzeria & Cafe": {
+    "place_id": "ChIJKcMeUIZbwokRgyzaS52KV6M",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Cozie's Pizzeria & Cafe'."
+  },
+  "Cozzi Pizza": {
+    "place_id": "ChIJ7dh5LftbwokRe0liWS5qB4M",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Cozzi Pizza'."
+  },
+  "Crazy Chef Pizza": {
+    "place_id": "ChIJhfdqGmxdwokRgrkx7JjdjyI",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Crazy Chef Pizza'."
+  },
+  "Crazy Pizza Soho": {
+    "place_id": "ChIJfQJci6VZwokRH7SSSLlr5Rk",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Crazy Pizza Soho'."
+  },
+  "Crosby Pizza Stop": {
+    "place_id": "ChIJbfd27cmLwokRQYi6jDcH7SU",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Crosby Pizza Stop'."
+  },
+  "Cross Bronx Pizzeria": {
+    "place_id": "ChIJCTMn2of1wokR5naElUYHbfE",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Cross Bronx Pizzeria'."
+  },
+  "Crosta": {
+    "place_id": "ChIJDYLcHvRbwokRNl6eXNRBdBE",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Crosta'."
+  },
+  "Crown Heights Pizza": {
+    "place_id": "ChIJsWIJTRVbwokRcGc4Ccc8eco",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Crown Heights Pizza'."
+  },
+  "Crustinos Pizza": {
+    "place_id": "ChIJCQFRB3RpwokR_tUDk8souMg",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Crustinos Pizza'."
+  },
+  "Cugini Pizzeria & Ristorante": {
+    "place_id": "ChIJk_g1QABhwokRhY3JoHWrBOE",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Cugini Pizzeria & Ristorante'."
+  },
+  "Cuts & Slices (Bedford-Stuyvesant (East))": {
+    "place_id": "ChIJi6o-6WxcwokRoGvrSWJc19Q",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Cuts & Slices'."
+  },
+  "Cuts & Slices (Lower East Side)": {
+    "place_id": "ChIJh-7RGQBZwokR219TB_qWj2Y",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Cuts & Slices'."
+  },
+  "Cuts & Slices (St. Albans)": {
+    "place_id": "ChIJfySGFJRjwokR0_PXY3jtvZ0",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Cuts & Slices'."
+  },
+  "D'Amore , Italian Restaurant, Bar ,Dining & Pizzeria - Mill Basin , Brooklyn, NY": {
+    "place_id": "ChIJxzschkdDwokRdT0C5uVUw9U",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'D'Amore , Italian Restaurant, Bar ,Dining & Pizzeria - Mill Basin , Brooklyn, NY'."
+  },
+  "D'Anna's Deli & Pizzeria": {
+    "place_id": "ChIJfb4jmixgwokR05pd1hbH0Xc",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'D'Anna's Deli & Pizzeria'."
+  },
+  "D'Romano's Pizza": {
+    "place_id": "ChIJQ1iMVQCLwokRjtwNsZJnKyk",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'D'Romano's Pizza'."
+  },
+  "Da Nonna Rosa Restaurant & Pizzeria": {
+    "place_id": "ChIJl6FlKQdbwokR_kzrYgx6HCE",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Da Nonna Rosa Restaurant & Pizzeria'."
+  },
+  "Dado's Pizza and Taproom Harlem": {
+    "place_id": "ChIJbxlnQ-L3wokRk6e040nI_xc",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Dado's Pizza and Taproom Harlem'."
+  },
+  "Dagan": {
+    "place_id": "ChIJ50GahClFwokRso4l2YWdcCQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Dagan'."
+  },
+  "Dagan Kosher Pizza": {
+    "place_id": "ChIJd7KZjEBDwokRZ9KSjLzmDsE",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Dagan Kosher Pizza'."
+  },
+  "Daisy's Pizza": {
+    "place_id": "ChIJVz7vecr1wokRBMPf2HsZpvk",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Daisy's Pizza'."
+  },
+  "Dani's House of Pizza": {
+    "place_id": "ChIJCeaFFaVgwokRWbrmlcnEGzY",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Dani's House of Pizza'."
+  },
+  "Danny Pizzeria & Restaurant": {
+    "place_id": "ChIJ21Me8wJfwokRJ6uvnGjZNhU",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Danny Pizzeria & Restaurant'."
+  },
+  "Danny's Pizzeria": {
+    "place_id": "ChIJ2bcARv5bwokRhfBdBf8fwHE",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Danny's Pizzeria'."
+  },
+  "Dante's Pizza": {
+    "place_id": "ChIJ18Jx8xtewokRVSm-xhHxWks",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Dante's Pizza'."
+  },
+  "DaVinci Pizzeria": {
+    "place_id": "ChIJDT7saSJFwokR4SzquhN44KY",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'DaVinci Pizzeria'."
+  },
+  "Decades Pizza": {
+    "place_id": "ChIJy-XYyNtfwokRnFoJaxU7k0A",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Decades Pizza'."
+  },
+  "Dee’s": {
+    "place_id": "ChIJHW2sNhxewokRiuHtH0lPjnw",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Dee’s'."
+  },
+  "Delancey Street Pizza": {
+    "place_id": "ChIJW2-VBwBZwokR5jZK-XlRucI",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Delancey Street Pizza'."
+  },
+  "Delizia 73": {
+    "place_id": "ChIJLV624MBYwokRrNLSOolshIQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Delizia 73'."
+  },
+  "Delizia 92": {
+    "place_id": "ChIJmxbBbqVYwokR0dBUCOG4dQ4",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Delizia 92'."
+  },
+  "Dellarocco's Brick Oven Pizza": {
+    "place_id": "ChIJRYqTNEZawokRuSMWeyyinyI",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Dellarocco's Brick Oven Pizza'."
+  },
+  "Delmar Pizzeria": {
+    "place_id": "ChIJUVHdP2REwokRzBptmUw7GdU",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Delmar Pizzeria'."
+  },
+  "Di Fara Pizza": {
+    "place_id": "ChIJM2mGRMhEwokRv1Fy6oFJ570",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Di Fara Pizza'."
+  },
+  "Di Farina Pizzeria": {
+    "place_id": "ChIJZWfyQiRFwokRckKzqShNOUg",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Di Farina Pizzeria'."
+  },
+  "Diamond Slice": {
+    "place_id": "ChIJGRaNcgBZwokRRz5j2tnzOdA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Diamond Slice'."
+  },
+  "Diego's Pizza": {
+    "place_id": "ChIJuaUyiW30wokRTPASlhskl3w",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Diego's Pizza'."
+  },
+  "Dino's Pizzeria (Astoria (Central))": {
+    "place_id": "ChIJeWtbNzdfwokRQdWeC8tUJtI",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Dino's Pizzeria'."
+  },
+  "Dino's Pizzeria (Riverdale-Spuyten Duyvil)": {
+    "place_id": "ChIJZ2eq8k3ywokRVbr_tRlLzfA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Dino's Pizzeria'."
+  },
+  "District Pizza": {
+    "place_id": "ChIJnzaZsoNbwokR0SayUL00NLg",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'District Pizza'."
+  },
+  "DiVino Pizzeria Restaurant": {
+    "place_id": "ChIJ8S1cMoFnwokRvfkSNGyt_6w",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'DiVino Pizzeria Restaurant'."
+  },
+  "DNL Pizza Plus": {
+    "place_id": "ChIJUYZYLNlmwokRs_Tvg796P6o",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'DNL Pizza Plus'."
+  },
+  "Dollar Slice Pizza": {
+    "place_id": "ChIJb-zapu5ZwokRRpj18yyLAIo",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Dollar Slice Pizza'."
+  },
+  "Domino's Pizza": {
+    "place_id": "ChIJcb4X5EhpwokR-zwZ_Tbb2mM",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Domino's Pizza'."
+  },
+  "Don Antonio": {
+    "place_id": "ChIJ0RWk_A5ZwokR-QEzcuKdpP4",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Don Antonio'."
+  },
+  "Dona Cuquita Pizzeria": {
+    "place_id": "ChIJJd4w4FVfwokRdzEHYL6943Y",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Dona Cuquita Pizzeria'."
+  },
+  "Donabella Restaurant Pizzeria": {
+    "place_id": "ChIJK_qHN8X1wokRd8MAOpPJbCA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Donabella Restaurant Pizzeria'."
+  },
+  "Donato's Restaurant & Pizzeria": {
+    "place_id": "ChIJ0U663SFfwokRT7HY9m8Ies0",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Donato's Restaurant & Pizzeria'."
+  },
+  "Doroj Fried Chicken & Pizza": {
+    "place_id": "ChIJn1NwuqpFwokRRn6vabkN110",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Doroj Fried Chicken & Pizza'."
+  },
+  "Double Pie Pizza - Artisanal NY Pizza": {
+    "place_id": "ChIJmZYpLij3wokRp7CJv_pjhIQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Double Pie Pizza - Artisanal NY Pizza'."
+  },
+  "Dreamers Pizza II": {
+    "place_id": "ChIJve2maltZwokRvMMu4b-_JVQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Dreamers Pizza II'."
+  },
+  "Dubai Pizza and Gyro": {
+    "place_id": "ChIJl8ONWnJbwokR4S-9rIdgp6Y",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Dubai Pizza and Gyro'."
+  },
+  "Due Fratelli": {
+    "place_id": "ChIJeXnLW6VfwokR_mY-vDjiSWA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Due Fratelli'."
+  },
+  "East Village Pizza": {
+    "place_id": "ChIJqcgHCJ1ZwokRRmJ-uWL5DAA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'East Village Pizza'."
+  },
+  "Ecce": {
+    "place_id": "ChIJ3yQ-cgBZwokRrutoS0jGy48",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Ecce'."
+  },
+  "El Centenario Pizza": {
+    "place_id": "ChIJtzBRX-pbwokRN-HZcgF1Df8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'El Centenario Pizza'."
+  },
+  "El Forno Pizza & Grill": {
+    "place_id": "ChIJrRzYWX9dwokRM5PnBgPlFoY",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'El Forno Pizza & Grill'."
+  },
+  "El Paisano Pizza & Pasta": {
+    "place_id": "ChIJHU_YhEeLwokRi_J8FTqU6FU",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'El Paisano Pizza & Pasta'."
+  },
+  "El Tanque Trattoria Bar": {
+    "place_id": "ChIJJcp16iL1wokRmgcBqwUrQVM",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'El Tanque Trattoria Bar'."
+  },
+  "Elegante Pizzeria": {
+    "place_id": "ChIJHdmfi1BFwokRVGcI6ri74To",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Elegante Pizzeria'."
+  },
+  "Elegante Restaurant & Pizzeria": {
+    "place_id": "ChIJfdftHUdowokRVbCXKo_CjlQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Elegante Restaurant & Pizzeria'."
+  },
+  "Elements Pizzeria": {
+    "place_id": "ChIJYyzroYhfwokRJHNOeGY9NEQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Elements Pizzeria'."
+  },
+  "Eliot Pizzeria": {
+    "place_id": "ChIJKeEzauVfwokRsMHdG1neehU",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Eliot Pizzeria'."
+  },
+  "Elpis Pizza & Gourmet Food": {
+    "place_id": "ChIJ3XMj6SX3wokR5hKIjOGIXEw",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Elpis Pizza & Gourmet Food'."
+  },
+  "Elys Pizza": {
+    "place_id": "ChIJvfIUrzL1wokRIJfCzU3zR0M",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Elys Pizza'."
+  },
+  "Emilio's of Morris Park": {
+    "place_id": "ChIJOwc5k6X0wokRuoqLo5MLonE",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Emilio's of Morris Park'."
+  },
+  "Emilio's Original Gourmet Pizza": {
+    "place_id": "ChIJKfbnSlvzwokRj2z9pcPfll8",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Emilio's Original Gourmet Pizza'."
+  },
+  "Emilio's Pizza (Throgs Neck-Schuylerville)": {
+    "place_id": "ChIJDWUavz2LwokR4gZL2WX_umY",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Emilio's Pizza'."
+  },
+  "Emilio's Pizza (University Heights (North)-Fordham)": {
+    "place_id": "ChIJw2IYi4XzwokRD_0CTUalQTc",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Emilio's Pizza'."
+  },
+  "Emily (Clinton Hill)": {
+    "place_id": "ChIJYeJEs6RbwokRI9OjBP6hYG8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Emily'."
+  },
+  "Emily (West Village)": {
+    "place_id": "ChIJheDLi5JZwokR3olqGKqz8hI",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Emily'."
+  },
+  "Emmett's": {
+    "place_id": "ChIJqxBUkY1ZwokRM-YtSwwhy1E",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Emmett's'."
+  },
+  "Emmett's on Grove": {
+    "place_id": "ChIJIUmWODtZwokRc33t3aurFco",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Emmett's on Grove'."
+  },
+  "Emmy Squared Pizza: East Village": {
+    "place_id": "ChIJpwiBtkBZwokRiq2qvnN7jEY",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Emmy Squared Pizza: East Village'."
+  },
+  "Emmy Squared Pizza: Park Slope": {
+    "place_id": "ChIJNfAsj71bwokRMUll3VlnScA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Emmy Squared Pizza: Park Slope'."
+  },
+  "Emmy Squared Pizza: Upper East Side": {
+    "place_id": "ChIJo3ImdCVZwokReFP7Bc1M4ag",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Emmy Squared Pizza: Upper East Side'."
+  },
+  "Emmy Squared Pizza: Upper West Side": {
+    "place_id": "ChIJyakJqtJZwokRakZCuB3fq34",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Emmy Squared Pizza: Upper West Side'."
+  },
+  "Enzo's Pizzeria Ristorante": {
+    "place_id": "ChIJmUS1yu5dwokRmvBqcbaS0KE",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Enzo's Pizzeria Ristorante'."
+  },
+  "Espresso Pizzeria": {
+    "place_id": "ChIJaTW51olPwokRtaxXC3NmF54",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Espresso Pizzeria'."
+  },
+  "F&F Pizzeria": {
+    "place_id": "ChIJO32xszpbwokRVr_g36taCbI",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'F&F Pizzeria'."
+  },
+  "F&F Restaurant and Bar": {
+    "place_id": "ChIJ0TIuR1xbwokRyxxUTQqXiPY",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'F&F Restaurant and Bar'."
+  },
+  "Fabio's": {
+    "place_id": "ChIJ26P8lMtZwokRj5CHMBnHtDs",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Fabio's'."
+  },
+  "Family Pizza": {
+    "place_id": "ChIJ9xZV0BRbwokR3zTcDEUDLT4",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Family Pizza'."
+  },
+  "Famosa Pizza": {
+    "place_id": "ChIJH0S5FFf1wokRY9L1v86hcnk",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Famosa Pizza'."
+  },
+  "Famous Famiglia Pizza": {
+    "place_id": "ChIJG_XUfVNYwokRo688OBhScoY",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Famous Famiglia Pizza'."
+  },
+  "Famous Famiglia Pizzeria (East Harlem (South))": {
+    "place_id": "ChIJGzolKqFYwokRZVcI1T-3T-M",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Famous Famiglia Pizzeria'."
+  },
+  "Famous Famiglia Pizzeria (Upper East Side-Lenox Hill-Roosevelt Island)": {
+    "place_id": "ChIJ0ZFXJcJYwokRyxVwkdzWMq4",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Famous Famiglia Pizzeria'."
+  },
+  "Famous Joe Pizzeria": {
+    "place_id": "ChIJl20071RbwokRHgAHsfvCfHI",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Famous Joe Pizzeria'."
+  },
+  "Famous Pizza Express": {
+    "place_id": "ChIJR5nGCuzzwokRjeFuJX6hw9A",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Famous Pizza Express'."
+  },
+  "Farmers Pizza": {
+    "place_id": "ChIJd2vAkEFhwokR53f5q2Eksrs",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Farmers Pizza'."
+  },
+  "Fazio's": {
+    "place_id": "ChIJKTw4Oz1cwokRhJGcxC8tgTw",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Fazio's'."
+  },
+  "Federico’s Pizzeria": {
+    "place_id": "ChIJv3SE2ldFwokR6tOWxndBZpg",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Federico’s Pizzeria'."
+  },
+  "Figlia": {
+    "place_id": "ChIJS5UFORVfwokRKG9pzggm8Cg",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Figlia'."
+  },
+  "FiGo Pizza (Halal)": {
+    "place_id": "ChIJl_O0qA5FwokRESiM9WPf-4k",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'FiGo Pizza (Halal)'."
+  },
+  "Filaga": {
+    "place_id": "ChIJ81QWXL9ZwokRse_zeq7DHrQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Filaga'."
+  },
+  "Fini Pizza": {
+    "place_id": "ChIJs_N6DcFZwokRtBCzGqsNzjs",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Fini Pizza'."
+  },
+  "Five Dreams Pizzeria y Antojitos": {
+    "place_id": "ChIJA12PVwBfwokRrKy0f0EyO7o",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Five Dreams Pizzeria y Antojitos'."
+  },
+  "Flamin' Chicken & Pizza": {
+    "place_id": "ChIJfbVPxgVdwokRUPSHy26HlQ4",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Flamin' Chicken & Pizza'."
+  },
+  "Focaccia Pizza": {
+    "place_id": "ChIJP5edyJ5FwokR6eMajVE7j54",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Focaccia Pizza'."
+  },
+  "Fontana Famous Pizza & Gyro": {
+    "place_id": "ChIJteCcddBhwokR0x_Pn5jFoUY",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Fontana Famous Pizza & Gyro'."
+  },
+  "Fontana Pizzeria": {
+    "place_id": "ChIJo3Od-4VewokRpgSgvnceNa8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Fontana Pizzeria'."
+  },
+  "Forest Hills Pizzeria": {
+    "place_id": "ChIJZf1dSnRfwokRf0d-k92G3Fk",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Forest Hills Pizzeria'."
+  },
+  "Fornino": {
+    "place_id": "ChIJx1Bo1EBZwokRUZ_xdNzvcLY",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Fornino'."
+  },
+  "Frank's Original Pizza Italia": {
+    "place_id": "ChIJPUlVmtH0wokRIRxHwxvTj6k",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Frank's Original Pizza Italia'."
+  },
+  "Frank's Pizza (Canarsie)": {
+    "place_id": "ChIJT2gD_LdcwokR-f-r-Gmd0yo",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Frank's Pizza'."
+  },
+  "Frank's Pizza (Marine Park-Mill Basin-Bergen Beach)": {
+    "place_id": "ChIJexc-vFlDwokRVQdxLblvT2Q",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Frank's Pizza'."
+  },
+  "Frank's Pizza (Pelham Bay-Country Club-City Island)": {
+    "place_id": "ChIJIUgK9lGLwokRks_WipIpr8o",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Frank's Pizza'."
+  },
+  "Frank's Pizza (Throgs Neck-Schuylerville)": {
+    "place_id": "ChIJ7SembhiLwokRqF5B8wZWhGA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Frank's Pizza'."
+  },
+  "Frankie's Brooklyn Pizza": {
+    "place_id": "ChIJbazbYQBZwokRUewfiVS8A2o",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Frankie's Brooklyn Pizza'."
+  },
+  "Frankie's of Bay Ridge": {
+    "place_id": "ChIJa7IV_wxFwokRbHCdp1ZAb5o",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Frankie's of Bay Ridge'."
+  },
+  "Fratelli's Pizzeria": {
+    "place_id": "ChIJTW8Sqi9gwokRR7KlN6qcm2E",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Fratelli's Pizzeria'."
+  },
+  "Fratelli’s Pizzeria": {
+    "place_id": "ChIJdzBE2xlFwokR57eLfAzO4kQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Fratelli’s Pizzeria'."
+  },
+  "Fratilli's Pizza": {
+    "place_id": "ChIJ7xJUhgX1wokRzz0vicS9T_o",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Fratilli's Pizza'."
+  },
+  "Freddy’s Pizza Whitestone": {
+    "place_id": "ChIJd_XeWCBgwokRS3NHrN5NM2U",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Freddy’s Pizza Whitestone'."
+  },
+  "Frenzie Wine & Pizza": {
+    "place_id": "ChIJ5z27RABbwokROplvV1WLoFY",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Frenzie Wine & Pizza'."
+  },
+  "Fresco's Pizzeria": {
+    "place_id": "ChIJs_iXmaf2wokRBO0CGvrb_4Y",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Fresco's Pizzeria'."
+  },
+  "Fresh Meadows Pizza": {
+    "place_id": "ChIJZX2-brthwokRNBQ1996WegU",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Fresh Meadows Pizza'."
+  },
+  "Frico on 2nd": {
+    "place_id": "ChIJcWtBQjVZwokR-Bf6_HhBObc",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Frico on 2nd'."
+  },
+  "Front Street Pizza": {
+    "place_id": "ChIJQeysWzFawokR9YIRfdqeIw8",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Front Street Pizza'."
+  },
+  "Gaby fresh pizzeria & restaurant": {
+    "place_id": "ChIJ2VTg3DthwokRqrd2-6njO48",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Gaby fresh pizzeria & restaurant'."
+  },
+  "Gaby's Pizza": {
+    "place_id": "ChIJ1U4Yc3dhwokRARHDgoiFe8g",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Gaby's Pizza'."
+  },
+  "GANNI'S PIZZERIA": {
+    "place_id": "ChIJz6mi8-pbwokRQdxePCgAn9A",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'GANNI'S PIZZERIA'."
+  },
+  "Garlic New York Pizza Bar": {
+    "place_id": "ChIJFe1v6wVZwokR9IkbpwFaK-w",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Garlic New York Pizza Bar'."
+  },
+  "Genesis Pizza": {
+    "place_id": "ChIJiaKhzu1gwokRDFkPIo35E4A",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Genesis Pizza'."
+  },
+  "Georgie's Pizza and Restaurant": {
+    "place_id": "ChIJ0clEGjPzwokRFLj4GgrGzuM",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Georgie's Pizza and Restaurant'."
+  },
+  "Gia's Pizza": {
+    "place_id": "ChIJsSZu3s1fwokRcwcAEia--lo",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Gia's Pizza'."
+  },
+  "Gigi's Pizzeria - Whitestone": {
+    "place_id": "ChIJM3wJ5YaKwokRZgijtUBSt9I",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Gigi's Pizzeria - Whitestone'."
+  },
+  "Gino's": {
+    "place_id": "ChIJ1Wmna35nwokRTaAs8qAaCok",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Gino's'."
+  },
+  "Gino's of Kissena": {
+    "place_id": "ChIJFxnczeNhwokRhKZONzlzfLA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Gino's of Kissena'."
+  },
+  "Gino's of Middle Village Pizza": {
+    "place_id": "ChIJxWmCB0NewokRfNHXkiP5O0g",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Gino's of Middle Village Pizza'."
+  },
+  "Gino's of Whitestone": {
+    "place_id": "ChIJq3UGtf-LwokRJF0zBvGG4vs",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Gino's of Whitestone'."
+  },
+  "Gino’s Pizzeria and Restaurant": {
+    "place_id": "ChIJbyBE-TxfwokRf05XdyZAKrs",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Gino’s Pizzeria and Restaurant'."
+  },
+  "Giovani's Big Pizza": {
+    "place_id": "ChIJrZnZY7L1wokRiUEXQqiT-_A",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Giovani's Big Pizza'."
+  },
+  "Giuseppina's": {
+    "place_id": "ChIJo67U5-ZawokRPfORVM3NpTo",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Giuseppina's'."
+  },
+  "Glendale Pizza": {
+    "place_id": "ChIJnWxUUH9ewokRs17t6FEXRIs",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Glendale Pizza'."
+  },
+  "Golden Pizza": {
+    "place_id": "ChIJkZQHNML1wokRlZkicQDNaEE",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Golden Pizza'."
+  },
+  "GoodFellas pizzeria of SunnySide": {
+    "place_id": "ChIJOyxoDfxfwokR-lOe_a6c3C4",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'GoodFellas pizzeria of SunnySide'."
+  },
+  "Gotta Getta Pizza": {
+    "place_id": "ChIJVVVFNmv0wokRssdueDOUpUk",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Gotta Getta Pizza'."
+  },
+  "Grace Pizza": {
+    "place_id": "ChIJIRIFknhewokRhq7oboGywqE",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Grace Pizza'."
+  },
+  "Grand Street Pizza": {
+    "place_id": "ChIJKdh7frRZwokR7bY0xRFv2Mg",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Grand Street Pizza'."
+  },
+  "Gravesend Pizza": {
+    "place_id": "ChIJkXBrKvtbwokRvTa7AoOqOxc",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Gravesend Pizza'."
+  },
+  "Graziella Pizza": {
+    "place_id": "ChIJR4Ym99VhwokR0w7llLPbqSA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Graziella Pizza'."
+  },
+  "Graziella's of Brooklyn Wood Burning Pizza": {
+    "place_id": "ChIJBYFUublbwokROz7e4jYbvNI",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Graziella's of Brooklyn Wood Burning Pizza'."
+  },
+  "Green Olive Kosher Pizza and Falafel": {
+    "place_id": "ChIJQ-PjfD1iwokRiLCSMPIgunQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Green Olive Kosher Pizza and Falafel'."
+  },
+  "Greenpoint’s Original Italian Pizza": {
+    "place_id": "ChIJ2TRZfsdZwokRGWeqXmzHJ-c",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Greenpoint’s Original Italian Pizza'."
+  },
+  "Grimaldi's Pizzeria": {
+    "place_id": "ChIJgzfayTBawokR9jTsF6hLf40",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Grimaldi's Pizzeria'."
+  },
+  "Grotta Azzurra": {
+    "place_id": "ChIJf-rmUg9FwokRGk2hH0taSbg",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Grotta Azzurra'."
+  },
+  "Gus's Pizzeria": {
+    "place_id": "ChIJXyxksXRFwokRkS0d37VDTf0",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Gus's Pizzeria'."
+  },
+  "Gyro Uno Pizzeria": {
+    "place_id": "ChIJ1f3zC0BfwokRM-kAvUg22Rg",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Gyro Uno Pizzeria'."
+  },
+  "Halal Gyro Pizza Chicken Brooklyn | Jay's Quick Bites": {
+    "place_id": "ChIJDyJAKqhEwokR9E3lutRq5ok",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Halal Gyro Pizza Chicken Brooklyn | Jay's Quick Bites'."
+  },
+  "Halal King Pizza": {
+    "place_id": "ChIJKePlDQD1wokRzFQLGMYBXqw",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Halal King Pizza'."
+  },
+  "Halal Nashville Fried Chicken and Pizza": {
+    "place_id": "ChIJp335HqhfwokRS80p4WzuBVg",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Halal Nashville Fried Chicken and Pizza'."
+  },
+  "healthy choice pizza cafe": {
+    "place_id": "ChIJRaR_7tX3wokRiGfP3j1K9cs",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'healthy choice pizza cafe'."
+  },
+  "Heritage Grand Restaurant and Pizza Bar": {
+    "place_id": "ChIJ7d7HCIRZwokRAx1fZL6-MsA",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Heritage Grand Restaurant and Pizza Bar'."
+  },
+  "Hoek Pizza": {
+    "place_id": "ChIJ-ZxhkIhawokR0JRRO9Hd3uI",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Hoek Pizza'."
+  },
+  "Hots Pizza": {
+    "place_id": "ChIJz-k_eCFbwokROiYtloGJ3wo",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Hots Pizza'."
+  },
+  "Il Bel Paese Pizzeria & Trattoria": {
+    "place_id": "ChIJZ7PmMpFdwokRM63h99Bp9Xc",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Il Bel Paese Pizzeria & Trattoria'."
+  },
+  "Il Leone": {
+    "place_id": "ChIJPfIvuXRbwokRmbK7itcqr9A",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Il Leone'."
+  },
+  "Il Mattone": {
+    "place_id": "ChIJ2RviqPVZwokRWs45Lw5qDNI",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Il Mattone'."
+  },
+  "Il Miglio Brick Oven Pizzeria & Italian Restaurant": {
+    "place_id": "ChIJ79lCrc1YwokR4ZW60HMyniw",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Il Miglio Brick Oven Pizzeria & Italian Restaurant'."
+  },
+  "Il Porto Ristorante & Wood Fired Pizza": {
+    "place_id": "ChIJ0-dXHT1awokRJheRlO0dyjc",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Il Porto Ristorante & Wood Fired Pizza'."
+  },
+  "Il Sapore Restaurant & Pizzeria": {
+    "place_id": "ChIJ-2GoTACJwokReow0XOKySc8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Il Sapore Restaurant & Pizzeria'."
+  },
+  "Inwood Pizza": {
+    "place_id": "ChIJVd0Zhuf1wokRS0BbGntBnVY",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Inwood Pizza'."
+  },
+  "iPizzaNY": {
+    "place_id": "ChIJia7BkypZwokRrxgrK8Xza4Y",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'iPizzaNY'."
+  },
+  "Italia Pizza": {
+    "place_id": "ChIJxYOzw_xEwokRqlk2KzrBIWA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Italia Pizza'."
+  },
+  "Italian Village Pizza & Restaurant": {
+    "place_id": "ChIJ8yF04LhYwokRqO1yxp4iSQA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Italian Village Pizza & Restaurant'."
+  },
+  "Ivana's Pizzeria": {
+    "place_id": "ChIJd8ZDTYf0wokR8YwEmWI0N60",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Ivana's Pizzeria'."
+  },
+  "J & D Pizza": {
+    "place_id": "ChIJk-Oi2TNewokRRbD8TTDj7LQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'J & D Pizza'."
+  },
+  "J & R Pizzeria": {
+    "place_id": "ChIJ5WkK05VEwokRex7KpyeEbYU",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'J & R Pizzeria'."
+  },
+  "J & V Pizzeria": {
+    "place_id": "ChIJ4TjsMiJFwokRih1T2YTQNQE",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'J & V Pizzeria'."
+  },
+  "J's Pizza": {
+    "place_id": "ChIJswa6QYFZwokRrujfHaIYk38",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'J's Pizza'."
+  },
+  "J2 Pizza": {
+    "place_id": "ChIJ1_WnoidFwokRReO1uB00pgU",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'J2 Pizza'."
+  },
+  "Jax Pizza Joint": {
+    "place_id": "ChIJ-QaVTQpZwokR-ZEQ5kXrWAM",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Jax Pizza Joint'."
+  },
+  "Jay's Pizza": {
+    "place_id": "ChIJCWZCRwBbwokRiS1WLrAtoZA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Jay's Pizza'."
+  },
+  "Jentana's": {
+    "place_id": "ChIJJViFajNFwokRIHD0z7i6ewE",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Jentana's'."
+  },
+  "Jerome Pizza Pasta": {
+    "place_id": "ChIJjRnBJ3bzwokRl7iHX8BgrZI",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Jerome Pizza Pasta'."
+  },
+  "Jerry's Pizza": {
+    "place_id": "ChIJtZyHQjbzwokR10GYuw3RoRs",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Jerry's Pizza'."
+  },
+  "Jerusalem Cafe": {
+    "place_id": "ChIJDzPlkKtZwokRNarnEbpnQdY",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Jerusalem Cafe'."
+  },
+  "Jimy's Pizza Corp": {
+    "place_id": "ChIJyZwQYgvzwokRnyQXLilTqaA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Jimy's Pizza Corp'."
+  },
+  "Jo Jo Pizza": {
+    "place_id": "ChIJz-jmqvr0wokRJnWFaT0hoEI",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Jo Jo Pizza'."
+  },
+  "Joe & John's Pizzeria": {
+    "place_id": "ChIJd9zJklRdwokRfiSIb-LkvJM",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Joe & John's Pizzeria'."
+  },
+  "Joe & Pat's NYC": {
+    "place_id": "ChIJxaI7kZ1ZwokR0Mjh_cJc5jI",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Joe & Pat's NYC'."
+  },
+  "Joe & Sal's Pizza": {
+    "place_id": "ChIJ-ZmXxXRbwokR9nPGse1fwTs",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Joe & Sal's Pizza'."
+  },
+  "Joe and Sal's Pizzeria (Fort Greene)": {
+    "place_id": "ChIJ5cuku29bwokR2YvqGyNqWh4",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Joe and Sal's Pizzeria (Fort Greene)'."
+  },
+  "Joe's Little Italy Pizza": {
+    "place_id": "ChIJ_RGXsIb0wokRxaqQ1Z_fPkE",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Joe's Little Italy Pizza'."
+  },
+  "Joe's Pizza (Chelsea-Hudson Yards)": {
+    "place_id": "ChIJaVsOLgBZwokRaoYOS1JpO_k",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Joe's Pizza'."
+  },
+  "Joe's Pizza (East Village)": {
+    "place_id": "ChIJCWif3p5ZwokRwiawXpWqqXE",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Joe's Pizza'."
+  },
+  "Joe's Pizza (Pelham Bay-Country Club-City Island)": {
+    "place_id": "ChIJW3m4gVqLwokRmQI--LHXow8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Joe's Pizza'."
+  },
+  "Joe's Pizza (Soundview-Bruckner-Bronx River)": {
+    "place_id": "ChIJl7kQ77_0wokRW1tyHJZMFiQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Joe's Pizza'."
+  },
+  "Joe's Pizza (Wakefield-Woodlawn)": {
+    "place_id": "ChIJ8bT7ESfzwokRqAoOIWUZE68",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Joe's Pizza'."
+  },
+  "Joe's Pizza (West Village)": {
+    "place_id": "ChIJ8Q2WSpJZwokRQz-bYYgEskM",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Joe's Pizza'."
+  },
+  "Joe's Pizza (Williamsburg)": {
+    "place_id": "ChIJ_djiBl5ZwokRCIEFp14qGYw",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Joe's Pizza'."
+  },
+  "Joe's Pizza Broadway": {
+    "place_id": "ChIJifIePKtZwokRVZ-UdRGkZzs",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Joe's Pizza Broadway'."
+  },
+  "Joe's Pizza Ridgewood": {
+    "place_id": "ChIJ7XYBGZ1ewokRHK2Xx3XD44A",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Joe's Pizza Ridgewood'."
+  },
+  "Joe's Pizzeria": {
+    "place_id": "ChIJmdJnm79dwokRYd2K5lt_qDY",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Joe's Pizzeria'."
+  },
+  "Joey's Pizza": {
+    "place_id": "ChIJg2hCifNewokRgZeyoDPNgfg",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Joey's Pizza'."
+  },
+  "Joe’s Pizza": {
+    "place_id": "ChIJqdNaaBVbwokRLTafYrQlZI8",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Joe’s Pizza'."
+  },
+  "John & Joe's Pizzeria and Restaurant": {
+    "place_id": "ChIJLc1b4871wokRfsjAm_SYNf0",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'John & Joe's Pizzeria and Restaurant'."
+  },
+  "John's Giovanni's Pizza & Restaurant": {
+    "place_id": "ChIJu9o9Ntv1wokRyQGmk097JOk",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'John's Giovanni's Pizza & Restaurant'."
+  },
+  "John's of Bleecker Street": {
+    "place_id": "ChIJuW43oZNZwokRdE5tLzpuykE",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'John's of Bleecker Street'."
+  },
+  "John's Pizzeria (Elmhurst)": {
+    "place_id": "ChIJi0aiQVFewokRbkOlANqMQ-E",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'John's Pizzeria'."
+  },
+  "John's Pizzeria (Jamaica Hills-Briarwood)": {
+    "place_id": "ChIJs3DnuehgwokRIlYxf7pBB2M",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'John's Pizzeria'."
+  },
+  "John's Pizzeria of Times Square": {
+    "place_id": "ChIJBSESh1RYwokRyHcVnrG7JWo",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'John's Pizzeria of Times Square'."
+  },
+  "Jonny's Pizza": {
+    "place_id": "ChIJJyISDsdZwokR_67UFUsXMsE",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Jonny's Pizza'."
+  },
+  "Juanito's Pizza": {
+    "place_id": "ChIJrRGg3K9dwokRR3iPvfg7pnY",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Juanito's Pizza'."
+  },
+  "Jules": {
+    "place_id": "ChIJmU6XS9dbwokR4yrj9VLMYVU",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Jules'."
+  },
+  "Jules Pizza": {
+    "place_id": "ChIJF5d2UABFwokRmso-jwbcoKw",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Jules Pizza'."
+  },
+  "Juliana’s": {
+    "place_id": "ChIJAQr5tjBawokRBBESUv8Tw5I",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Juliana’s'."
+  },
+  "Kaff Kafe": {
+    "place_id": "ChIJtwa5tyhFwokRVnJSVx4xyws",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Kaff Kafe'."
+  },
+  "Katonah Pizza & Pasta": {
+    "place_id": "ChIJEQjQWeDywokRtEGcYaJgqAY",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Katonah Pizza & Pasta'."
+  },
+  "Kennedy Fried Chicken & Pizza (218 E 165th St)": {
+    "place_id": "ChIJNQBvVTH0wokR6KbGZMCZkMY",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Kennedy Fried Chicken & Pizza'."
+  },
+  "Kennedy Fried Chicken & Pizza (934 Morris Ave)": {
+    "place_id": "ChIJ1c_uuor1wokRDURW-MEYOEE",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Kennedy Fried Chicken & Pizza'."
+  },
+  "Kesté Pizza e Vino": {
+    "place_id": "ChIJ6ffdpJNZwokRmcafdROM5q0",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Kesté Pizza e Vino'."
+  },
+  "King's Pizza": {
+    "place_id": "ChIJmziUmpREwokRwO4MkiWT_sI",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'King's Pizza'."
+  },
+  "Kingston Pizza Kosher": {
+    "place_id": "ChIJG8DhUHlbwokR47RDhS-gjMM",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Kingston Pizza Kosher'."
+  },
+  "Knapp Pizza III": {
+    "place_id": "ChIJibE73_pEwokR-D4LYmJ2tWI",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Knapp Pizza III'."
+  },
+  "Knapp Street Pizza": {
+    "place_id": "ChIJmdIizGJDwokRKoQjW4-3QYQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Knapp Street Pizza'."
+  },
+  "Korner Pizza": {
+    "place_id": "ChIJ-0hC1yhbwokRZx27JHCZlZY",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Korner Pizza'."
+  },
+  "Koronet Pizza (Morningside Heights)": {
+    "place_id": "ChIJIbOVdzv2wokRBGLNSQMk2FI",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Koronet Pizza'."
+  },
+  "Koronet Pizza (Upper East Side-Carnegie Hill)": {
+    "place_id": "ChIJnW2FSJhZwokRR_3r2dtgfOQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Koronet Pizza'."
+  },
+  "Kosher Mezze Pizzeria & Sushi": {
+    "place_id": "ChIJx6qYftpfwokRxnTv_05A1m8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Kosher Mezze Pizzeria & Sushi'."
+  },
+  "Kosher Pizza King": {
+    "place_id": "ChIJH51T8tJEwokRpt6KiVcoOOQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Kosher Pizza King'."
+  },
+  "Krave It Pizza & Sandwich Joint (Bayside)": {
+    "place_id": "ChIJX9oyBOBhwokRtNomVphsklY",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Krave It Pizza & Sandwich Joint'."
+  },
+  "Krave It Pizza & Sandwich Joint (East Williamsburg)": {
+    "place_id": "ChIJQaEamoJdwokRT78HSABqDGA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Krave It Pizza & Sandwich Joint'."
+  },
+  "Krispy Pizza": {
+    "place_id": "ChIJFXKydz9FwokRnHG_4a9z8Gc",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Krispy Pizza'."
+  },
+  "Krunchy Krust Pizza & Wings (Zabiha Halal, HMS CERT.)": {
+    "place_id": "ChIJL0fxzeVjwokRewz1jbvtnME",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Krunchy Krust Pizza & Wings (Zabiha Halal, HMS CERT.)'."
+  },
+  "L&B Spumoni Gardens": {
+    "place_id": "ChIJ67MPr4JbwokRkmqWUXvYyTY",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'L&B Spumoni Gardens'."
+  },
+  "L' Ora Della Pizza": {
+    "place_id": "ChIJrRMY5jj3wokRhgLdjuBE1Zs",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'L' Ora Della Pizza'."
+  },
+  "L'industrie Pizzeria": {
+    "place_id": "ChIJQ-hJIuBbwokRRUdquw_5w5U",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'L'industrie Pizzeria'."
+  },
+  "La Amistad": {
+    "place_id": "ChIJ68XkLQL2wokROs2Lx11HVFE",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'La Amistad'."
+  },
+  "La Bella Mariella": {
+    "place_id": "ChIJ506iJpBewokRowmDMZlSgH4",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'La Bella Mariella'."
+  },
+  "La Bella Pizza": {
+    "place_id": "ChIJnwF10A5FwokRNx-eCVBpfjQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'La Bella Pizza'."
+  },
+  "La Bella Pizza Express": {
+    "place_id": "ChIJwW-jIwZFwokRiP2RpIq-WmI",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'La Bella Pizza Express'."
+  },
+  "La Bona Pizza & Pasta": {
+    "place_id": "ChIJPwJohrFdwokRd4H9BKhhPLw",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'La Bona Pizza & Pasta'."
+  },
+  "La Casa Del Panuozzo and brick oven pizza": {
+    "place_id": "ChIJ1T-YPgBbwokRnC4eDJvhStk",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'La Casa Del Panuozzo and brick oven pizza'."
+  },
+  "La Citta Pizzeria": {
+    "place_id": "ChIJfac6yh1ZwokR_rNvblAaGQw",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'La Citta Pizzeria'."
+  },
+  "La Mozzarella Pizzeria": {
+    "place_id": "ChIJzVb4EQBfwokRT-qJ6QxrdL4",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'La Mozzarella Pizzeria'."
+  },
+  "La Nostra Pizzeria": {
+    "place_id": "ChIJd1UoNAH2wokRkQ7Bl9Q5lgE",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'La Nostra Pizzeria'."
+  },
+  "La Pizza Italia (East Midtown-Turtle Bay)": {
+    "place_id": "ChIJXQnk4u9ZwokRtSfoYWJXiUo",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'La Pizza Italia'."
+  },
+  "La Pizza Italia (Upper West Side (Central))": {
+    "place_id": "ChIJp5BpVxhZwokRttSyPsL_KP0",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'La Pizza Italia'."
+  },
+  "La Pizza Italia🇮🇹 (East Village)": {
+    "place_id": "ChIJnbjJBi1ZwokRlZHdz1DzzlQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'La Pizza Italia🇮🇹'."
+  },
+  "La Pizza Italia🇮🇹 (Park Slope)": {
+    "place_id": "ChIJw_JRfAtbwokRzeLVh7iXYSs",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'La Pizza Italia🇮🇹'."
+  },
+  "La Pizza Roma🇮🇹": {
+    "place_id": "ChIJC3TVdgBZwokRqe5SxBqDTRk",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'La Pizza Roma🇮🇹'."
+  },
+  "La Rondine Pizza": {
+    "place_id": "ChIJMT9JWL1gwokRX-X0gp6wyDk",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'La Rondine Pizza'."
+  },
+  "La Strada Pizzeria": {
+    "place_id": "ChIJhdzrRDNFwokRLY-gPqtHAm8",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'La Strada Pizzeria'."
+  },
+  "La Traviata Pizzeria": {
+    "place_id": "ChIJ-4YKz4pYwokR8E_PydQfOCE",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'La Traviata Pizzeria'."
+  },
+  "La Vera": {
+    "place_id": "ChIJaYy9muH3wokR9BOhleYWhYs",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'La Vera'."
+  },
+  "La Villa": {
+    "place_id": "ChIJHbRlaW1FwokRkXiBnAWtMdQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'La Villa'."
+  },
+  "La Villa Pizzeria (Howard Beach-Lindenwood)": {
+    "place_id": "ChIJbZkoe4VdwokRJG6hyrpazSw",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'La Villa Pizzeria'."
+  },
+  "La Villa Pizzeria (Marine Park-Mill Basin-Bergen Beach)": {
+    "place_id": "ChIJ3T0blTdDwokRULk0sU4iCpw",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'La Villa Pizzeria'."
+  },
+  "La Villa Pizzeria (Park Slope)": {
+    "place_id": "ChIJyXI4PwBbwokRHipo5L9uCHc",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'La Villa Pizzeria'."
+  },
+  "La Vita": {
+    "place_id": "ChIJi2E326VYwokRoZdkikPr2hA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'La Vita'."
+  },
+  "La-Bella Pizza": {
+    "place_id": "ChIJe0o6DSZcwokR66yeqAD6qMo",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'La-Bella Pizza'."
+  },
+  "Lala’s Brooklyn Apizza": {
+    "place_id": "ChIJsXaoLSJZwokRiCdsUWsmBvM",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Lala’s Brooklyn Apizza'."
+  },
+  "Lamonte Pizza- Williamsburg": {
+    "place_id": "ChIJg12aWQBZwokR2XOmJ5P3_e8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Lamonte Pizza- Williamsburg'."
+  },
+  "Lanfranco's Pizza Inn": {
+    "place_id": "ChIJDVVSSAJbwokR1llejwq9bG8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Lanfranco's Pizza Inn'."
+  },
+  "LaVista Pizza": {
+    "place_id": "ChIJ09mjPJpZwokR3bJj4XzKEkY",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'LaVista Pizza'."
+  },
+  "LaVista Pizza (10th Ave)": {
+    "place_id": "ChIJmZBUe-xZwokRfiElcdwho_E",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'LaVista Pizza (10th Ave)'."
+  },
+  "Lazzara's Pizza Cafe": {
+    "place_id": "ChIJASwLqU9ZwokRAoIgy6k2RgY",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Lazzara's Pizza Cafe'."
+  },
+  "Ledo Pizza": {
+    "place_id": "ChIJAeDmF95ZwokR7Y8_D4y4wGc",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Ledo Pizza'."
+  },
+  "Lefrak Pizza": {
+    "place_id": "ChIJcfxdOjVewokRWL9IR2Me9ig",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Lefrak Pizza'."
+  },
+  "Lenny & John's Pizza": {
+    "place_id": "ChIJq84YjVdDwokReMwWNzpN54w",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Lenny & John's Pizza'."
+  },
+  "Leo": {
+    "place_id": "ChIJwW2hRvJZwokR2SJYVjP97v8",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Leo'."
+  },
+  "Leonardo’s Pizza - Sunnyside, Queens.": {
+    "place_id": "ChIJ8ctuqdJfwokR3TYF0opL-pE",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Leonardo’s Pizza - Sunnyside, Queens.'."
+  },
+  "Leone's Pizzeria": {
+    "place_id": "ChIJwc5FLdhdwokRdBse9cQw0Ko",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Leone's Pizzeria'."
+  },
+  "Liberty Pizza": {
+    "place_id": "ChIJ4-EiqLhbwokRqHZktneH7cI",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Liberty Pizza'."
+  },
+  "Lil' Frankie's": {
+    "place_id": "ChIJK2OWqJxZwokRVvZekLjy2wk",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Lil' Frankie's'."
+  },
+  "Little Caesars Pizza": {
+    "place_id": "ChIJE6t5DyD0wokRCyrcugFA_8g",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Little Caesars Pizza'."
+  },
+  "Little Charli": {
+    "place_id": "ChIJi9KyP7JZwokRODCiGhV2_KI",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Little Charli'."
+  },
+  "Little Italy": {
+    "place_id": "ChIJHc_ElfdbwokRMvOuDmgndS4",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Little Italy'."
+  },
+  "Little Italy Pizza (167 W 48th St)": {
+    "place_id": "ChIJH5boACdZwokRxOeHa1vo00A",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Little Italy Pizza'."
+  },
+  "Little Italy Pizza (55 W 45th St)": {
+    "place_id": "ChIJ42SVvf9YwokRD35keDIYqj4",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Little Italy Pizza'."
+  },
+  "Little Italy Pizza (Hell's Kitchen)": {
+    "place_id": "ChIJ6xGn8ppZwokRvh2JOXzSsuo",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Little Italy Pizza'."
+  },
+  "Little Italy Pizza (Midtown South-Flatiron-Union Square)": {
+    "place_id": "ChIJj5R4TqhZwokRuxkrhtALBKk",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Little Italy Pizza'."
+  },
+  "Little Italy Pizza (Tribeca-Civic Center)": {
+    "place_id": "ChIJDYX_wRhawokRJQ3THIhqAiw",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Little Italy Pizza'."
+  },
+  "Little Italy Pizza III": {
+    "place_id": "ChIJCxdJV5hZwokRoBWzilBPDMs",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Little Italy Pizza III'."
+  },
+  "Little Italy Pizzeria and Deli": {
+    "place_id": "ChIJozrpOT1awokRIvVfcODFYvg",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Little Italy Pizzeria and Deli'."
+  },
+  "Little Pizza": {
+    "place_id": "ChIJ3TSu7J5fwokRT2WuEcSacgY",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Little Pizza'."
+  },
+  "Little Pizza Parlor": {
+    "place_id": "ChIJpcw2l_ZbwokR_5K-hvvE8j4",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Little Pizza Parlor'."
+  },
+  "Little Plaza Pizza": {
+    "place_id": "ChIJa1Wzwm1bwokRJz0Ut4Qk9uc",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Little Plaza Pizza'."
+  },
+  "Ljubo's Pizza": {
+    "place_id": "ChIJrdNs3rL0wokR3iiLWc1_n9k",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Ljubo's Pizza'."
+  },
+  "Lo Duca Pizza": {
+    "place_id": "ChIJcadf4zRbwokRpzEvFS9-_6Q",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Lo Duca Pizza'."
+  },
+  "Lombardi's": {
+    "place_id": "ChIJp-cWE4pZwokRmUI8_BIF8dg",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Lombardi's'."
+  },
+  "Lona's Pizza": {
+    "place_id": "ChIJde1IJm7zwokR8DRz3hfpZqY",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Lona's Pizza'."
+  },
+  "Loretta's Pizza": {
+    "place_id": "ChIJ8yVV-2mLwokRLAAhn7mByp4",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Loretta's Pizza'."
+  },
+  "Louie & Ernie's Pizza": {
+    "place_id": "ChIJHaL2lUWLwokRaeoqV_Sr8KM",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Louie & Ernie's Pizza'."
+  },
+  "Louie's": {
+    "place_id": "ChIJxUnkValfwokRiMyos0C4j1M",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Louie's'."
+  },
+  "LTD Pizza and Bar": {
+    "place_id": "ChIJFa2M95VZwokR7QQoFSXCeoE",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'LTD Pizza and Bar'."
+  },
+  "Lucali": {
+    "place_id": "ChIJ395CMVlawokRt2oLH_8zmvI",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Lucali'."
+  },
+  "Luchini Italian": {
+    "place_id": "ChIJvTrt6vhZwokR1E8To6Naxa0",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Luchini Italian'."
+  },
+  "Lucia of Gramercy": {
+    "place_id": "ChIJ083TOwBZwokRuDx6m-g2sJA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Lucia of Gramercy'."
+  },
+  "Lucia Pizza (Flushing-Willets Point)": {
+    "place_id": "ChIJ05JUTBBgwokR5r9N-VKn6Rg",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Lucia Pizza'."
+  },
+  "Lucia Pizza (Jackson Heights)": {
+    "place_id": "ChIJn2cFpM1fwokR2WVsgrOdZMw",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Lucia Pizza'."
+  },
+  "Lucia Pizza Of Avenue X": {
+    "place_id": "ChIJH7c1LlRFwokRtRjkmMt5Wcw",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Lucia Pizza Of Avenue X'."
+  },
+  "Lucia Pizza Of SoHo": {
+    "place_id": "ChIJt2LXGrlZwokRCEWTvpTyp5k",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Lucia Pizza Of SoHo'."
+  },
+  "Lucia Pizza Of UES": {
+    "place_id": "ChIJxUUbO2RZwokRKRObghL09nI",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Lucia Pizza Of UES'."
+  },
+  "Lucia Pizza Of UWS": {
+    "place_id": "ChIJIXqr-tJZwokRdlnZvl2Sgis",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Lucia Pizza Of UWS'."
+  },
+  "Luciano’s Pizza": {
+    "place_id": "ChIJIyiwrqX0wokR1x1J2xWMNsg",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Luciano’s Pizza'."
+  },
+  "Lucille's Coffee and Cocktails": {
+    "place_id": "ChIJbblrGCX3wokRM4FasdVVFio",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Lucille's Coffee and Cocktails'."
+  },
+  "Lucky Charlie": {
+    "place_id": "ChIJkfz0ZQBdwokRPW3d3YJZbog",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Lucky Charlie'."
+  },
+  "Luigi's Pizza & Pasta": {
+    "place_id": "ChIJo04Bh0HzwokRvE84CZGsaN0",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Luigi's Pizza & Pasta'."
+  },
+  "Luigi's Pizza (Brighton Beach)": {
+    "place_id": "ChIJM-veimlEwokRCK4d56Lr7iQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Luigi's Pizza'."
+  },
+  "Luigi's Pizza (Sunset Park (West))": {
+    "place_id": "ChIJV__HFOZawokRBgRgfCsQ28I",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Luigi's Pizza'."
+  },
+  "Luigi's Pizzeria (Clinton Hill)": {
+    "place_id": "ChIJl4c_NblbwokRZtT7oqEMZn4",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Luigi's Pizzeria'."
+  },
+  "Luigi's Pizzeria (Madison)": {
+    "place_id": "ChIJ3cGyP4xEwokROZgyYo7MvsQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Luigi's Pizzeria'."
+  },
+  "Luigi’s Pizza (Ozone Park (North))": {
+    "place_id": "ChIJd1uMC1ZnwokR2hgIB8OVuVA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Luigi’s Pizza'."
+  },
+  "Luigi’s Pizza (Sunset Park (West))": {
+    "place_id": "ChIJO-XSRLZawokRxWbXV_l0giQ",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Luigi’s Pizza'."
+  },
+  "Luke's Pizza": {
+    "place_id": "ChIJtyQDpFf0wokRA_-NwnfwxPc",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Luke's Pizza'."
+  },
+  "Lulu's Halal Pizza": {
+    "place_id": "ChIJpU9h8cJfwokRGO7PSz4fc2Q",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Lulu's Halal Pizza'."
+  },
+  "Luna Kings Pizzeria": {
+    "place_id": "ChIJC3y1luxEwokRDJ0rMeKwemM",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Luna Kings Pizzeria'."
+  },
+  "Luna Pizza & Italian Cuisine": {
+    "place_id": "ChIJeQZ6sqCNwokRk1wXW8Bod7g",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Luna Pizza & Italian Cuisine'."
+  },
+  "Lunetta": {
+    "place_id": "ChIJ5Q-Ra6BZwokRd1gGerJ74s8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Lunetta'."
+  },
+  "Lupo Rosso": {
+    "place_id": "ChIJ83dtCBRZwokRbFudtOpXNpg",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Lupo Rosso'."
+  },
+  "L’industrie Pizzeria - Little Italy": {
+    "place_id": "ChIJLa2K2KhZwokRnhfilqh5HeI",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'L’industrie Pizzeria - Little Italy'."
+  },
+  "L’industrie Pizzeria - West Village": {
+    "place_id": "ChIJ92OsaJVZwokRsC54kf-J-3g",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'L’industrie Pizzeria - West Village'."
+  },
+  "Macchina Pizza": {
+    "place_id": "ChIJ_UYE6CT2wokR70UjCEbKxXM",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Macchina Pizza'."
+  },
+  "Macoletta": {
+    "place_id": "ChIJLcuT-w5fwokRxLQ4DjG1Qv8",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Macoletta'."
+  },
+  "Made In New York Pizza": {
+    "place_id": "ChIJL-LN1N1ZwokR8K2jACu6Ydw",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Made In New York Pizza'."
+  },
+  "Made in New York Pizza (Midtown-Times Square)": {
+    "place_id": "ChIJAa4skoJZwokR3fz9aOujMZo",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Made in New York Pizza'."
+  },
+  "Made in New York Pizza (Upper West Side-Lincoln Square)": {
+    "place_id": "ChIJIbBLPD1ZwokRcIY_eKUDAI8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Made in New York Pizza'."
+  },
+  "Made in New York Pizza (West Village)": {
+    "place_id": "ChIJkfULrYJZwokRW4BTC1oIE-U",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Made in New York Pizza'."
+  },
+  "Madison Pizza NYC": {
+    "place_id": "ChIJv7k-VQBZwokR0EHM1hUVKR4",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Madison Pizza NYC'."
+  },
+  "Madison Street Pizza": {
+    "place_id": "ChIJWRv7OC5bwokRDyIHLlcm-BM",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Madison Street Pizza'."
+  },
+  "Mama Mia's Pizza - Jamaica": {
+    "place_id": "ChIJQUg8cc1hwokRItJyW_W1d68",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Mama Mia's Pizza - Jamaica'."
+  },
+  "Mama's TOO! Pizzeria West Village": {
+    "place_id": "ChIJ72quYgBZwokRNidaRewKpUg",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Mama's TOO! Pizzeria West Village'."
+  },
+  "Mamma Leone's Pizzeria": {
+    "place_id": "ChIJdUGGVHxFwokRjmwg37S7KVg",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Mamma Leone's Pizzeria'."
+  },
+  "Mamma Mia Pizza": {
+    "place_id": "ChIJ7ViyeqhFwokR1Gqqg5ZA0_E",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Mamma Mia Pizza'."
+  },
+  "Manero's of Mulberry": {
+    "place_id": "ChIJyVDi0wRbwokRbXybDt9NDsU",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Manero's of Mulberry'."
+  },
+  "Mano's Pizzeria": {
+    "place_id": "ChIJnQvh4xZfwokRtIhuUuw0Pt4",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Mano's Pizzeria'."
+  },
+  "Marconi’s Pizzeria": {
+    "place_id": "ChIJFxAlVtvzwokR7OucYUHe-Mc",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Marconi’s Pizzeria'."
+  },
+  "Margherita Pizza": {
+    "place_id": "ChIJn7RjQyBhwokRoHtQ6fBp7iI",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Margherita Pizza'."
+  },
+  "Maria's Pizza": {
+    "place_id": "ChIJy4SIOURFwokRvRQB4P1k_AQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Maria's Pizza'."
+  },
+  "Marianne's Pizza Cafe": {
+    "place_id": "ChIJ5_8GxnLzwokRKbZlssyyFbg",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Marianne's Pizza Cafe'."
+  },
+  "Mariella Pizza": {
+    "place_id": "ChIJR7AxqetYwokRYh9Qwa3NJkk",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Mariella Pizza'."
+  },
+  "Marinara Pizza (Tribeca-Civic Center)": {
+    "place_id": "ChIJd6J9dwBbwokRs4yoNqnFOEY",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Marinara Pizza'."
+  },
+  "Marinara Pizza (Upper East Side-Carnegie Hill)": {
+    "place_id": "ChIJt_Z-gqRYwokR6-B2_ZzFuVw",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Marinara Pizza'."
+  },
+  "Marinara Pizza - Broadway": {
+    "place_id": "ChIJcx57R6n3wokRk8hr2g5WjiQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Marinara Pizza - Broadway'."
+  },
+  "Marinara Pizza Upper West": {
+    "place_id": "ChIJG60KWYZZwokR4aTX95-yAwU",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Marinara Pizza Upper West'."
+  },
+  "Mario's Pizza": {
+    "place_id": "ChIJk5vy6i1ZwokRMpCsJKHk8Mo",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Mario's Pizza'."
+  },
+  "Mario's Pizza & Italian Homemade Cuisine - on W Fordham Road": {
+    "place_id": "ChIJxd3_MBLzwokRWCO2ijiloSA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Mario's Pizza & Italian Homemade Cuisine - on W Fordham Road'."
+  },
+  "Mario's Pizza & Italian Homemade Cuisine E 187th St": {
+    "place_id": "ChIJtTHxtYb0wokRv9_z5SCyuhM",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Mario's Pizza & Italian Homemade Cuisine E 187th St'."
+  },
+  "Mario's Pizza & Restaurant": {
+    "place_id": "ChIJr4W404OKwokRno6aEPp6yUM",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Mario's Pizza & Restaurant'."
+  },
+  "Mark's Red Hook Pizza": {
+    "place_id": "ChIJ-bAPFopawokRobxNMQJtTJk",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Mark's Red Hook Pizza'."
+  },
+  "Marko's Pizzeria": {
+    "place_id": "ChIJhdIiGotZwokR3F6lTg1YRHk",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Marko's Pizzeria'."
+  },
+  "Martiniello's Pizzeria IV": {
+    "place_id": "ChIJJ6TGRdX1wokRTg_62hYJzh4",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Martiniello's Pizzeria IV'."
+  },
+  "Mattarello Pizzeria": {
+    "place_id": "ChIJhy5ThPtdwokRhA6xLUqursg",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Mattarello Pizzeria'."
+  },
+  "Mediterraneo Pizza": {
+    "place_id": "ChIJzSrMYRv0wokRcLAtk8awxdk",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Mediterraneo Pizza'."
+  },
+  "Mendelsohn's Pizza - Brooklyn": {
+    "place_id": "ChIJwVMEqNZEwokR1qji1JdAy3s",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Mendelsohn's Pizza - Brooklyn'."
+  },
+  "Mezza Luna Pizza": {
+    "place_id": "ChIJSQbEt4D0wokR6799Mvi3vCM",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Mezza Luna Pizza'."
+  },
+  "Michael & Sons Italian Food & Pizza": {
+    "place_id": "ChIJB-NArc5hwokRpe49vWhhyDE",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Michael & Sons Italian Food & Pizza'."
+  },
+  "Michaelangelos Wood Fired Pizza & Pasta": {
+    "place_id": "ChIJ-fm5aSrzwokRruHuJjLj8qM",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Michaelangelos Wood Fired Pizza & Pasta'."
+  },
+  "Mike's Pizza": {
+    "place_id": "ChIJI51_v8ZdwokRoiRuI2O1-DI",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Mike's Pizza'."
+  },
+  "Milano Pizza & Pasta": {
+    "place_id": "ChIJ1y7mQm_2wokRPqoqstcPkq0",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Milano Pizza & Pasta'."
+  },
+  "Milano Pizza Shop": {
+    "place_id": "ChIJ8dFzuAf2wokRuX_Ly_NBc4A",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Milano Pizza Shop'."
+  },
+  "Milk N Honey": {
+    "place_id": "ChIJAQf5RTNFwokRfzpykx0fCgk",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Milk N Honey'."
+  },
+  "Milkflower": {
+    "place_id": "ChIJnyeHDzlfwokRKnfZjO04r_w",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Milkflower'."
+  },
+  "Milly's Pizzeria": {
+    "place_id": "ChIJMxk2evdbwokR8eUW2XK5TrA",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Milly's Pizzeria'."
+  },
+  "Mimi's Pizza": {
+    "place_id": "ChIJ33ZTdY1ZwokRYW9RfsYAvaI",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Mimi's Pizza'."
+  },
+  "Mimi's Pizza (3rd Ave & 86th)": {
+    "place_id": "ChIJcbFFteRZwokR1oVEs064myU",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Mimi's Pizza (3rd Ave & 86th)'."
+  },
+  "Minitalia Pizzeria Restaurant": {
+    "place_id": "ChIJT1j1gINewokRm4dAguvjBmw",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Minitalia Pizzeria Restaurant'."
+  },
+  "Mo's General": {
+    "place_id": "ChIJI3uMzkdZwokR7gEC0gBf4Zg",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Mo's General'."
+  },
+  "Mon Cheri bar restaurant pizzeria": {
+    "place_id": "ChIJD9YnwIRewokRm_3s94ZirWQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Mon Cheri bar restaurant pizzeria'."
+  },
+  "Monte Pizza Pasta Corp": {
+    "place_id": "ChIJpToTRX_0wokRgMoF1q0L-G4",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Monte Pizza Pasta Corp'."
+  },
+  "Morris Park Pizzeria": {
+    "place_id": "ChIJhV3ZTJb0wokRwAY1IVYzykk",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Morris Park Pizzeria'."
+  },
+  "Moti's": {
+    "place_id": "ChIJRxX1CClFwokRhxDzLH1JHTE",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Moti's'."
+  },
+  "Motorino Pizza (Upper West Side (Central))": {
+    "place_id": "ChIJM9ptHoVYwokR0YGtnfl_69s",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Motorino Pizza'."
+  },
+  "Motorino Pizza (Williamsburg)": {
+    "place_id": "ChIJq36rHd9bwokRmAcsPPnBWPY",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Motorino Pizza'."
+  },
+  "Mozzarella Kosher": {
+    "place_id": "ChIJgUzPzehbwokRAkIhEIPwWDk",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Mozzarella Kosher'."
+  },
+  "My Pie Pizzeria Romana": {
+    "place_id": "ChIJ0wWJG-VYwokRdeKRNMvIHN4",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'My Pie Pizzeria Romana'."
+  },
+  "My Place Family Pizza": {
+    "place_id": "ChIJya5Ho4LzwokROR58d5DH85k",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'My Place Family Pizza'."
+  },
+  "N & D Pizza East 29": {
+    "place_id": "ChIJcbdXt4REwokRbIfE4NClzpg",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'N & D Pizza East 29'."
+  },
+  "N&M's Pizza Bar": {
+    "place_id": "ChIJq394Jaj3wokRlh6s9I28ogc",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'N&M's Pizza Bar'."
+  },
+  "Naim Kosher Pizza": {
+    "place_id": "ChIJLQ5xmipbwokRbnKvZfcml1Y",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Naim Kosher Pizza'."
+  },
+  "Naomi's Kosher Pizza & Falafel": {
+    "place_id": "ChIJPQGeFmJgwokRnTmkDXwlsVQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Naomi's Kosher Pizza & Falafel'."
+  },
+  "Napoli Pizza & Pasta": {
+    "place_id": "ChIJA0juKzBfwokR0cUmIbQHlKU",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Napoli Pizza & Pasta'."
+  },
+  "Napoli Pizza (Flatbush)": {
+    "place_id": "ChIJvWngfK1EwokRjO1vkE29MbM",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Napoli Pizza'."
+  },
+  "Napoli Pizza (Midtown-Times Square)": {
+    "place_id": "ChIJnZ8gW5pZwokRSEEMuUY65rU",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Napoli Pizza'."
+  },
+  "Nate’s Detroit Pizza (Carroll Gardens-Cobble Hill-Gowanus-Red Hook)": {
+    "place_id": "ChIJyfLWUQBbwokRmr6QfrR3_4A",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Nate’s Detroit Pizza'."
+  },
+  "Nate’s Detroit Pizza (Park Slope)": {
+    "place_id": "ChIJqdu_EABbwokRNinC3msYKcE",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Nate’s Detroit Pizza'."
+  },
+  "Neptune Pizza": {
+    "place_id": "ChIJhxRanUJEwokRR03qOKlPM18",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Neptune Pizza'."
+  },
+  "New Park Pizza": {
+    "place_id": "ChIJmfrimH1nwokRhflc9s_zHSU",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'New Park Pizza'."
+  },
+  "New Times Square Pizza LLC": {
+    "place_id": "ChIJB4RvZFxZwokRcicdjOa6j6E",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'New Times Square Pizza LLC'."
+  },
+  "New Yankee": {
+    "place_id": "ChIJSaC3ku_0wokRQwZtdi5DgNA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'New Yankee'."
+  },
+  "New York Sal's Pizza": {
+    "place_id": "ChIJL_bKrFFYwokR67L71gYUFPM",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'New York Sal's Pizza'."
+  },
+  "New York Sal's Pizza II": {
+    "place_id": "ChIJF-oq_C9ZwokRj8Kcv-_aq3A",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'New York Sal's Pizza II'."
+  },
+  "New York, Pizza and Cafe": {
+    "place_id": "ChIJP0BOIfhZwokRPMCPwJ17RrU",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'New York, Pizza and Cafe'."
+  },
+  "Nick's": {
+    "place_id": "ChIJ6987v0vzwokR8WCCur-GzEM",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Nick's'."
+  },
+  "Nick's Pizza (Forest Hills)": {
+    "place_id": "ChIJUQL7Np5gwokRNuZjIxhNGU8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Nick's Pizza'."
+  },
+  "Nick's Pizza (Upper East Side-Yorkville)": {
+    "place_id": "ChIJPwPWh6VYwokRb4sccEaBC2w",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Nick's Pizza'."
+  },
+  "Nino's Pizza": {
+    "place_id": "ChIJ95BNNIpPwokREWTvXBhfOEY",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Nino's Pizza'."
+  },
+  "Nino's Pizzeria": {
+    "place_id": "ChIJ4VWk1G1bwokRqHv-ARHcwAo",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Nino's Pizzeria'."
+  },
+  "Noel's Pizza": {
+    "place_id": "ChIJ4UVEUfbzwokRQw9lvqkfbMc",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Noel's Pizza'."
+  },
+  "Nolita Pizza": {
+    "place_id": "ChIJQ9SZB4FZwokR4-JVxNDiHuw",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Nolita Pizza'."
+  },
+  "Nonna Delia's": {
+    "place_id": "ChIJIeUvtFP1wokRRWtaw39yJQw",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Nonna Delia's'."
+  },
+  "Nonnas 1977": {
+    "place_id": "ChIJZ18eCeFfwokRqr92g6pNx7c",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Nonnas 1977'."
+  },
+  "Nora Pizza": {
+    "place_id": "ChIJAQAwvFLzwokRc7DP_OrOOis",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Nora Pizza'."
+  },
+  "Numero 28 Pizzeria": {
+    "place_id": "ChIJL4A8JgdbwokRVntzkx0ypFc",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Numero 28 Pizzeria'."
+  },
+  "Nuovo York Pizza": {
+    "place_id": "ChIJmcyIPBVZwokRq8rnnNYek0w",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Nuovo York Pizza'."
+  },
+  "NY Pizza Suprema": {
+    "place_id": "ChIJjaD94kFZwokR-20CXqlpy_4",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'NY Pizza Suprema'."
+  },
+  "Ops (Bushwick (West))": {
+    "place_id": "ChIJl3Fhlh5cwokRQEja9nTWRv4",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Ops'."
+  },
+  "Ops (East Village)": {
+    "place_id": "ChIJEXTJbgBZwokRIwAXUA0bhB4",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Ops'."
+  },
+  "Original Joe’s Pizzeria": {
+    "place_id": "ChIJhdLZKfbzwokRx-WxkPywJUU",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Original Joe’s Pizzeria'."
+  },
+  "Original Napoli's Pizza": {
+    "place_id": "ChIJ5eGSQbxdwokROQK9oRWPBHg",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Original Napoli's Pizza'."
+  },
+  "Original Pizza (Bay Ridge)": {
+    "place_id": "ChIJiZH02FBFwokRvg3o3BcVVFg",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Original Pizza'."
+  },
+  "Original Pizza (Marine Park-Mill Basin-Bergen Beach)": {
+    "place_id": "ChIJgbC3PklDwokR3pk6Z7YQryc",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Original Pizza'."
+  },
+  "Ozone Pizzeria": {
+    "place_id": "ChIJKfotBvZdwokRO7J3GFqBQso",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Ozone Pizzeria'."
+  },
+  "P & M Classic Pizza and Restaurant": {
+    "place_id": "ChIJqX832Xz2wokRCmDaupc-83M",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'P & M Classic Pizza and Restaurant'."
+  },
+  "Papa Mikes Brick Oven Pizza": {
+    "place_id": "ChIJAY0fsxtFwokRACDMw9k9aO0",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Papa Mikes Brick Oven Pizza'."
+  },
+  "Parla": {
+    "place_id": "ChIJSy1nJXBZwokRw5t_RksoN7s",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Parla'."
+  },
+  "Patricia's Pizza of Tremont": {
+    "place_id": "ChIJD98NnT2LwokRXYEbiYFFuY8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Patricia's Pizza of Tremont'."
+  },
+  "Patsy's Pizzeria (East Harlem (North))": {
+    "place_id": "ChIJvXfkSP31wokRJ1Lqb0Nk7qQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Patsy's Pizzeria'."
+  },
+  "Patsy's Pizzeria (Murray Hill-Kips Bay)": {
+    "place_id": "ChIJyxltMANZwokRJ6SOzQ1-Mf4",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Patsy's Pizzeria'."
+  },
+  "Patsy's Pizzeria - Whitestone": {
+    "place_id": "ChIJm25iSX2KwokRTWBKfgclpWk",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Patsy's Pizzeria - Whitestone'."
+  },
+  "Patsy's Pizzeria Flatiron": {
+    "place_id": "ChIJeZ3ZZnxZwokR8A5ebMhtxKQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Patsy's Pizzeria Flatiron'."
+  },
+  "Patsy's Pizzeria Morris Park": {
+    "place_id": "ChIJG1dgAqX0wokRqPwXSi-lqIw",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Patsy's Pizzeria Morris Park'."
+  },
+  "Patsy’s Pizzeria": {
+    "place_id": "ChIJw1fUka5bwokRCj8l0DgopDY",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Patsy’s Pizzeria'."
+  },
+  "Paul Michael’s Brick Oven Cafe Restaurant": {
+    "place_id": "ChIJSU3gCLpgwokRVgfWZWms63U",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Paul Michael’s Brick Oven Cafe Restaurant'."
+  },
+  "Paulie Gee's Slice Shop": {
+    "place_id": "ChIJtcllhxpZwokR6f8Ue42WHNk",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Paulie Gee's Slice Shop'."
+  },
+  "Pelham Pizza": {
+    "place_id": "ChIJ01DiSmDzwokRpcwmzwabEJc",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Pelham Pizza'."
+  },
+  "Pepe Joe's Brick Oven Pizza": {
+    "place_id": "ChIJU7-HGwT1wokRetuxpX_i-IY",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Pepe Joe's Brick Oven Pizza'."
+  },
+  "Peppino’s Pizza & Restaurant": {
+    "place_id": "ChIJ8RCiklhFwokRYTUtcN0Y17k",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Peppino’s Pizza & Restaurant'."
+  },
+  "Perizia Kosher Pizza (Flatlands)": {
+    "place_id": "ChIJfzrNFNtFwokRpl4gR7xCyq8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Perizia Kosher Pizza'."
+  },
+  "Perizia Kosher Pizza (Midwood)": {
+    "place_id": "ChIJOzTwdoBFwokRAz3YWq_itmU",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Perizia Kosher Pizza'."
+  },
+  "Phil & Sons on Main Italian restaurant and pizzeria": {
+    "place_id": "ChIJtVkK6G5gwokRV8xjMWzKlu4",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Phil & Sons on Main Italian restaurant and pizzeria'."
+  },
+  "Philomena's Pizza": {
+    "place_id": "ChIJvXR6z1VfwokRYGnzn7W9eao",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Philomena's Pizza'."
+  },
+  "Picciotto": {
+    "place_id": "ChIJR0eiLrWLwokRLukvCHO1h-I",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Picciotto'."
+  },
+  "Piccolo Trattoria Ristorante Pizzeria": {
+    "place_id": "ChIJp438w91ZwokRZhYckESWNxs",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Piccolo Trattoria Ristorante Pizzeria'."
+  },
+  "Pino's La Forchetta": {
+    "place_id": "ChIJ3SdHSQFbwokRdrf0xUs8h3I",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Pino's La Forchetta'."
+  },
+  "Pizza & Pasta City": {
+    "place_id": "ChIJQ2veFyxewokRs7_Gh9AqKtc",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Pizza & Pasta City'."
+  },
+  "Pizza Boy II": {
+    "place_id": "ChIJhWcKxB1fwokRmfnCcB6lB_s",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Pizza Boy II'."
+  },
+  "Pizza by Lucille's.": {
+    "place_id": "ChIJ8-uDL4z3wokR4XRjb5UYWS0",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Pizza by Lucille's.'."
+  },
+  "Pizza Cafe": {
+    "place_id": "ChIJwRyM2ItZwokRprPxsG3r45s",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Pizza Cafe'."
+  },
+  "Pizza Chop": {
+    "place_id": "ChIJVU4IP7iMwokRCuTjWlA0nfo",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Pizza Chop'."
+  },
+  "Pizza Classica": {
+    "place_id": "ChIJnfsG5A9ewokRqzYS4tRC3AQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Pizza Classica'."
+  },
+  "Pizza Collective": {
+    "place_id": "ChIJ51HP6glZwokRw3U9XbnRzts",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Pizza Collective'."
+  },
+  "PIZZA DAA ROMA & BAGEL": {
+    "place_id": "ChIJlT-4UJlZwokRawkaQx2E_go",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'PIZZA DAA ROMA & BAGEL'."
+  },
+  "Pizza Daddy": {
+    "place_id": "ChIJOU6CNeBEwokRDa6Upx1R45A",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Pizza Daddy'."
+  },
+  "Pizza Den": {
+    "place_id": "ChIJC2GMtg1FwokRCSMNx5iXO-c",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Pizza Den'."
+  },
+  "Pizza Emporium": {
+    "place_id": "ChIJpYyvnGBDwokRLEqXXyaWvLs",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Pizza Emporium'."
+  },
+  "Pizza Express NYC (Halal)": {
+    "place_id": "ChIJm8UBmShFwokR-JT3oAZtGXc",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Pizza Express NYC (Halal)'."
+  },
+  "Pizza Foto": {
+    "place_id": "ChIJbVC9k7VZwokRi9nskwGPPM8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Pizza Foto'."
+  },
+  "Pizza Garden": {
+    "place_id": "ChIJD336WS1gwokR-59wtTy8JwQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Pizza Garden'."
+  },
+  "Pizza Heights": {
+    "place_id": "ChIJVRGtE0f1wokR8pUbW3TZuUg",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Pizza Heights'."
+  },
+  "Pizza Heights On Albany": {
+    "place_id": "ChIJpfW7WHxbwokRMXHBxOvKih8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Pizza Heights On Albany'."
+  },
+  "Pizza Hut (Jackson Heights)": {
+    "place_id": "ChIJU0AIKABfwokRNKEZGM9CoCI",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Pizza Hut'."
+  },
+  "Pizza Hut (Ridgewood)": {
+    "place_id": "ChIJQ_ENBQBdwokR6MHD31uPjMw",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Pizza Hut'."
+  },
+  "Pizza Hut (Tremont)": {
+    "place_id": "ChIJ71nEVwD1wokRr0fV_7PVSQI",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Pizza Hut'."
+  },
+  "Pizza Hut (Woodside)": {
+    "place_id": "ChIJk3RuPgBfwokR6cV3Gu7iE1E",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Pizza Hut'."
+  },
+  "Pizza Italia": {
+    "place_id": "ChIJy-r0Ron0wokRbby6WX1CbcE",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Pizza Italia'."
+  },
+  "Pizza Loves Sauce": {
+    "place_id": "ChIJ52tvBGhZwokROhzPBm3wPrU",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Pizza Loves Sauce'."
+  },
+  "Pizza Napoli": {
+    "place_id": "ChIJfSpBbgBZwokRzUNVSKl9vo8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Pizza Napoli'."
+  },
+  "Pizza Nosh": {
+    "place_id": "ChIJYy7Qg6NEwokRNA0iDXLiIjo",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Pizza Nosh'."
+  },
+  "Pizza On The Run (1627 Mermaid Ave)": {
+    "place_id": "ChIJxTbDmMpFwokR5jAGxxQwaDw",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Pizza On The Run'."
+  },
+  "Pizza On The Run (2914 Stillwell Ave)": {
+    "place_id": "ChIJY2lbXjVEwokRp0J9B2Efugk",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Pizza On The Run'."
+  },
+  "Pizza Palace": {
+    "place_id": "ChIJkXfgMAb0wokR6dl8IQPbmhI",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Pizza Palace'."
+  },
+  "Pizza Palace Cafe": {
+    "place_id": "ChIJv0lNVyxewokRtEAlf3MEeDs",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Pizza Palace Cafe'."
+  },
+  "PIZZA PERRON NEAPOLITAN-STYLE BRICK-OVEN PIZZA": {
+    "place_id": "ChIJwzoB9CZbwokR_yXInRHlqEM",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'PIZZA PERRON NEAPOLITAN-STYLE BRICK-OVEN PIZZA'."
+  },
+  "Pizza Pete's": {
+    "place_id": "ChIJqYgZ3YRYwokRrj5Tf7MWmOI",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Pizza Pete's'."
+  },
+  "Pizza Plus (Financial District-Battery Park City)": {
+    "place_id": "ChIJoSvhXMNbwokRUKnVYNuUuGA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Pizza Plus'."
+  },
+  "Pizza Plus (Riverdale-Spuyten Duyvil)": {
+    "place_id": "ChIJw7kMq77zwokRDhHP7Us5Ih0",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Pizza Plus'."
+  },
+  "Pizza Port": {
+    "place_id": "ChIJc_GUA2tnwokRY-3tTLTCx7U",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Pizza Port'."
+  },
+  "Pizza Secret": {
+    "place_id": "ChIJg36_WphbwokRbj4R5OKQMd4",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Pizza Secret'."
+  },
+  "Pizza Shack": {
+    "place_id": "ChIJBYxcNyJZwokRNpEDfnISfYQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Pizza Shack'."
+  },
+  "Pizza Shop": {
+    "place_id": "ChIJg2sQKgdnwokRv6uKpx4qtnc",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Pizza Shop'."
+  },
+  "Pizza Slice": {
+    "place_id": "ChIJCZDIrlpZwokRl-MkXgpcuNU",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Pizza Slice'."
+  },
+  "Pizza Spot": {
+    "place_id": "ChIJV1W60b9bwokR26l2ZYeX4j0",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Pizza Spot'."
+  },
+  "Pizza Spot hells kitchen": {
+    "place_id": "ChIJP5NqhXNZwokRaIg7mn7nGJQ",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Pizza Spot hells kitchen'."
+  },
+  "Pizza Stop": {
+    "place_id": "ChIJy6G-JHj2wokRiLxKme5PyBQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Pizza Stop'."
+  },
+  "Pizza Studio": {
+    "place_id": "ChIJP9n7JgxdwokRQJTFT8zHvtY",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Pizza Studio'."
+  },
+  "Pizza Time": {
+    "place_id": "ChIJtX9c9chEwokRtL2Z7OjW9Sg",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Pizza Time'."
+  },
+  "Pizza Town": {
+    "place_id": "ChIJcyvS-atbwokRBZstx_YTc1k",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Pizza Town'."
+  },
+  "Pizza Wagon": {
+    "place_id": "ChIJg5He82BFwokRKnJ0UVMqRCc",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Pizza Wagon'."
+  },
+  "Pizzeria Fantastica": {
+    "place_id": "ChIJA_l-oTBbwokRBtUNR6ulyj0",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Pizzeria Fantastica'."
+  },
+  "Pizzeria Grande": {
+    "place_id": "ChIJoWbJs0FhwokR2n2d9IL2YuY",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Pizzeria Grande'."
+  },
+  "Pizzeria Panina": {
+    "place_id": "ChIJB8FygL9dwokRoRyMhvfq4Ss",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Pizzeria Panina'."
+  },
+  "Pizzeria San Diego": {
+    "place_id": "ChIJpYL2nH31wokR5wVo8pRuwBc",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Pizzeria San Diego'."
+  },
+  "Pizzería Cocoluah": {
+    "place_id": "ChIJzYgVjuRhwokR8-aaU5v9kHw",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Pizzería Cocoluah'."
+  },
+  "PJ Brady's Bar & Restaurant": {
+    "place_id": "ChIJ0Vm-qGqLwokRztbl30W9j5k",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'PJ Brady's Bar & Restaurant'."
+  },
+  "Ponticello Baybridge Italian Restaurant & Pizzeria": {
+    "place_id": "ChIJJV4aU1yKwokRU8XBj4XuknA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Ponticello Baybridge Italian Restaurant & Pizzeria'."
+  },
+  "Pop's Pizza": {
+    "place_id": "ChIJ6VGtchJZwokRhKXDv9sjREc",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Pop's Pizza'."
+  },
+  "Pop’s Pizza of East Village": {
+    "place_id": "ChIJ5fImOABZwokRsOTE_kcqjb4",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Pop’s Pizza of East Village'."
+  },
+  "Posto NYC Thin Crust Pizza": {
+    "place_id": "ChIJy4RPVnVZwokRB_dKm867820",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Posto NYC Thin Crust Pizza'."
+  },
+  "Pranzo Pizza & Pasta": {
+    "place_id": "ChIJs--2QRRawokRi4a_JEzpS-U",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Pranzo Pizza & Pasta'."
+  },
+  "Prego's Pizza": {
+    "place_id": "ChIJt0_1dVvzwokREF04CAMTWOc",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Prego's Pizza'."
+  },
+  "Previti Pasta & Pizza": {
+    "place_id": "ChIJoWADwAVZwokRlTFyts-7kh8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Previti Pasta & Pizza'."
+  },
+  "Previti Pizza 34th": {
+    "place_id": "ChIJVeIOwYJZwokRevsEUj6wRZg",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Previti Pizza 34th'."
+  },
+  "Previti Pizza 41st St.": {
+    "place_id": "ChIJLWzY2wNZwokR_fsvuheHrfU",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Previti Pizza 41st St.'."
+  },
+  "Prima Pizza": {
+    "place_id": "ChIJT-1qxPxdwokRoWcHrCWuj3E",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Prima Pizza'."
+  },
+  "Primavera Pizzeria": {
+    "place_id": "ChIJU5vUnur1wokRrQeQiGzRd5c",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Primavera Pizzeria'."
+  },
+  "Prince Street Pizza": {
+    "place_id": "ChIJ6xvs94VZwokRnT1D2lX2OTw",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Prince Street Pizza'."
+  },
+  "Pronto Astoria Restaurant & Pizzeria": {
+    "place_id": "ChIJ-WeA3BRfwokRsobbIpg7Qy8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Pronto Astoria Restaurant & Pizzeria'."
+  },
+  "Pugsley Pizza": {
+    "place_id": "ChIJ_9Abw4H0wokR54WowS3eOzI",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Pugsley Pizza'."
+  },
+  "pàn": {
+    "place_id": "ChIJcwcHE2BdwokRb5vdLMfTbHg",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'pàn'."
+  },
+  "Quality Pizza Co. Midtown": {
+    "place_id": "ChIJgW-n6g1ZwokRwPVvsDWxpMo",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Quality Pizza Co. Midtown'."
+  },
+  "Quick Pizza": {
+    "place_id": "ChIJTUxs6TFnwokRlzE156oG38s",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Quick Pizza'."
+  },
+  "Radio City Pizza": {
+    "place_id": "ChIJuaKH_1VYwokR3TwIUoG8mDo",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Radio City Pizza'."
+  },
+  "Randazzo's Pizza": {
+    "place_id": "ChIJ9WkPtixbwokRnRwvC9dFcJs",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Randazzo's Pizza'."
+  },
+  "Ray Pizza & Grill": {
+    "place_id": "ChIJLflThcH1wokR1ydtcdsAGo0",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Ray Pizza & Grill'."
+  },
+  "Regina's Pizzeria": {
+    "place_id": "ChIJZ0A49wBhwokRJSbMg492fHA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Regina's Pizzeria'."
+  },
+  "Rego Park Best Pizza and Fried Chicken": {
+    "place_id": "ChIJY6Vx6rhfwokRdM3aZBgPqCs",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Rego Park Best Pizza and Fried Chicken'."
+  },
+  "Rego Slice": {
+    "place_id": "ChIJbX8G5PpfwokRDUMa_UWpLHI",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Rego Slice'."
+  },
+  "Riviera V Pizzeria": {
+    "place_id": "ChIJv8O4dsNjwokRS65-0CKSQdY",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Riviera V Pizzeria'."
+  },
+  "Rizzo's Pizza": {
+    "place_id": "ChIJxZogpj9fwokRbFQ3vxxd9P4",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Rizzo's Pizza'."
+  },
+  "Rob's of Brooklyn – Sunset Park": {
+    "place_id": "ChIJQ341AFtbwokRwcwO6IC7Dng",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Rob's of Brooklyn – Sunset Park'."
+  },
+  "Roberta's": {
+    "place_id": "ChIJzSOyOg1dwokRfQ-5htUfsRY",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Roberta's'."
+  },
+  "Rocco Pizza": {
+    "place_id": "ChIJtaOa7vJbwokRuWJtTRanZXs",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Rocco Pizza'."
+  },
+  "Rocco Pizza III": {
+    "place_id": "ChIJtaOa7vJbwokRMlyllYvJ2_0",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Rocco Pizza III'."
+  },
+  "Rocco's Pizzeria": {
+    "place_id": "ChIJX4QNA1xFwokR2_5cUf1FKtI",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Rocco's Pizzeria'."
+  },
+  "Rocky's & Nicky's": {
+    "place_id": "ChIJ43uDuPhPwokR_jz0Vfwnbng",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Rocky's & Nicky's'."
+  },
+  "Rocky's Pizzeria": {
+    "place_id": "ChIJzxso-AVZwokRw2RNQ91j6L0",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Rocky's Pizzeria'."
+  },
+  "Rocky's Pizzeria & Resturant": {
+    "place_id": "ChIJPUgLzjpbwokRYag-Wjh028I",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Rocky's Pizzeria & Resturant'."
+  },
+  "Roebling Pizzeria": {
+    "place_id": "ChIJ4yA4a95bwokRKnQhPQi70pA",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Roebling Pizzeria'."
+  },
+  "Roey's": {
+    "place_id": "ChIJuwgQBM9ZwokR_tL0uQ1wTTU",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Roey's'."
+  },
+  "Roma Pizza & restaurant": {
+    "place_id": "ChIJ5y1KDFhZwokR5GHmHxnyrms",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Roma Pizza & restaurant'."
+  },
+  "Roma Pizza (Allerton)": {
+    "place_id": "ChIJeVVd9GfzwokR4h04y5Vsf3Q",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Roma Pizza'."
+  },
+  "Roma Pizza (Park Slope)": {
+    "place_id": "ChIJtQzAYwdbwokRi4lc1ah-WmA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Roma Pizza'."
+  },
+  "Rome to Brooklyn, Pizza & Panzerotti": {
+    "place_id": "ChIJ8-f2p7FZwokRO3JrT-cLuHo",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Rome to Brooklyn, Pizza & Panzerotti'."
+  },
+  "Romeo Pizzeria": {
+    "place_id": "ChIJVdEd84pdwokRrR9JmMC_2SA",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Romeo Pizzeria'."
+  },
+  "Romeo's Pizzeria": {
+    "place_id": "ChIJmaNIbllnwokRilDnkDd_uUQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Romeo's Pizzeria'."
+  },
+  "Rosa's Pizza (Maspeth)": {
+    "place_id": "ChIJ370U7vNewokRyhQeOoqdpmA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Rosa's Pizza'."
+  },
+  "Rosa's Pizza (Middle Village)": {
+    "place_id": "ChIJY38kEm9ewokRmvQs-126ViU",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Rosa's Pizza'."
+  },
+  "Rosa's Pizza (Old Astoria-Hallets Point)": {
+    "place_id": "ChIJn0x-ATZfwokRcpg34w5JeJw",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Rosa's Pizza'."
+  },
+  "Rosa's Pizza (Ridgewood)": {
+    "place_id": "ChIJK77vNoVewokRhEjVTZf0FyU",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Rosa's Pizza'."
+  },
+  "Rosario Pizza": {
+    "place_id": "ChIJXzYD1RBcwokRjDbKGRLKDSM",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Rosario Pizza'."
+  },
+  "Rosella's Pizzeria": {
+    "place_id": "ChIJJ7FgvSJawokR9sNFfG7-46I",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Rosella's Pizzeria'."
+  },
+  "Rosetta Pizza": {
+    "place_id": "ChIJb2tuTL5ZwokRt7M6cvCF56I",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Rosetta Pizza'."
+  },
+  "Rosie Pizza Bar": {
+    "place_id": "ChIJmTwmngxdwokRD5Gv33MePKA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Rosie Pizza Bar'."
+  },
+  "Royal Napoli Pizza": {
+    "place_id": "ChIJX7-QFndZwokR7UhETlc5WJA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Royal Napoli Pizza'."
+  },
+  "Rubby": {
+    "place_id": "ChIJjRMUfVlYwokRCyyDzuBmsoM",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Rubby'."
+  },
+  "Rubirosa": {
+    "place_id": "ChIJs8MdNo9ZwokRTPUHiArLC-o",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Rubirosa'."
+  },
+  "Russ Pizza": {
+    "place_id": "ChIJDaPso0ZZwokRCZ_P67ZMVMI",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Russ Pizza'."
+  },
+  "S & S Calabro Pizzeria": {
+    "place_id": "ChIJ1yo-OkpfwokRRC55Uk5hr4g",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'S & S Calabro Pizzeria'."
+  },
+  "Saba's Pizza": {
+    "place_id": "ChIJD046gqRYwokRQW8WiNhETrQ",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Saba's Pizza'."
+  },
+  "SABRA PIZZA & RESTAURANT": {
+    "place_id": "ChIJiZ_z98FFwokR64HsG8-GLLc",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'SABRA PIZZA & RESTAURANT'."
+  },
+  "Sagra Pizza Bar Tribeca": {
+    "place_id": "ChIJPTrEropZwokR9y58UhXQXkg",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Sagra Pizza Bar Tribeca'."
+  },
+  "Sal & Paul's Pizzeria": {
+    "place_id": "ChIJUaDyP15cwokRl98wNuWpG7M",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Sal & Paul's Pizzeria'."
+  },
+  "Sal and Carmine Pizza": {
+    "place_id": "ChIJs4RhwyX2wokRZ_3DWlaukaE",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Sal and Carmine Pizza'."
+  },
+  "Salerno Pizza and Mexican Food": {
+    "place_id": "ChIJ87tr60dfwokRNKcyBPQvt9g",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Salerno Pizza and Mexican Food'."
+  },
+  "Salsa Greenpoint": {
+    "place_id": "ChIJkcJnHEpZwokRROXlc5I4ypQ",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Salsa Greenpoint'."
+  },
+  "Salvatores of Soho": {
+    "place_id": "ChIJ82dpUrnzwokRI2qNB26-RBU",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Salvatores of Soho'."
+  },
+  "Salvo’s Pizza Bar": {
+    "place_id": "ChIJj5IdhrhYwokRR5MMvsUrdm0",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Salvo’s Pizza Bar'."
+  },
+  "Sam's Pizza": {
+    "place_id": "ChIJeUeDhpbzwokRMcQgXct3HNA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Sam's Pizza'."
+  },
+  "Samaria Pizza": {
+    "place_id": "ChIJ561EMzRfwokRC1yGKTirU6k",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Samaria Pizza'."
+  },
+  "Sam’s Famous Pizzeria": {
+    "place_id": "ChIJNx8uAQb2wokRp1Q3xuUYwGw",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Sam’s Famous Pizzeria'."
+  },
+  "San Matteo Pizzeria e Cucina": {
+    "place_id": "ChIJlSK2ub5YwokRXuBr8tkYY9w",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'San Matteo Pizzeria e Cucina'."
+  },
+  "San Remo Pizzeria & Restaurant": {
+    "place_id": "ChIJZ9nD0TZbwokR-IS_7_ooE2I",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'San Remo Pizzeria & Restaurant'."
+  },
+  "San Remo Pizzeria Restaurant": {
+    "place_id": "ChIJW8HhsSZcwokRyqRIzsW0wRQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'San Remo Pizzeria Restaurant'."
+  },
+  "Santa Chiara Pizzeria - Gelateria": {
+    "place_id": "ChIJa6eaGQBZwokRKQoUyzeDg2k",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Santa Chiara Pizzeria - Gelateria'."
+  },
+  "Saraghina Pizzeria": {
+    "place_id": "ChIJN6a8BXZcwokRTpACTb3PxvQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Saraghina Pizzeria'."
+  },
+  "Sariq Bola Pizza": {
+    "place_id": "ChIJacGkAwBFwokRnuFPFdLD42M",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Sariq Bola Pizza'."
+  },
+  "Scarr's Pizza": {
+    "place_id": "ChIJOUqatilawokRguvFSj0wX7Y",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Scarr's Pizza'."
+  },
+  "See No Evil Pizza": {
+    "place_id": "ChIJH58NSAlZwokR9108aaP8cy8",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'See No Evil Pizza'."
+  },
+  "Serafina Broadway 55th (Midtown)": {
+    "place_id": "ChIJ05O-HvhYwokRAglJqeW_Mog",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Serafina Broadway 55th (Midtown)'."
+  },
+  "Serafina Fabulous Pizza 79th (UES)": {
+    "place_id": "ChIJj7xBzZVYwokRZ9y7hcx3III",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Serafina Fabulous Pizza 79th (UES)'."
+  },
+  "Sicily Pizzeria": {
+    "place_id": "ChIJ_xWIcnZbwokR3U7zKVTgye0",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Sicily Pizzeria'."
+  },
+  "Side By Side Pizza & Burek": {
+    "place_id": "ChIJs9iSL17zwokRXZQ3VveVk84",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Side By Side Pizza & Burek'."
+  },
+  "Siena Pizza": {
+    "place_id": "ChIJcY3r5xBawokRL3RhNujfEsk",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Siena Pizza'."
+  },
+  "SIMÒ PIZZA - UNIVERSITY": {
+    "place_id": "ChIJv6WCMLdZwokRZEV7E9W4wyk",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'SIMÒ PIZZA - UNIVERSITY'."
+  },
+  "Singas Famous Pizza (Bedford Park)": {
+    "place_id": "ChIJr9zZ4pzzwokRc-LTdn7Hygc",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Singas Famous Pizza'."
+  },
+  "Singas Famous Pizza (Forest Hills)": {
+    "place_id": "ChIJ90l6m19fwokRqZfjuiQHfPg",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Singas Famous Pizza'."
+  },
+  "Singas Famous Pizza (Kew Gardens)": {
+    "place_id": "ChIJo9h5VaNgwokRo5ngseKr_HQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Singas Famous Pizza'."
+  },
+  "Singas Famous Pizza (North Corona)": {
+    "place_id": "ChIJ0S9S6Z1fwokRk38KaGDXRMo",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Singas Famous Pizza'."
+  },
+  "Singas Famous Pizza (Sunnyside Yards (North))": {
+    "place_id": "ChIJdcl-WiRfwokRjH0rut9qpuE",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Singas Famous Pizza'."
+  },
+  "sLICe LIC Pizzeria": {
+    "place_id": "ChIJRwCegCNZwokRZBoA7zKuMqQ",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'sLICe LIC Pizzeria'."
+  },
+  "Slice Pizza": {
+    "place_id": "ChIJTS22o85ZwokRP5I3H1W_GUU",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Slice Pizza'."
+  },
+  "Smiling Pizzeria": {
+    "place_id": "ChIJN64zwAJbwokRoBDiIcNUZ8g",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Smiling Pizzeria'."
+  },
+  "Sofia Pizza": {
+    "place_id": "ChIJg3L_7l1EwokRnn3a45AKdO4",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Sofia Pizza'."
+  },
+  "Sofia Pizza II": {
+    "place_id": "ChIJ5xzQkBNFwokRrZHImulLpW0",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Sofia Pizza II'."
+  },
+  "Sofia's Pizza": {
+    "place_id": "ChIJRdOflENnwokRZV5QOBKDAys",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Sofia's Pizza'."
+  },
+  "Soho Pizza": {
+    "place_id": "ChIJucURlwhfwokRcuLCFvPJBXE",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Soho Pizza'."
+  },
+  "Sonny's Pizza Napoletana": {
+    "place_id": "ChIJX9m6EihFwokR95fjv5d2Z8U",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Sonny's Pizza Napoletana'."
+  },
+  "Sorrento's Pizzeria Restaurant": {
+    "place_id": "ChIJu2QZ5af0wokR5tiRciA2bbY",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Sorrento's Pizzeria Restaurant'."
+  },
+  "Sottocasa": {
+    "place_id": "ChIJjy3QdU5awokRPUY7-kf_A_0",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Sottocasa'."
+  },
+  "Sottocasa Pizzeria Harlem": {
+    "place_id": "ChIJM1oV8w32wokR9gt0ynHqypM",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Sottocasa Pizzeria Harlem'."
+  },
+  "Soundview Slices NYC": {
+    "place_id": "ChIJcfeMAgD1wokRSNW-hz_GEQw",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Soundview Slices NYC'."
+  },
+  "Speedy Romeo": {
+    "place_id": "ChIJOTob_r1bwokRtUoNNbcmw_g",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Speedy Romeo'."
+  },
+  "Spice on a Slice": {
+    "place_id": "ChIJD-OqfNJjwokRe7hAhJd2N88",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Spice on a Slice'."
+  },
+  "Spoto Pizza & Gelato": {
+    "place_id": "ChIJcV3aSABZwokRgr7A82VNqVI",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Spoto Pizza & Gelato'."
+  },
+  "Spunto NYC Thin Crust Pizza": {
+    "place_id": "ChIJOcWh7JJZwokRFTcYcqWcm_E",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Spunto NYC Thin Crust Pizza'."
+  },
+  "Square Pizza": {
+    "place_id": "ChIJgxUF-d1ZwokR8zu33xJ6CO8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Square Pizza'."
+  },
+  "Square Pizza NYC: Times Square": {
+    "place_id": "ChIJ68wPpdZZwokRSZU-dGAzJx8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Square Pizza NYC: Times Square'."
+  },
+  "Stage Door Pizzeria": {
+    "place_id": "ChIJV4zXcCVbwokRXrEMO42qfSU",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Stage Door Pizzeria'."
+  },
+  "Stretch Pizza": {
+    "place_id": "ChIJvYLkMQBZwokRjnsMSRSlyKo",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Stretch Pizza'."
+  },
+  "STUPIDROMANS": {
+    "place_id": "ChIJnzPMX_5bwokRhznVVwzSr5s",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'STUPIDROMANS'."
+  },
+  "Sunlight Coffee Shop & Pizza": {
+    "place_id": "ChIJb3VXVc_1wokR0DTovjQ-JIM",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Sunlight Coffee Shop & Pizza'."
+  },
+  "Sunset Pizza": {
+    "place_id": "ChIJHxALM2dbwokRs0j284HSMmM",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Sunset Pizza'."
+  },
+  "Supreme Pizza NY": {
+    "place_id": "ChIJ-fxIc_v3wokRcSkCZEmpzcA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Supreme Pizza NY'."
+  },
+  "Supreme pizza NY": {
+    "place_id": "ChIJwaAAvAX1wokR0Kt8rQvPKhQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Supreme pizza NY'."
+  },
+  "Surf City Pizzeria": {
+    "place_id": "ChIJgwBV5TVEwokRC8mIoUn9m24",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Surf City Pizzeria'."
+  },
+  "Sweet & Favorite Cake Shop #2": {
+    "place_id": "ChIJjcY7SQBFwokRLS_t70Wp_LY",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Sweet & Favorite Cake Shop #2'."
+  },
+  "T&T Pizza": {
+    "place_id": "ChIJh-BXaABdwokRXwwhlqpiMtc",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'T&T Pizza'."
+  },
+  "Table 40": {
+    "place_id": "ChIJLeNeWtRawokRsyBc5FDjiag",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Table 40'."
+  },
+  "Table 87 (Brooklyn Heights)": {
+    "place_id": "ChIJN0LWs0VawokRlblPt3vRdBU",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Table 87'."
+  },
+  "Table 87 (Carroll Gardens-Cobble Hill-Gowanus-Red Hook)": {
+    "place_id": "ChIJp15GsftawokR6cvoGYzNEIQ",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Table 87'."
+  },
+  "Table 87 (Sunset Park (West))": {
+    "place_id": "ChIJI5mEbL9awokR83MIKNwxpFY",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Table 87'."
+  },
+  "Tandoori Pizza - Bellerose": {
+    "place_id": "ChIJ_aZHWJNjwokRdzs-q3T-2bE",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Tandoori Pizza - Bellerose'."
+  },
+  "Tandoori Pizza - Richmond Hill": {
+    "place_id": "ChIJL3SN2HNnwokR2xi9aNDxiqc",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Tandoori Pizza - Richmond Hill'."
+  },
+  "Taste of Italy Pizza Restaurant": {
+    "place_id": "ChIJM_khfUhfwokRtvjSdhtcaHo",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Taste of Italy Pizza Restaurant'."
+  },
+  "Tato's Pizza": {
+    "place_id": "ChIJxYPAwg1FwokRBwLiEeVQzsA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Tato's Pizza'."
+  },
+  "Teri's Pizzeria": {
+    "place_id": "ChIJ6aZ7xEtFwokR5McVUQY91f8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Teri's Pizzeria'."
+  },
+  "Tetaj Brothers Pizzeria": {
+    "place_id": "ChIJw_I9CVX0wokRZx8Cgxv3sE0",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Tetaj Brothers Pizzeria'."
+  },
+  "The 3 Luigis": {
+    "place_id": "ChIJESzFhr5bwokRngWR6jYfyVc",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'The 3 Luigis'."
+  },
+  "The Alley Pizza Lounge": {
+    "place_id": "ChIJ-ShwTIKNwokRkbDJUOFtUEI",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'The Alley Pizza Lounge'."
+  },
+  "The Astarita": {
+    "place_id": "ChIJVZqd5yVbwokRLZPX6t4vwBA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'The Astarita'."
+  },
+  "The Brooklyn Firefly": {
+    "place_id": "ChIJ-xzeGldFwokRY7G9JXYvCvM",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'The Brooklyn Firefly'."
+  },
+  "The Famous House of Pizza & Calzone": {
+    "place_id": "ChIJCSBpIlxawokRUxwV48xV7no",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'The Famous House of Pizza & Calzone'."
+  },
+  "The Original Little Italy": {
+    "place_id": "ChIJBWWCLQBZwokRBrGegvRm9qg",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'The Original Little Italy'."
+  },
+  "The Original Pizza of Avenue L, INC": {
+    "place_id": "ChIJTR76lNtcwokRh-ITxr2uBnE",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'The Original Pizza of Avenue L, INC'."
+  },
+  "The Oven’s Slice Pizza": {
+    "place_id": "ChIJjxxrYABZwokRb7Fb4ZzT5rs",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'The Oven’s Slice Pizza'."
+  },
+  "The Parlor Pizza Kitchen Whitestone": {
+    "place_id": "ChIJ0_uPh46LwokRibo7uIZRfOE",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'The Parlor Pizza Kitchen Whitestone'."
+  },
+  "The Pie Guy Pizza": {
+    "place_id": "ChIJtTEDk_lbwokR6I5jVaE6ihE",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'The Pie Guy Pizza'."
+  },
+  "The Pizza Professor": {
+    "place_id": "ChIJ02S8819gwokRiVSaDoT4lkw",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'The Pizza Professor'."
+  },
+  "THE SWISS SLICE": {
+    "place_id": "ChIJRTBHxoBbwokRNkHm6yKU1KU",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'THE SWISS SLICE'."
+  },
+  "The Upper Crust Queens": {
+    "place_id": "ChIJRSjmVN1hwokRqhX0uhooqcs",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'The Upper Crust Queens'."
+  },
+  "Three Boys From Italy Pizzaria": {
+    "place_id": "ChIJnYIq82nzwokR-l-Zz1uitPM",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Three Boys From Italy Pizzaria'."
+  },
+  "Three Brothers": {
+    "place_id": "ChIJtaGMJSlhwokRwrChop7ZPn8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Three Brothers'."
+  },
+  "Tommy's Pizza (South Ozone Park)": {
+    "place_id": "ChIJlZH-3E5nwokRKpAoyCnySf0",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Tommy's Pizza'."
+  },
+  "Tommy's Pizza (Throgs Neck-Schuylerville)": {
+    "place_id": "ChIJvWLFEBiLwokRMtepYyDnhh8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Tommy's Pizza'."
+  },
+  "Tony's By Joe & John’s Pizza": {
+    "place_id": "ChIJ_VNBahtcwokRb_UGEkaXclU",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Tony's By Joe & John’s Pizza'."
+  },
+  "Tony's Pizza (Bushwick (West))": {
+    "place_id": "ChIJ_Tmb0xtcwokRlTMolAsnZFY",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Tony's Pizza'."
+  },
+  "Tony's Pizza (Crown Heights (South))": {
+    "place_id": "ChIJO_4UwIBcwokR3cSu1E4BHTc",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Tony's Pizza'."
+  },
+  "Tony's Pizza (Cypress Hills)": {
+    "place_id": "ChIJ6wZ8PshdwokRWwQ7-cvHwHU",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Tony's Pizza'."
+  },
+  "Tony's Pizza (East Flatbush-Remsen Village)": {
+    "place_id": "ChIJdRVaiIhcwokRBlWfRrvVoOw",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Tony's Pizza'."
+  },
+  "Tony's Pizzeria": {
+    "place_id": "ChIJC3iFykhZwokRhgfU8o60g1s",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Tony's Pizzeria'."
+  },
+  "Tony's Pizzeria Corporation": {
+    "place_id": "ChIJ5wShk2pFwokREEfLfyfa2Po",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Tony's Pizzeria Corporation'."
+  },
+  "Torre's Italian Restaurant & Pizza": {
+    "place_id": "ChIJeVkHBh5FwokR5GV1RQV2ObI",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Torre's Italian Restaurant & Pizza'."
+  },
+  "Toskana Pizzeria Restaurant": {
+    "place_id": "ChIJac_EB_CJwokRE1oyfPC_cJA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Toskana Pizzeria Restaurant'."
+  },
+  "Traditas Pizza": {
+    "place_id": "ChIJR2acUDRbwokRsLq7EMVD6rc",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Traditas Pizza'."
+  },
+  "Traviata Pizza II": {
+    "place_id": "ChIJ0x2zkdX3wokRVi2EM_8mmxc",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Traviata Pizza II'."
+  },
+  "Tufino Pizzeria": {
+    "place_id": "ChIJJ9vfH2ZfwokRx0GVeSBuXFQ",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Tufino Pizzeria'."
+  },
+  "Turbo Pizza": {
+    "place_id": "ChIJ__cHXQBdwokRLRSCRFYpY1s",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Turbo Pizza'."
+  },
+  "Two Boots Park Slope": {
+    "place_id": "ChIJQ4_fJABbwokRLdG6vmgCp4E",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Two Boots Park Slope'."
+  },
+  "Two Boots Pizza Upper East Side": {
+    "place_id": "ChIJQYABDAVZwokRTFzpfRHfOGQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Two Boots Pizza Upper East Side'."
+  },
+  "Two Boots Pizza Upper West Side": {
+    "place_id": "ChIJv-1khl1ZwokRgQ5NHnRsrqE",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Two Boots Pizza Upper West Side'."
+  },
+  "Two Brothers Pizzeria": {
+    "place_id": "ChIJ9aSvRVeLwokRU9Y-m-Y1Vyo",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Two Brothers Pizzeria'."
+  },
+  "Uman Pizza": {
+    "place_id": "ChIJG4BjcktFwokR58A5asZoWf8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Uman Pizza'."
+  },
+  "Una Pizza Napoletana": {
+    "place_id": "ChIJAbYL-YNZwokRIfs6jgmbXqg",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Una Pizza Napoletana'."
+  },
+  "Uncle Paul's Pizza": {
+    "place_id": "ChIJPxPd_P1YwokRfzLhSiACEoU",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Uncle Paul's Pizza'."
+  },
+  "Uncle Sam's Pizza": {
+    "place_id": "ChIJOSJjkXxZwokRy1nEgF7hFtU",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Uncle Sam's Pizza'."
+  },
+  "Union Street Pizza": {
+    "place_id": "ChIJA9yOO7tbwokRjUsiti29D4Y",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Union Street Pizza'."
+  },
+  "UNO Pizzeria & Grill": {
+    "place_id": "ChIJz2u2SCVfwokRCQPLOxsulh0",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'UNO Pizzeria & Grill'."
+  },
+  "Unregular Pizza": {
+    "place_id": "ChIJY5XrfwVZwokRw3jqTvqqtSA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Unregular Pizza'."
+  },
+  "Upside Pizza (20 E 40th St)": {
+    "place_id": "ChIJJ8a33tVZwokR9xcXpCGRk_A",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Upside Pizza'."
+  },
+  "Upside Pizza (598 8th Ave)": {
+    "place_id": "ChIJWR-VPPdZwokREIm6K9oanwA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Upside Pizza'."
+  },
+  "Upside Pizza (Midtown South-Flatiron-Union Square)": {
+    "place_id": "ChIJI_6S26RZwokR1m3d2dvwJfA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Upside Pizza'."
+  },
+  "V & S": {
+    "place_id": "ChIJ3SFen2VEwokRLQsTU6QKUsw",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'V & S'."
+  },
+  "V & T": {
+    "place_id": "ChIJtUqk7Dz2wokRsi_5j6j1DHM",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'V & T'."
+  },
+  "VALENTINO'S PIZZA BROOKLYN": {
+    "place_id": "ChIJCTeTGUNbwokRJWgGxR76e0E",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'VALENTINO'S PIZZA BROOKLYN'."
+  },
+  "Valentino's Pizzeria & Restaurant": {
+    "place_id": "ChIJh_bMU_RgwokRS_6hMbmbdcM",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Valentino's Pizzeria & Restaurant'."
+  },
+  "Venezia Pizza": {
+    "place_id": "ChIJI1eljFnzwokRujT5Gex6xFc",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Venezia Pizza'."
+  },
+  "Venice Pizzeria": {
+    "place_id": "ChIJfTqUkbj0wokRf01gOgYizIU",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Venice Pizzeria'."
+  },
+  "Verona Pizza": {
+    "place_id": "ChIJa6SSMMLzwokRnekcdWXz9iY",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Verona Pizza'."
+  },
+  "Vesuvio Restaurant & Pizzeria": {
+    "place_id": "ChIJ9acCK1hFwokRJjwus2Ai6Z8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Vesuvio Restaurant & Pizzeria'."
+  },
+  "Vezzo NYC Thin Crust Pizza": {
+    "place_id": "ChIJzUb4cghZwokRHMDVYRngGeI",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Vezzo NYC Thin Crust Pizza'."
+  },
+  "Victoria Pizzeria": {
+    "place_id": "ChIJg1eL7XlDwokRa9vssRKss0Q",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Victoria Pizzeria'."
+  },
+  "View Pizzeria": {
+    "place_id": "ChIJf2WCL9OLwokRaMzq0rvMTCM",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'View Pizzeria'."
+  },
+  "Villa Maria Pizzeria": {
+    "place_id": "ChIJ-x56v1LzwokR9V2lu-9H2PI",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Villa Maria Pizzeria'."
+  },
+  "Village Square Pizza - Midtown": {
+    "place_id": "ChIJ03Z9mctZwokRdTvvz-JaBwk",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Village Square Pizza - Midtown'."
+  },
+  "Village Square Pizza - Upper East Side": {
+    "place_id": "ChIJIRxNGqRZwokRjMjlN4aj18Y",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Village Square Pizza - Upper East Side'."
+  },
+  "Village Square Pizza - Upper West Side": {
+    "place_id": "ChIJ-2isBQBZwokRyEmxLkZ1rZg",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Village Square Pizza - Upper West Side'."
+  },
+  "Villano Pizza": {
+    "place_id": "ChIJ47vz7mb1wokRVocImEd45qA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Villano Pizza'."
+  },
+  "Vincent & Andrea's": {
+    "place_id": "ChIJmTLSEqxgwokRbJbLH7PblKY",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Vincent & Andrea's'."
+  },
+  "Vincenzo's Pizza": {
+    "place_id": "ChIJK_ZbF_xgwokR73zqvdNRojc",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Vincenzo's Pizza'."
+  },
+  "Vito's Slices and Ices": {
+    "place_id": "ChIJn_KJsVhZwokRnjqlCrxKvGE",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Vito's Slices and Ices'."
+  },
+  "VPho and Pizzeria": {
+    "place_id": "ChIJbaw8z0H1wokR7Id9uVTn8vc",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'VPho and Pizzeria'."
+  },
+  "Wheated": {
+    "place_id": "ChIJIYCk0DpbwokRZaTcJmohk1Y",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Wheated'."
+  },
+  "Wild": {
+    "place_id": "ChIJeVPytJRZwokRYDd-Jd2nO_w",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Wild'."
+  },
+  "Williamsburg Pizza (Lower East Side)": {
+    "place_id": "ChIJcxboDYdZwokR_VxNBd3E91A",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Williamsburg Pizza'."
+  },
+  "Williamsburg Pizza (Williamsburg)": {
+    "place_id": "ChIJRYbaqeNbwokRGOxeKiWF1aM",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Williamsburg Pizza'."
+  },
+  "Wimpy's Restaurant": {
+    "place_id": "ChIJqUuFfX32wokRQgtJXT6yJ7w",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Wimpy's Restaurant'."
+  },
+  "WingLand & Pizza (Halal)": {
+    "place_id": "ChIJax-Ryy7zwokR2TVWAWJatv0",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'WingLand & Pizza (Halal)'."
+  },
+  "Wonder 97th & Columbus": {
+    "place_id": "ChIJs587F7xZwokRbGvC4caHEhs",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Wonder 97th & Columbus'."
+  },
+  "Wonder Astoria": {
+    "place_id": "ChIJFRFCDntfwokRxl81qbXWhPI",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Wonder Astoria'."
+  },
+  "Wonder Bay Ridge": {
+    "place_id": "ChIJG4xbMSNFwokRrhESGhOxlW0",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Wonder Bay Ridge'."
+  },
+  "Wonder Central Harlem": {
+    "place_id": "ChIJsceWNff3wokRrFeJE5d_73Y",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Wonder Central Harlem'."
+  },
+  "Wonder Chelsea": {
+    "place_id": "ChIJt4ifH7xZwokRhYg-TqX1DjE",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Wonder Chelsea'."
+  },
+  "Wonder Clinton Hill": {
+    "place_id": "ChIJld_OGNRbwokRupOz-WLAW4E",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Wonder Clinton Hill'."
+  },
+  "Wonder Downtown Brooklyn": {
+    "place_id": "ChIJwzKNSYlbwokR1mFoeRaRvc0",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Wonder Downtown Brooklyn'."
+  },
+  "Wonder East Village": {
+    "place_id": "ChIJHQuZVABZwokRjE7KHkWQi-M",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Wonder East Village'."
+  },
+  "Wonder Flatbush": {
+    "place_id": "ChIJIQQNOABbwokRk6m6E5DJ79w",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Wonder Flatbush'."
+  },
+  "Wonder Flatlands": {
+    "place_id": "ChIJdfymRQBDwokRtIksv84dSDo",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Wonder Flatlands'."
+  },
+  "Wonder Fordham": {
+    "place_id": "ChIJa671AMHzwokRGGVEuvc4cnI",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Wonder Fordham'."
+  },
+  "Wonder Forest Hills": {
+    "place_id": "ChIJj4_C-C5fwokRgu6MGDeD0qc",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Wonder Forest Hills'."
+  },
+  "Wonder Fresh Meadows": {
+    "place_id": "ChIJC5DfQABhwokR8a7VaYixoBQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Wonder Fresh Meadows'."
+  },
+  "Wonder Hudson Square": {
+    "place_id": "ChIJtZRs0chZwokRAHy-KX4rzfw",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Wonder Hudson Square'."
+  },
+  "Wonder Jackson Heights": {
+    "place_id": "ChIJ2w39cgBfwokRU5IGxQeIlbg",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Wonder Jackson Heights'."
+  },
+  "Wonder Lenox Hill": {
+    "place_id": "ChIJs3xws0pZwokREniAdGaFzyo",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Wonder Lenox Hill'."
+  },
+  "Wonder Midtown East": {
+    "place_id": "ChIJBRMApz5ZwokRwh6PWHPZcM8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Wonder Midtown East'."
+  },
+  "Wonder Park Slope": {
+    "place_id": "ChIJaXguiY5bwokRP8ogac63xNs",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Wonder Park Slope'."
+  },
+  "Wonder Parkchester": {
+    "place_id": "ChIJiRkN0mv1wokRuomlYO-i618",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Wonder Parkchester'."
+  },
+  "Wonder Upper East Side": {
+    "place_id": "ChIJC09u7LZZwokRIp3DjcuuWWA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Wonder Upper East Side'."
+  },
+  "Wonder Washington Heights": {
+    "place_id": "ChIJl08ta3b3wokRwIjAVm9go90",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Wonder Washington Heights'."
+  },
+  "Wonder Williamsburg": {
+    "place_id": "ChIJ_ctBLABZwokR9AYEWLFotkU",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Wonder Williamsburg'."
+  },
+  "Woodside Pizzeria": {
+    "place_id": "ChIJ-etCyAhfwokR04g1m6H6SIw",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Woodside Pizzeria'."
+  },
+  "Xochil Pizzeria - Sunset Park": {
+    "place_id": "ChIJNVsJSbZawokRT-WqoXe4Flc",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Xochil Pizzeria - Sunset Park'."
+  },
+  "Yankee’s Pizza": {
+    "place_id": "ChIJ3wNnje_0wokRUNuFVkXL1NE",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Yankee’s Pizza'."
+  },
+  "YORK AVE PIZZA": {
+    "place_id": "ChIJHflrLBdZwokRFywaqR0JsLQ",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'YORK AVE PIZZA'."
+  },
+  "Your Choice Halal Fried Chicken & Pizza": {
+    "place_id": "ChIJSQLA-vL1wokRceGzGw105H0",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Your Choice Halal Fried Chicken & Pizza'."
+  },
+  "Zara Pizza": {
+    "place_id": "ChIJGQWjMShawokRCD9Xym59tPM",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Zara Pizza'."
+  },
+  "Zeff's": {
+    "place_id": "ChIJcQbsmeFbwokRgBV75pYPK58",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Zeff's'."
+  },
+  "Zio Pepe's Pizzeria": {
+    "place_id": "ChIJQxoZCZJfwokRbkV7hI2ILsw",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Zio Pepe's Pizzeria'."
+  }
+}

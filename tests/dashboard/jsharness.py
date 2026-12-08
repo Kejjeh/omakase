@@ -16,7 +16,7 @@ import subprocess
 import pytest
 
 DOCS = pathlib.Path(__file__).resolve().parents[2] / "docs"
-DASHBOARDS = ["omakase", "italian"]  # the only two cuisines with an index.html
+DASHBOARDS = ["omakase", "italian", "pizza", "ramen", "bagels", "dimsum"]  # every cuisine with an index.html
 
 
 def source(cuisine: str) -> str:

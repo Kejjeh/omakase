@@ -1,0 +1,790 @@
+[
+  {
+    "name": "72nd Eatery",
+    "neighborhood": "Manhattan (Upper West Side-Lincoln Square)",
+    "address": "261 Columbus Ave, New York",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Bagels",
+    "michelin": null,
+    "website": "https://72ndeateryny.com/?utm_source=google",
+    "google_types": [
+      "breakfast_restaurant",
+      "chicken_restaurant",
+      "bagel_shop",
+      "sandwich_shop",
+      "coffee_shop",
+      "american_restaurant"
+    ]
+  },
+  {
+    "name": "Avenue U Bagels",
+    "neighborhood": "Brooklyn (Gravesend (East)-Homecrest)",
+    "address": "284 Avenue U, Brooklyn",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Bagels",
+    "michelin": null,
+    "website": "http://avenue-u-bagels.keeq.io/",
+    "google_types": [
+      "bagel_shop",
+      "salad_shop",
+      "breakfast_restaurant",
+      "sandwich_shop"
+    ]
+  },
+  {
+    "name": "Bagel Boy",
+    "neighborhood": "Brooklyn (Sheepshead Bay-Manhattan Beach-Gerritsen Beach)",
+    "address": "2601 East 16th Street, Brooklyn",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Bagels",
+    "michelin": null,
+    "website": "http://www.bagelboyonline.com/",
+    "google_types": [
+      "bagel_shop",
+      "breakfast_restaurant"
+    ]
+  },
+  {
+    "name": "Bagel Chef",
+    "neighborhood": "Queens (Rego Park)",
+    "address": "97-17 Queens Blvd, Rego Park",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Bagels",
+    "michelin": null,
+    "website": "https://bagelchef.com/",
+    "google_types": [
+      "bagel_shop",
+      "coffee_shop",
+      "sandwich_shop"
+    ]
+  },
+  {
+    "name": "Bagel Market",
+    "neighborhood": "Manhattan (Midtown-Times Square)",
+    "address": "264 W 40th St, New York",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Bagels",
+    "michelin": null,
+    "website": "http://www.bagel.market/",
+    "google_types": [
+      "bagel_shop",
+      "juice_shop",
+      "breakfast_restaurant",
+      "coffee_shop",
+      "salad_shop",
+      "sandwich_shop"
+    ]
+  },
+  {
+    "name": "Bagel Nest",
+    "neighborhood": "Brooklyn (Bedford-Stuyvesant (West))",
+    "address": "1237 Fulton St, Brooklyn",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Bagels",
+    "michelin": null,
+    "website": "https://bagelnest.us/",
+    "google_types": [
+      "breakfast_restaurant",
+      "bagel_shop"
+    ]
+  },
+  {
+    "name": "Bagels & Brew",
+    "neighborhood": "Queens (Astoria (East)-Woodside (North))",
+    "address": "43-05 Broadway, Astoria",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Bagels",
+    "michelin": null,
+    "website": "http://www.bagelsnbrew.com/",
+    "google_types": [
+      "bagel_shop",
+      "breakfast_restaurant",
+      "coffee_shop",
+      "sandwich_shop"
+    ]
+  },
+  {
+    "name": "Bagels N’ More",
+    "neighborhood": "Brooklyn (Borough Park)",
+    "address": "4305 14th Ave, Brooklyn",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Bagels",
+    "michelin": null,
+    "website": null,
+    "google_types": []
+  },
+  {
+    "name": "Bagizza Bagels & Pizza",
+    "neighborhood": "Manhattan (Midtown-Times Square)",
+    "address": "424 Madison Ave Corner, E 49th St, New York",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Bagels",
+    "michelin": null,
+    "website": "https://eatbagizza.com/",
+    "google_types": [
+      "bagel_shop",
+      "juice_shop",
+      "coffee_shop",
+      "family_restaurant",
+      "breakfast_restaurant",
+      "buffet_restaurant",
+      "pizza_restaurant"
+    ]
+  },
+  {
+    "name": "Bake a Bagel",
+    "neighborhood": "Queens (Maspeth)",
+    "address": "60-94 Flushing Ave, Maspeth",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Bagels",
+    "michelin": null,
+    "website": "http://www.bakeabagel.com/",
+    "google_types": [
+      "bagel_shop",
+      "breakfast_restaurant",
+      "coffee_shop",
+      "sandwich_shop"
+    ]
+  },
+  {
+    "name": "Baker's Dozen Bagels",
+    "neighborhood": "Queens (Kew Gardens)",
+    "address": "81-09 Lefferts Blvd, Kew Gardens",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Bagels",
+    "michelin": null,
+    "website": null,
+    "google_types": [
+      "bagel_shop",
+      "salad_shop",
+      "coffee_shop",
+      "sandwich_shop",
+      "breakfast_restaurant"
+    ]
+  },
+  {
+    "name": "BK Bagels",
+    "neighborhood": "Brooklyn (Bedford-Stuyvesant (East))",
+    "address": "1120 Broadway, Brooklyn",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Bagels",
+    "michelin": null,
+    "website": "https://www.bkbagels.co/?utm_source=GMB&utm_medium=Website+Button&utm_id=bkbagels",
+    "google_types": [
+      "bagel_shop",
+      "hamburger_restaurant",
+      "breakfast_restaurant",
+      "brunch_restaurant",
+      "american_restaurant"
+    ]
+  },
+  {
+    "name": "Black Seed Bagels - Nolita",
+    "neighborhood": "Manhattan (SoHo-Little Italy-Hudson Square)",
+    "address": "170 Elizabeth St, New York",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Bagels",
+    "michelin": null,
+    "website": "https://www.blackseedbagels.com/nolita-bagel-coffee-shop/?utm_source=organic&utm_medium=gmb",
+    "google_types": [
+      "bagel_shop",
+      "coffee_shop",
+      "breakfast_restaurant",
+      "sandwich_shop"
+    ]
+  },
+  {
+    "name": "Broad Nosh Bagels (Hell's Kitchen)",
+    "neighborhood": "Manhattan (Hell's Kitchen)",
+    "address": "877 8th Ave, New York",
+    "price_str": "Unlisted",
+    "price_level": null,
+    "min_price": null,
+    "subtype": "Bagels",
+    "michelin": null,
+    "website": "https://broadnosh.com/",
+    "google_types": [
+      "bagel_shop",
+      "chicken_wings_restaurant",
+      "breakfast_restaurant",
+      "hamburger_restaurant",
+      "coffee_shop",
+      "sandwich_shop",
+      "american_restaurant"
+    ]
+  },
+  {
+    "name": "Broad Nosh Bagels (Midtown-Times Square)",
+    "neighborhood": "Manhattan (Midtown-Times Square)",
+    "address": "425 Madison Ave, New York",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Bagels",
+    "michelin": null,
+    "website": "https://broadnosh.com/",
+    "google_types": [
+      "bagel_shop",
+      "chicken_wings_restaurant",
+      "coffee_shop",
+      "hamburger_restaurant",
+      "sandwich_shop",
+      "breakfast_restaurant",
+      "american_restaurant"
+    ]
+  },
+  {
+    "name": "Broad Nosh Bagels (Upper West Side (Central))",
+    "neighborhood": "Manhattan (Upper West Side (Central))",
+    "address": "2350 Broadway, New York",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Bagels",
+    "michelin": null,
+    "website": "https://broadnosh.com/",
+    "google_types": [
+      "bagel_shop",
+      "chicken_wings_restaurant",
+      "breakfast_restaurant",
+      "hamburger_restaurant",
+      "coffee_shop",
+      "sandwich_shop",
+      "american_restaurant"
+    ]
+  },
+  {
+    "name": "Brooklyn Bagel & Coffee Company",
+    "neighborhood": "Manhattan (Chelsea-Hudson Yards)",
+    "address": "286 8th Ave, New York",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Bagels",
+    "michelin": null,
+    "website": "https://bkbagel.com/",
+    "google_types": [
+      "bagel_shop",
+      "coffee_shop",
+      "sandwich_shop"
+    ]
+  },
+  {
+    "name": "BROOKLYN BAGEL BP",
+    "neighborhood": "Brooklyn (Borough Park)",
+    "address": "5702 18th Ave, Brooklyn",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Bagels",
+    "michelin": null,
+    "website": "https://www.toasttab.com/brooklynbagelbp",
+    "google_types": [
+      "bagel_shop",
+      "pizza_restaurant"
+    ]
+  },
+  {
+    "name": "Bunch O' Bagels",
+    "neighborhood": "Brooklyn (Crown Heights (South))",
+    "address": "361 Troy Ave, Brooklyn",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Bagels",
+    "michelin": null,
+    "website": "http://bunchobagels.com/",
+    "google_types": [
+      "bagel_shop",
+      "coffee_shop"
+    ]
+  },
+  {
+    "name": "Buongiorno Bagels & Café",
+    "neighborhood": "Queens (Glendale)",
+    "address": "Parking, lot 70-10 88th St, Glendale",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Bagels",
+    "michelin": null,
+    "website": "https://buongiornony.com/",
+    "google_types": [
+      "bagel_shop",
+      "juice_shop",
+      "breakfast_restaurant",
+      "fast_food_restaurant",
+      "sandwich_shop"
+    ]
+  },
+  {
+    "name": "Dyker Park Bagels",
+    "neighborhood": "Brooklyn (Dyker Heights)",
+    "address": "713 86th St, Brooklyn",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Bagels",
+    "michelin": null,
+    "website": "http://www.dykerparkbagels.com/",
+    "google_types": [
+      "bagel_shop",
+      "coffee_shop",
+      "sandwich_shop"
+    ]
+  },
+  {
+    "name": "Ess-a-Bagel",
+    "neighborhood": "Manhattan (Stuyvesant Town-Peter Cooper Village)",
+    "address": "324 1st Ave Service Rd, New York",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Bagels",
+    "michelin": null,
+    "website": "https://www.essabagel.com/",
+    "google_types": [
+      "bagel_shop",
+      "breakfast_restaurant"
+    ]
+  },
+  {
+    "name": "Fallsburg Bagels + Cafe",
+    "neighborhood": "Brooklyn (Borough Park)",
+    "address": "4602 16th Ave, Brooklyn",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Bagels",
+    "michelin": null,
+    "website": "http://fallsburgbagels.com/",
+    "google_types": [
+      "bagel_shop",
+      "breakfast_restaurant"
+    ]
+  },
+  {
+    "name": "Gourmet Bagel",
+    "neighborhood": "Manhattan (Upper East Side-Carnegie Hill)",
+    "address": "874 Lexington Ave, New York",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Bagels",
+    "michelin": null,
+    "website": "https://gourmetbagelny.com/",
+    "google_types": [
+      "bagel_shop"
+    ]
+  },
+  {
+    "name": "Holesome Bagels",
+    "neighborhood": "Brooklyn (Crown Heights (South))",
+    "address": "333A Kingston Ave, Brooklyn",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Bagels",
+    "michelin": null,
+    "website": "https://holesomebagels.com/",
+    "google_types": [
+      "bagel_shop",
+      "breakfast_restaurant",
+      "coffee_shop",
+      "sandwich_shop"
+    ]
+  },
+  {
+    "name": "Hot Bagel",
+    "neighborhood": "Brooklyn (Kensington)",
+    "address": "127 Church Ave, Brooklyn",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Bagels",
+    "michelin": null,
+    "website": "http://orderhotbagel.com/",
+    "google_types": [
+      "bagel_shop",
+      "sandwich_shop"
+    ]
+  },
+  {
+    "name": "House Of Bagels",
+    "neighborhood": "Brooklyn (Marine Park-Mill Basin-Bergen Beach)",
+    "address": "6165 Strickland Ave, Brooklyn",
+    "price_str": "$$",
+    "price_level": "$$",
+    "min_price": null,
+    "subtype": "Bagels",
+    "michelin": null,
+    "website": "https://www.clover.com/online-ordering/house-of-bagel-brooklyn",
+    "google_types": []
+  },
+  {
+    "name": "Jerusalem Bagels",
+    "neighborhood": "Queens (Forest Hills)",
+    "address": "64-48 108th St, Forest Hills",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Bagels",
+    "michelin": null,
+    "website": null,
+    "google_types": [
+      "bagel_shop",
+      "brunch_restaurant",
+      "coffee_shop",
+      "breakfast_restaurant"
+    ]
+  },
+  {
+    "name": "Jewel Bagels",
+    "neighborhood": "Queens (Kew Gardens Hills)",
+    "address": "69-48 Main St, Kew Gardens Hills",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Bagels",
+    "michelin": null,
+    "website": "https://jewelbagels.com/",
+    "google_types": [
+      "bagel_shop",
+      "juice_shop",
+      "breakfast_restaurant",
+      "coffee_shop"
+    ]
+  },
+  {
+    "name": "Johny's Luncheonette",
+    "neighborhood": "Manhattan (Chelsea-Hudson Yards)",
+    "address": "124 W 25th St, New York",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Bagels",
+    "michelin": null,
+    "website": "http://johnysluncheonette.com/",
+    "google_types": [
+      "hamburger_restaurant",
+      "breakfast_restaurant",
+      "bagel_shop",
+      "sandwich_shop",
+      "american_restaurant"
+    ]
+  },
+  {
+    "name": "Kosher Bagel Hole",
+    "neighborhood": "Brooklyn (Midwood)",
+    "address": "1423 Avenue J, Brooklyn",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Bagels",
+    "michelin": null,
+    "website": "http://www.kosherbagelhole.com/",
+    "google_types": [
+      "bagel_shop",
+      "breakfast_restaurant"
+    ]
+  },
+  {
+    "name": "La Luna Cafe",
+    "neighborhood": "Queens (Astoria (East)-Woodside (North))",
+    "address": "44-01 30th Ave., Astoria",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Bagels",
+    "michelin": null,
+    "website": "http://lalunacafenyc.com/",
+    "google_types": [
+      "bagel_shop",
+      "breakfast_restaurant"
+    ]
+  },
+  {
+    "name": "Liberty Bagels Midtown",
+    "neighborhood": "Manhattan (Midtown-Times Square)",
+    "address": "260 W 35th St, New York",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Bagels",
+    "michelin": null,
+    "website": "https://libertybagels.com/",
+    "google_types": [
+      "bagel_shop",
+      "breakfast_restaurant",
+      "sandwich_shop",
+      "coffee_shop",
+      "juice_shop"
+    ]
+  },
+  {
+    "name": "Metro Bagel & Cafe",
+    "neighborhood": "Brooklyn (Sunset Park (West))",
+    "address": "5811 4th Ave, Brooklyn",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Bagels",
+    "michelin": null,
+    "website": null,
+    "google_types": [
+      "bagel_shop",
+      "juice_shop",
+      "salad_shop",
+      "coffee_shop"
+    ]
+  },
+  {
+    "name": "Modern Bread and Bagel",
+    "neighborhood": "Manhattan (Upper West Side (Central))",
+    "address": "472 Columbus Ave, New York",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Bagels",
+    "michelin": null,
+    "website": "http://www.modernbreadandbagel.com/",
+    "google_types": []
+  },
+  {
+    "name": "Oh Bagel Coney",
+    "neighborhood": "Brooklyn (Midwood)",
+    "address": "1755 Coney Island Ave, Brooklyn",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Bagels",
+    "michelin": null,
+    "website": "http://www.ohbagelcafe.com/?utm_source=gbp",
+    "google_types": [
+      "bagel_shop",
+      "coffee_shop"
+    ]
+  },
+  {
+    "name": "Pio Bagel On 9th",
+    "neighborhood": "Manhattan (Hell's Kitchen)",
+    "address": "528 9th Ave, New York",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Bagels",
+    "michelin": null,
+    "website": "https://piobagel.com/",
+    "google_types": [
+      "bagel_shop",
+      "juice_shop",
+      "breakfast_restaurant",
+      "coffee_shop",
+      "brunch_restaurant",
+      "sandwich_shop"
+    ]
+  },
+  {
+    "name": "PIZZA DAA ROMA & BAGEL",
+    "neighborhood": "Manhattan (Murray Hill-Kips Bay)",
+    "address": "621 2nd Ave, New York",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Bagels",
+    "michelin": null,
+    "website": "http://pizzadaaroma.com/",
+    "google_types": [
+      "italian_restaurant",
+      "breakfast_restaurant",
+      "bagel_shop",
+      "vegan_restaurant",
+      "vegetarian_restaurant",
+      "pizza_restaurant",
+      "american_restaurant",
+      "european_restaurant"
+    ]
+  },
+  {
+    "name": "PopUp Bagels",
+    "neighborhood": "Manhattan (Midtown South-Flatiron-Union Square)",
+    "address": "370 7th Ave, New York",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Bagels",
+    "michelin": null,
+    "website": "https://www.popupbagels.com/",
+    "google_types": [
+      "bagel_shop",
+      "breakfast_restaurant"
+    ]
+  },
+  {
+    "name": "Rego Bagel",
+    "neighborhood": "Queens (Rego Park)",
+    "address": "95-08 63rd Dr, Rego Park",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Bagels",
+    "michelin": null,
+    "website": "https://regobagels.com/?utm_source=google",
+    "google_types": [
+      "bagel_shop",
+      "juice_shop",
+      "breakfast_restaurant",
+      "coffee_shop",
+      "sandwich_shop",
+      "american_restaurant"
+    ]
+  },
+  {
+    "name": "Rico Bagel",
+    "neighborhood": "Manhattan (Midtown-Times Square)",
+    "address": "238 Madison Ave, New York",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Bagels",
+    "michelin": null,
+    "website": "https://ricobagel.com/",
+    "google_types": [
+      "bagel_shop"
+    ]
+  },
+  {
+    "name": "Rocco's Bagels, Deli & Grill",
+    "neighborhood": "Brooklyn (Brighton Beach)",
+    "address": "117 Brighton Beach Ave, Brooklyn",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Bagels",
+    "michelin": null,
+    "website": null,
+    "google_types": []
+  },
+  {
+    "name": "Schmearable",
+    "neighborhood": "Manhattan (Midtown-Times Square)",
+    "address": "231 W 39th St, New York",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Bagels",
+    "michelin": null,
+    "website": "http://www.schmearable.com/",
+    "google_types": [
+      "bagel_shop",
+      "coffee_shop",
+      "sandwich_shop"
+    ]
+  },
+  {
+    "name": "Sunset Bagels",
+    "neighborhood": "Brooklyn (Flatbush (West)-Ditmas Park-Parkville)",
+    "address": "1501 Foster Ave, Brooklyn",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Bagels",
+    "michelin": null,
+    "website": "https://sunsetbagelsnyc.com/",
+    "google_types": [
+      "bagel_shop",
+      "brunch_restaurant"
+    ]
+  },
+  {
+    "name": "Terrace Bagels",
+    "neighborhood": "Brooklyn (Windsor Terrace-South Slope)",
+    "address": "222 &, 222A Prospect Park W, Brooklyn",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Bagels",
+    "michelin": null,
+    "website": "https://www.terracebagels.com/",
+    "google_types": [
+      "bagel_shop",
+      "breakfast_restaurant",
+      "sandwich_shop"
+    ]
+  },
+  {
+    "name": "The Brothers Bagels",
+    "neighborhood": "Brooklyn (Dyker Heights)",
+    "address": "7105 Fort Hamilton Pkwy, Brooklyn",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Bagels",
+    "michelin": null,
+    "website": "http://thebrothersbagels.com/",
+    "google_types": [
+      "bagel_shop",
+      "breakfast_restaurant",
+      "coffee_shop"
+    ]
+  },
+  {
+    "name": "Toast & Roast Bagels and Coffee",
+    "neighborhood": "Queens (Astoria (Central))",
+    "address": "32-07 Broadway, Astoria",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Bagels",
+    "michelin": null,
+    "website": "https://www.trbagels.com/",
+    "google_types": [
+      "bagel_shop",
+      "soup_restaurant",
+      "breakfast_restaurant",
+      "coffee_shop",
+      "sandwich_shop"
+    ]
+  },
+  {
+    "name": "Utopia Bagels",
+    "neighborhood": "Queens (Bay Terrace-Clearview)",
+    "address": "19-09 Utopia Pkwy, Whitestone",
+    "price_str": "$",
+    "price_level": "$",
+    "min_price": null,
+    "subtype": "Bagels",
+    "michelin": null,
+    "website": "https://www.utopiabagelsny.com/",
+    "google_types": [
+      "bagel_shop",
+      "breakfast_restaurant"
+    ]
+  }
+]

@@ -71,6 +71,10 @@ SEARCH_TYPE_BY_CUISINE = {
     "italian": "italian restaurant",
     "philly": "happy hour bar",
     "kensington": "restaurant",
+    "pizza": "pizza",
+    "ramen": "ramen",
+    "bagels": "bagels",
+    "dimsum": "dim sum",
 }
 
 
