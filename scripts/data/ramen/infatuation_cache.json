@@ -1,1 +1,574 @@
-{}
+{
+  "Ajimi": {
+    "rating": null,
+    "not_found": true
+  },
+  "Ajisen Ramen (Chinatown-Two Bridges)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Ajisen Ramen (Midtown South-Flatiron-Union Square)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Akura ramen & sushi": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bua Thai Ramen & Robata Grill": {
+    "rating": null,
+    "not_found": true
+  },
+  "cha menya ramen(\u8336\u9eb5\u5c4b\uff09": {
+    "rating": null,
+    "not_found": true
+  },
+  "Daimaru Ramen \u5927\u4e38\u5236\u9762": {
+    "rating": null,
+    "not_found": true
+  },
+  "E.A.K. RAMEN and IZAKAYA by Machida Shoten Hell\u2019s Kitchen": {
+    "rating": null,
+    "not_found": true
+  },
+  "FUKUROU BROOKLYN": {
+    "rating": null,
+    "not_found": true
+  },
+  "FUYU RAMEN AND SAKE": {
+    "rating": null,
+    "not_found": true
+  },
+  "Hanami Ramen": {
+    "rating": null,
+    "not_found": true
+  },
+  "HinoMaru Ramen": {
+    "rating": 7.9,
+    "infatuation_name": "Hinomaru Ramen",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/hinomaru-ramen",
+    "slug_used": "hinomaru-ramen"
+  },
+  "Ichimoku Ramen": {
+    "rating": null,
+    "not_found": true
+  },
+  "Ichiran": {
+    "rating": 7.8,
+    "infatuation_name": "Ichiran",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/ichiran",
+    "slug_used": "ichiran"
+  },
+  "ICHIRAN Brooklyn": {
+    "rating": null,
+    "not_found": true
+  },
+  "ICHIRAN Ramen NY Times Square": {
+    "rating": null,
+    "not_found": true
+  },
+  "IPPUDO 5th Avenue": {
+    "rating": null,
+    "not_found": true
+  },
+  "IPPUDO NY": {
+    "rating": null,
+    "not_found": true
+  },
+  "ippudo V Brookyln": {
+    "rating": null,
+    "not_found": true
+  },
+  "Ivan Ramen": {
+    "rating": 7.5,
+    "infatuation_name": "Ivan Ramen",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/ivan-ramen",
+    "slug_used": "ivan-ramen"
+  },
+  "JiBeiChuan Rice Noodle & Ramen": {
+    "rating": null,
+    "not_found": true
+  },
+  "Jin Noodle and Sushi": {
+    "rating": null,
+    "not_found": true
+  },
+  "Jin Ramen Hamilton Heights": {
+    "rating": null,
+    "not_found": true
+  },
+  "Jin Ramen Upper West Side": {
+    "rating": null,
+    "not_found": true
+  },
+  "Jin Ramen West Harlem": {
+    "rating": null,
+    "not_found": true
+  },
+  "Kajiken Ramen": {
+    "rating": null,
+    "not_found": true
+  },
+  "Kame (ramen)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Kamisama Ramen": {
+    "rating": null,
+    "not_found": true
+  },
+  "Karakatta ramen": {
+    "rating": 7.8,
+    "infatuation_name": "Karakatta",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/karakatta",
+    "slug_used": "karakatta"
+  },
+  "Karazishi Botan": {
+    "rating": 8.0,
+    "infatuation_name": "Karazishi Botan",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/karazishi-botan",
+    "slug_used": "karazishi-botan"
+  },
+  "KEI (Izakaya and Ramen)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Kin ramen": {
+    "rating": null,
+    "not_found": true
+  },
+  "Kogane Ramen": {
+    "rating": null,
+    "not_found": true
+  },
+  "Koharu Sushi & Ramen": {
+    "rating": null,
+    "not_found": true
+  },
+  "KOHOKU-KU RAMEN": {
+    "rating": null,
+    "not_found": true
+  },
+  "KOKU RAMEN": {
+    "rating": null,
+    "not_found": true
+  },
+  "Konoha Yakitori Ramen and Sushi House": {
+    "rating": null,
+    "not_found": true
+  },
+  "Kung Fu Little Steamed Buns Ramen": {
+    "rating": null,
+    "not_found": true
+  },
+  "Kushi Kushi Yaki | Ramen & Yakitori Izakaya": {
+    "rating": null,
+    "not_found": true
+  },
+  "Kuu (Financial District-Battery Park City)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Kuu (Upper East Side-Lenox Hill-Roosevelt Island)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Kyuramen": {
+    "rating": null,
+    "not_found": true
+  },
+  "KYURAMEN - Bayside": {
+    "rating": null,
+    "not_found": true
+  },
+  "KYURAMEN - Flushing": {
+    "rating": null,
+    "not_found": true
+  },
+  "Kyuramen - Forest Hills": {
+    "rating": null,
+    "not_found": true
+  },
+  "Kyuramen - Long Island City": {
+    "rating": null,
+    "not_found": true
+  },
+  "Kyuramen - Times Square": {
+    "rating": null,
+    "not_found": true
+  },
+  "Kyuramen - Upper West Side": {
+    "rating": null,
+    "not_found": true
+  },
+  "Lucky rabbit RAMEN": {
+    "rating": null,
+    "not_found": true
+  },
+  "Menkoi Sao": {
+    "rating": null,
+    "not_found": true
+  },
+  "Mizu Sushi, Ramen & Grill": {
+    "rating": null,
+    "not_found": true
+  },
+  "Momo Ramen": {
+    "rating": null,
+    "not_found": true
+  },
+  "Momofuku Noodle Bar (East Village)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Momofuku Noodle Bar (Upper West Side-Lincoln Square)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Momosan Ramen & Sake": {
+    "rating": null,
+    "not_found": true
+  },
+  "Mr. Taka Ramen": {
+    "rating": 7.8,
+    "infatuation_name": "Mr. Taka",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/mr-taka",
+    "slug_used": "mr-taka"
+  },
+  "Muteki Udon & Ramen": {
+    "rating": null,
+    "not_found": true
+  },
+  "Nakamura": {
+    "rating": null,
+    "not_found": true
+  },
+  "Nana Ramen": {
+    "rating": null,
+    "not_found": true
+  },
+  "Naruto Ramen (Upper East Side-Carnegie Hill)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Naruto Ramen (Upper West Side-Manhattan Valley)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Nishida Sho-ten": {
+    "rating": 7.8,
+    "infatuation_name": "Nishida Sho-ten",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/nishida-sho-ten",
+    "slug_used": "nishida-sho-ten"
+  },
+  "Nook Rice Noodle and Ramen": {
+    "rating": null,
+    "not_found": true
+  },
+  "Nounou Noodle Bar": {
+    "rating": null,
+    "not_found": true
+  },
+  "O Ramen & Dim Sum M Yuki Sushi": {
+    "rating": null,
+    "not_found": true
+  },
+  "Oasis": {
+    "rating": null,
+    "not_found": true
+  },
+  "OKI Poke & Ramen": {
+    "rating": null,
+    "not_found": true
+  },
+  "Okiboru House of Tsukemen": {
+    "rating": null,
+    "not_found": true
+  },
+  "Omakase Ramen": {
+    "rating": null,
+    "not_found": true
+  },
+  "Oodles": {
+    "rating": null,
+    "not_found": true
+  },
+  "Peng's Noodle Folk": {
+    "rating": null,
+    "not_found": true
+  },
+  "RAIRAIKEN UPTOWN": {
+    "rating": null,
+    "not_found": true
+  },
+  "Ramen By Ra": {
+    "rating": 8.0,
+    "infatuation_name": "Ramen By Ra",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/ramen-by-ra",
+    "slug_used": "ramen-by-ra"
+  },
+  "Ramen DANBO Park Slope": {
+    "rating": null,
+    "not_found": true
+  },
+  "Ramen DANBO West Village": {
+    "rating": null,
+    "not_found": true
+  },
+  "Ramen Goku - Park Ave South": {
+    "rating": null,
+    "not_found": true
+  },
+  "Ramen Ishida": {
+    "rating": null,
+    "not_found": true
+  },
+  "Ramen Ishida Chelsea": {
+    "rating": null,
+    "not_found": true
+  },
+  "RAMEN KU-RAKU": {
+    "rating": null,
+    "not_found": true
+  },
+  "Ramen Misoya West Village": {
+    "rating": null,
+    "not_found": true
+  },
+  "Ramen Momoko": {
+    "rating": null,
+    "not_found": true
+  },
+  "Ramen Spot made in NY (Brooklyn)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Ramen Spot Made in NY (LIC)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Ramen Takumi": {
+    "rating": null,
+    "not_found": true
+  },
+  "Ramen Thukpa- Brooklyn": {
+    "rating": null,
+    "not_found": true
+  },
+  "Real Kung Fu Little Steamed Buns Ramen": {
+    "rating": null,
+    "not_found": true
+  },
+  "Samurai Papa": {
+    "rating": 7.9,
+    "infatuation_name": "Samurai Papa",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/samurai-papa",
+    "slug_used": "samurai-papa"
+  },
+  "Seichou Ramen": {
+    "rating": null,
+    "not_found": true
+  },
+  "Sensei Ramen&Izakaya": {
+    "rating": null,
+    "not_found": true
+  },
+  "Shinka Ramen & Sake Bar": {
+    "rating": 7.8,
+    "infatuation_name": "Shinka Ramen & Sake Bar",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/shinka-ramen-and-sake-bar",
+    "slug_used": "shinka-ramen-and-sake-bar"
+  },
+  "Shobu Ramen & Izakaya": {
+    "rating": null,
+    "not_found": true
+  },
+  "Showa era Izakaya Ramen Sushi": {
+    "rating": null,
+    "not_found": true
+  },
+  "Shuya": {
+    "rating": 8.0,
+    "infatuation_name": "Shuya",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/shuya",
+    "slug_used": "shuya"
+  },
+  "Sozai Japanese Restaurant (Izakaya Ramen)": {
+    "rating": null,
+    "not_found": true
+  },
+  "SSRP Ramen": {
+    "rating": null,
+    "not_found": true
+  },
+  "Sugoi Ramen & Izakaya": {
+    "rating": null,
+    "not_found": true
+  },
+  "Suram Sushi & Ramen (Chelsea-Hudson Yards)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Suram Sushi & Ramen (Upper West Side-Lincoln Square)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Sushi Tokyo Manhattan": {
+    "rating": null,
+    "not_found": true
+  },
+  "Susukino Ramen": {
+    "rating": null,
+    "not_found": true
+  },
+  "Susuru Ramen": {
+    "rating": null,
+    "not_found": true
+  },
+  "Tabata Ramen": {
+    "rating": null,
+    "not_found": true
+  },
+  "TabeTomo": {
+    "rating": 7.5,
+    "infatuation_name": "TabeTomo",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/tabetomo",
+    "slug_used": "tabetomo"
+  },
+  "Taichi Bubble Tea, Ramen & Poke": {
+    "rating": null,
+    "not_found": true
+  },
+  "Taishoken NYC": {
+    "rating": 8.0,
+    "infatuation_name": "Taishoken",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/taishoken-nyc",
+    "slug_used": "taishoken-nyc"
+  },
+  "Takumen": {
+    "rating": 8.0,
+    "infatuation_name": "Takumen",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/takumen",
+    "slug_used": "takumen"
+  },
+  "Tamashii Ramen (Astoria (Central))": {
+    "rating": null,
+    "not_found": true
+  },
+  "Tamashii Ramen (Forest Hills)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Tampopo Ramen": {
+    "rating": 7.6,
+    "infatuation_name": "Tampopo Ramen",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/tampopo-ramen",
+    "slug_used": "tampopo-ramen"
+  },
+  "Tanoshii Ramen": {
+    "rating": null,
+    "not_found": true
+  },
+  "Tenichi Ramen": {
+    "rating": null,
+    "not_found": true
+  },
+  "Teppen Ramen": {
+    "rating": null,
+    "not_found": true
+  },
+  "Teriyaki Hee Japanese Grill & Ramen": {
+    "rating": null,
+    "not_found": true
+  },
+  "Three Bowls Ramen": {
+    "rating": null,
+    "not_found": true
+  },
+  "TONCHIN BROOKLYN": {
+    "rating": null,
+    "not_found": true
+  },
+  "TONCHIN NEW YORK": {
+    "rating": null,
+    "not_found": true
+  },
+  "TONCHINETTE": {
+    "rating": null,
+    "not_found": true
+  },
+  "TORIBRO Ramen": {
+    "rating": null,
+    "not_found": true
+  },
+  "Unoriginal Noodles": {
+    "rating": null,
+    "not_found": true
+  },
+  "Vine Ramen & Bar": {
+    "rating": null,
+    "not_found": true
+  },
+  "Waza Sushi + Ramen": {
+    "rating": null,
+    "not_found": true
+  },
+  "Yanagi Sushi & Ramen": {
+    "rating": null,
+    "not_found": true
+  },
+  "Yasubee Authentic Ramen (Flushing-Willets Point)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Yasubee Authentic Ramen (Midtown South-Flatiron-Union Square)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Yoi Ramen & tea": {
+    "rating": null,
+    "not_found": true
+  },
+  "Zen Ramen & Sushi": {
+    "rating": null,
+    "not_found": true
+  },
+  "Zurutto Ramen": {
+    "rating": null,
+    "not_found": true
+  },
+  "Zutto Japanese Ramen Sushi Bar": {
+    "rating": null,
+    "not_found": true
+  }
+}

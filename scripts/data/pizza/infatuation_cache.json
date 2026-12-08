@@ -1,1 +1,3802 @@
-{}
+{
+  "$1 Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "$1.50 Fresh Pizza (143 W 40th St)": {
+    "rating": null,
+    "not_found": true
+  },
+  "$1.50 Fresh Pizza (151 E 43rd St)": {
+    "rating": null,
+    "not_found": true
+  },
+  "$1.50 Fresh Pizza (1723 Broadway)": {
+    "rating": null,
+    "not_found": true
+  },
+  "$1.50 Fresh Pizza (473 Lexington Ave)": {
+    "rating": null,
+    "not_found": true
+  },
+  "$1.50 Fresh Pizza (East Village)": {
+    "rating": null,
+    "not_found": true
+  },
+  "$1.50 Fresh Pizza (Tribeca-Civic Center)": {
+    "rating": null,
+    "not_found": true
+  },
+  "$1.50 Slice Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "1.50 Pizza Store": {
+    "rating": null,
+    "not_found": true
+  },
+  "109 Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "2 Bros Pizza (Chelsea-Hudson Yards)": {
+    "rating": null,
+    "not_found": true
+  },
+  "2 Bros Pizza (Financial District-Battery Park City)": {
+    "rating": null,
+    "not_found": true
+  },
+  "2 Bros Pizza (Hell's Kitchen)": {
+    "rating": null,
+    "not_found": true
+  },
+  "2 Bros. Pizza (Chelsea-Hudson Yards)": {
+    "rating": null,
+    "not_found": true
+  },
+  "2 Bros. Pizza (Midtown-Times Square)": {
+    "rating": null,
+    "not_found": true
+  },
+  "2 Doors Cafe and Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "2 PaiZan\u2019s Pizzeria Cucina": {
+    "rating": null,
+    "not_found": true
+  },
+  "257 7 ave Ciao Bella restauran pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "314 - pizza,pasta&cocktailbar": {
+    "rating": null,
+    "not_found": true
+  },
+  "4 BOY PIZZA": {
+    "rating": null,
+    "not_found": true
+  },
+  "42nd Street Pizza and Restaurant": {
+    "rating": null,
+    "not_found": true
+  },
+  "99\u00a2 Mega Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "A-1 Pizza Shop": {
+    "rating": null,
+    "not_found": true
+  },
+  "Abaita - Kosher Dairy": {
+    "rating": null,
+    "not_found": true
+  },
+  "Abitino's Pizza Rock Center": {
+    "rating": null,
+    "not_found": true
+  },
+  "Ace's Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Ace's Pizza Bushwick": {
+    "rating": null,
+    "not_found": true
+  },
+  "Ace's Pizza Rock Center": {
+    "rating": null,
+    "not_found": true
+  },
+  "Acerra Brick Oven Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Addeo's Riverdale Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Adoro Lei": {
+    "rating": null,
+    "not_found": true
+  },
+  "Adrienne's Pizzabar": {
+    "rating": null,
+    "not_found": true
+  },
+  "Ai Fiori": {
+    "rating": 7.6,
+    "infatuation_name": "Ai Fiori",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/ai-fiori",
+    "slug_used": "ai-fiori"
+  },
+  "Airways Pizza Restaurant": {
+    "rating": null,
+    "not_found": true
+  },
+  "AJ's Pizzeria & Restaurant": {
+    "rating": null,
+    "not_found": true
+  },
+  "Alba's Pizzeria & Restaurant": {
+    "rating": null,
+    "not_found": true
+  },
+  "Alba\u2019s Pizza & Restaurant": {
+    "rating": null,
+    "not_found": true
+  },
+  "Aldo\u2019s Pizzeria & Restaurant": {
+    "rating": null,
+    "not_found": true
+  },
+  "Alfie's Pizzeria & Restaurant": {
+    "rating": null,
+    "not_found": true
+  },
+  "Alphonso\u2019s Pizzeria Trattoria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Alvo Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "AMA LA VITA": {
+    "rating": null,
+    "not_found": true
+  },
+  "Amnon's Kosher Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Amore Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Amore Pizza Caf\u00e9": {
+    "rating": null,
+    "not_found": true
+  },
+  "Anas cafe": {
+    "rating": null,
+    "not_found": true
+  },
+  "ANDIAMO PIZZA (688 6th Ave)": {
+    "rating": null,
+    "not_found": true
+  },
+  "ANDIAMO PIZZA (818 6th Ave)": {
+    "rating": null,
+    "not_found": true
+  },
+  "ANDIAMO PIZZA (Gramercy)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Andrea's Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Andrew Bellucci's Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Angela's Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Angelo's Coal Oven Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Angelo's Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Angelo's Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Angie's Cafe & Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Anna Bella Pizza Caf\u00e9": {
+    "rating": null,
+    "not_found": true
+  },
+  "Apicius Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Ariana's Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Armando's Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Armonie": {
+    "rating": null,
+    "not_found": true
+  },
+  "Arthur Ave Crust & Kitchen": {
+    "rating": null,
+    "not_found": true
+  },
+  "Artichoke Basille's Pizza (Gramercy)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Artichoke Basille's Pizza (Greenwich Village)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Artistic Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "ASTORIA FAMILY PIZZA": {
+    "rating": null,
+    "not_found": true
+  },
+  "Astoria Pizza Factory": {
+    "rating": null,
+    "not_found": true
+  },
+  "Austin Street Pizza": {
+    "rating": 7.6,
+    "infatuation_name": "Austin Street Pizza",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/austin-street-pizza",
+    "slug_used": "austin-street-pizza"
+  },
+  "Ave-Z Deli & Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Avellino Ristorante & Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "AvenUe Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Backyard Pizza Cafe": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bad Boys Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Baggios Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bagizza Bagels & Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Balera": {
+    "rating": 7.6,
+    "infatuation_name": "Balera",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/balera",
+    "slug_used": "balera"
+  },
+  "Bardolino Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Barrio Slice": {
+    "rating": null,
+    "not_found": true
+  },
+  "Basil Brick Oven Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Battle Hill Tavern": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bay Ridge Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bedford Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bedstuy Mike's Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bella Donna Pizza tacos": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bella Donna Pizzeria Maspeth": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bella Napoli Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bella Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bella Roma": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bellerose Famous Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bellerose Famous Pizza- Main Street": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bellucci Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Benjy's Kosher Pizza Dairy Restaurant & Sushi Bar": {
+    "rating": null,
+    "not_found": true
+  },
+  "Benny's Brick Oven Kosher Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Benny's Brick Oven Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Benny's Famous Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Benvenuto Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Berlina Cafe & Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Best Bite Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Best Italian Pizza (Fordham Heights)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Best Italian Pizza (Mott Haven-Port Morris)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Best Pizza & Chicken": {
+    "rating": null,
+    "not_found": true
+  },
+  "Best Pizza (East Williamsburg)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Best Pizza (Williamsburg)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Best Pizza on first": {
+    "rating": null,
+    "not_found": true
+  },
+  "Big Cheese Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "BK Pizza (Brownsville)": {
+    "rating": null,
+    "not_found": true
+  },
+  "BK Pizza (Bushwick (East))": {
+    "rating": null,
+    "not_found": true
+  },
+  "BK PIZZA&Fried Chicken": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bklyn's Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Blaze Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bleecker Street Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Blinks Deli & Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bocconcini Pizzeria & Restaurant": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bona Pizza (Flatbush)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bona Pizza (Melrose)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Brado NYC Thin Crust Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bravo Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bravo Pizza (K)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bravo Pizza Queens": {
+    "rating": null,
+    "not_found": true
+  },
+  "Briciola Pizza Bar": {
+    "rating": null,
+    "not_found": true
+  },
+  "Broadway Joe's Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Broadway Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Broni & Belle's Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Bronx NY Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Brooklyn DOP": {
+    "rating": 7.7,
+    "infatuation_name": "Brooklyn DOP",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/brooklyn-dop",
+    "slug_used": "brooklyn-dop"
+  },
+  "Brooklyn DOP FastLife": {
+    "rating": null,
+    "not_found": true
+  },
+  "Brooklyn Pizza Crew": {
+    "rating": 7.3,
+    "infatuation_name": "Brooklyn Pizza Crew",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/brooklyn-pizza-crew",
+    "slug_used": "brooklyn-pizza-crew"
+  },
+  "Brooklyn's Homeslice Pizzeria II": {
+    "rating": null,
+    "not_found": true
+  },
+  "Brother's Pizzeria": {
+    "rating": null,
+    "not_found": true,
+    "rejected": "wrong business (checked 2026-12-08): review is Brother's Pizzeria, 750 Port Richmond Ave, Staten Island; ours is 30-50 14th St, Astoria",
+    "rejected_url": "https://www.theinfatuation.com/new-york/reviews/brothers-pizzeria"
+  },
+  "Brothers Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Buonissima Pizza Pasta": {
+    "rating": null,
+    "not_found": true
+  },
+  "Burek Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Burrata Basil Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Cafe 58 Pizzeria & Grill": {
+    "rating": null,
+    "not_found": true
+  },
+  "Cafe Renaissance": {
+    "rating": null,
+    "not_found": true
+  },
+  "Cafe Rose Brooklyn": {
+    "rating": null,
+    "not_found": true
+  },
+  "Caffe Rustico": {
+    "rating": null,
+    "not_found": true
+  },
+  "Caf\u00e9 28": {
+    "rating": null,
+    "not_found": true
+  },
+  "Campania": {
+    "rating": null,
+    "not_found": true
+  },
+  "Capizzi": {
+    "rating": 8.9,
+    "infatuation_name": "Capizzi",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/capizzi",
+    "slug_used": "capizzi"
+  },
+  "Carlo's Pizza (Middle Village)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Carlo's Pizza (Ridgewood)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Carmine's": {
+    "rating": null,
+    "not_found": true
+  },
+  "Carnegie Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Carve Cafe & Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Casa Caribe Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Casa Mulberry": {
+    "rating": null,
+    "not_found": true
+  },
+  "Casa Theodoro": {
+    "rating": 7.7,
+    "infatuation_name": "Casa Theodoro",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/casa-theodoro",
+    "slug_used": "casa-theodoro"
+  },
+  "Casabianca Family Italian Ristorante And Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Cascarino's Brick Oven Pizzeria & Ristorante": {
+    "rating": null,
+    "not_found": true
+  },
+  "Castell's": {
+    "rating": null,
+    "not_found": true
+  },
+  "Castle Chicken & Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Caterina Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Caterinas Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Cello's Pizzeria": {
+    "rating": 9.0,
+    "infatuation_name": "Cello's Pizzeria",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/cellos-pizzeria",
+    "slug_used": "cellos-pizzeria"
+  },
+  "Cento Uno Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Centre Pizzeria & Restaurant": {
+    "rating": null,
+    "not_found": true
+  },
+  "Centro Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Centro Pizza Bar & Italian Kitchen": {
+    "rating": null,
+    "not_found": true
+  },
+  "Cestra's Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Cestra's Pizza III": {
+    "rating": null,
+    "not_found": true
+  },
+  "Champion Pizza (Astoria (Central))": {
+    "rating": null,
+    "not_found": true
+  },
+  "Champion Pizza (Chinatown-Two Bridges)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Champion Pizza (Flushing-Willets Point)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Champion Pizza (Rego Park)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Champion Pizza -Jackson Heights": {
+    "rating": null,
+    "not_found": true
+  },
+  "Charlie\u2019s Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Chiara's": {
+    "rating": null,
+    "not_found": true
+  },
+  "Chrissy\u2019s Pizza": {
+    "rating": 8.5,
+    "infatuation_name": "Chrissy\u2019s Pizza",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/chrissys-pizza",
+    "slug_used": "chrissys-pizza"
+  },
+  "Circle Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Ciro's": {
+    "rating": null,
+    "not_found": true
+  },
+  "City Island Pizza Company": {
+    "rating": 8.1,
+    "infatuation_name": "City Island Pizza Company",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/city-island-pizza-company",
+    "slug_used": "city-island-pizza-company"
+  },
+  "Coco's Pizzeria Restaurant": {
+    "rating": null,
+    "not_found": true
+  },
+  "Corona Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Country Bay Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Court Square Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Cozie's Pizzeria & Cafe": {
+    "rating": null,
+    "not_found": true
+  },
+  "Cozzi Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Crazy Chef Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Crazy Pizza Soho": {
+    "rating": null,
+    "not_found": true
+  },
+  "Crosby Pizza Stop": {
+    "rating": null,
+    "not_found": true
+  },
+  "Cross Bronx Pizzeria": {
+    "rating": 8.0,
+    "infatuation_name": "Cross Bronx Pizzeria",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/cross-bronx-pizzeria",
+    "slug_used": "cross-bronx-pizzeria"
+  },
+  "Crosta": {
+    "rating": null,
+    "not_found": true
+  },
+  "Crown Heights Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Crustinos Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Cugini Pizzeria & Ristorante": {
+    "rating": null,
+    "not_found": true
+  },
+  "Cuts & Slices (Bedford-Stuyvesant (East))": {
+    "rating": null,
+    "not_found": true
+  },
+  "Cuts & Slices (Lower East Side)": {
+    "rating": 7.6,
+    "infatuation_name": "Cuts & Slices",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/cuts-and-slices-lower-east-side",
+    "slug_used": "cuts-and-slices-lower-east-side"
+  },
+  "Cuts & Slices (St. Albans)": {
+    "rating": null,
+    "not_found": true
+  },
+  "D'Amore , Italian Restaurant, Bar ,Dining & Pizzeria - Mill Basin , Brooklyn, NY": {
+    "rating": null,
+    "not_found": true
+  },
+  "D'Anna's Deli & Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "D'Romano's Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Da Nonna Rosa Restaurant & Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Dado's Pizza and Taproom Harlem": {
+    "rating": null,
+    "not_found": true
+  },
+  "Dagan": {
+    "rating": null,
+    "not_found": true
+  },
+  "Dagan Kosher Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Daisy's Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Dani's House of Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Danny Pizzeria & Restaurant": {
+    "rating": null,
+    "not_found": true
+  },
+  "Danny's Pizzeria": {
+    "rating": null,
+    "not_found": true,
+    "rejected": "wrong business (checked 2026-12-08): review is Danny's, 46 W 22nd St, Manhattan; ours is 241 Bushwick Ave, Brooklyn",
+    "rejected_url": "https://www.theinfatuation.com/new-york/reviews/dannys"
+  },
+  "Dante's Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "DaVinci Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Decades Pizza": {
+    "rating": 8.0,
+    "infatuation_name": "Decades",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/decades",
+    "slug_used": "decades"
+  },
+  "Dee\u2019s": {
+    "rating": null,
+    "not_found": true
+  },
+  "Delancey Street Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Delizia 73": {
+    "rating": null,
+    "not_found": true
+  },
+  "Delizia 92": {
+    "rating": null,
+    "not_found": true
+  },
+  "Dellarocco's Brick Oven Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Delmar Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Di Fara Pizza": {
+    "rating": 8.7,
+    "infatuation_name": "Di Fara Pizza",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/di-fara-pizza",
+    "slug_used": "di-fara-pizza"
+  },
+  "Di Farina Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Diamond Slice": {
+    "rating": 7.4,
+    "infatuation_name": "Diamond Slice",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/diamond-slice",
+    "slug_used": "diamond-slice"
+  },
+  "Diego's Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Dino's Pizzeria (Astoria (Central))": {
+    "rating": null,
+    "not_found": true
+  },
+  "Dino's Pizzeria (Riverdale-Spuyten Duyvil)": {
+    "rating": null,
+    "not_found": true
+  },
+  "District Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "DiVino Pizzeria Restaurant": {
+    "rating": null,
+    "not_found": true
+  },
+  "DNL Pizza Plus": {
+    "rating": null,
+    "not_found": true
+  },
+  "Dollar Slice Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Domino's Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Don Antonio": {
+    "rating": 8.0,
+    "infatuation_name": "Don Antonio",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/don-antonio",
+    "slug_used": "don-antonio"
+  },
+  "Dona Cuquita Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Donabella Restaurant Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Donato's Restaurant & Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Doroj Fried Chicken & Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Double Pie Pizza - Artisanal NY Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Dreamers Pizza II": {
+    "rating": null,
+    "not_found": true
+  },
+  "Dubai Pizza and Gyro": {
+    "rating": null,
+    "not_found": true
+  },
+  "Due Fratelli": {
+    "rating": null,
+    "not_found": true
+  },
+  "East Village Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Ecce": {
+    "rating": null,
+    "not_found": true
+  },
+  "El Centenario Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "El Forno Pizza & Grill": {
+    "rating": null,
+    "not_found": true
+  },
+  "El Paisano Pizza & Pasta": {
+    "rating": null,
+    "not_found": true
+  },
+  "El Tanque Trattoria Bar": {
+    "rating": null,
+    "not_found": true
+  },
+  "Elegante Pizzeria": {
+    "rating": 8.4,
+    "infatuation_name": "Elegante Pizzeria",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/elegante-pizzeria",
+    "slug_used": "elegante-pizzeria"
+  },
+  "Elegante Restaurant & Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Elements Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Eliot Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Elpis Pizza & Gourmet Food": {
+    "rating": null,
+    "not_found": true
+  },
+  "Elys Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Emilio's of Morris Park": {
+    "rating": null,
+    "not_found": true
+  },
+  "Emilio's Pizza (Throgs Neck-Schuylerville)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Emilio's Pizza (University Heights (North)-Fordham)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Emily (Clinton Hill)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Emily (West Village)": {
+    "rating": 7.9,
+    "infatuation_name": "Emily",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/emily-west-village",
+    "slug_used": "emily-west-village"
+  },
+  "Emmett's": {
+    "rating": 8.2,
+    "infatuation_name": "Emmett's",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/emmetts",
+    "slug_used": "emmetts"
+  },
+  "Emmett's on Grove": {
+    "rating": 7.9,
+    "infatuation_name": "Emmett\u2019s On Grove",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/emmetts-on-grove",
+    "slug_used": "emmetts-on-grove"
+  },
+  "Emmy Squared Pizza: East Village": {
+    "rating": null,
+    "not_found": true
+  },
+  "Emmy Squared Pizza: Park Slope": {
+    "rating": null,
+    "not_found": true
+  },
+  "Emmy Squared Pizza: Upper East Side": {
+    "rating": null,
+    "not_found": true
+  },
+  "Emmy Squared Pizza: Upper West Side": {
+    "rating": null,
+    "not_found": true
+  },
+  "Enzo's Pizzeria Ristorante": {
+    "rating": null,
+    "not_found": true
+  },
+  "Espresso Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "F&F Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "F&F Restaurant and Bar": {
+    "rating": null,
+    "not_found": true
+  },
+  "Fabio's": {
+    "rating": null,
+    "not_found": true
+  },
+  "Family Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Famosa Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Famous Famiglia Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Famous Famiglia Pizzeria (East Harlem (South))": {
+    "rating": null,
+    "not_found": true
+  },
+  "Famous Famiglia Pizzeria (Upper East Side-Lenox Hill-Roosevelt Island)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Famous Joe Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Famous Pizza Express": {
+    "rating": null,
+    "not_found": true
+  },
+  "Farmers Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Fazio's": {
+    "rating": null,
+    "not_found": true
+  },
+  "Federico\u2019s Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Figlia": {
+    "rating": null,
+    "not_found": true
+  },
+  "FiGo Pizza (Halal)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Filaga": {
+    "rating": null,
+    "not_found": true
+  },
+  "Fini Pizza": {
+    "rating": 7.9,
+    "infatuation_name": "Fini Pizza",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/fini-pizza",
+    "slug_used": "fini-pizza"
+  },
+  "Five Dreams Pizzeria y Antojitos": {
+    "rating": null,
+    "not_found": true
+  },
+  "Flamin' Chicken & Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Focaccia Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Fontana Famous Pizza & Gyro": {
+    "rating": null,
+    "not_found": true
+  },
+  "Fontana Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Forest Hills Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Fornino": {
+    "rating": 7.7,
+    "infatuation_name": "Fornino",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/fornino",
+    "slug_used": "fornino"
+  },
+  "Frank's Original Pizza Italia": {
+    "rating": 7.9,
+    "infatuation_name": "Frank's Original Pizza Italia",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/franks-original-pizza-italia",
+    "slug_used": "franks-original-pizza-italia"
+  },
+  "Frank's Pizza (Canarsie)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Frank's Pizza (Marine Park-Mill Basin-Bergen Beach)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Frank's Pizza (Pelham Bay-Country Club-City Island)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Frank's Pizza (Throgs Neck-Schuylerville)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Frankie's Brooklyn Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Frankie's of Bay Ridge": {
+    "rating": null,
+    "not_found": true
+  },
+  "Fratelli's Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Fratelli\u2019s Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Fratilli's Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Freddy\u2019s Pizza Whitestone": {
+    "rating": null,
+    "not_found": true
+  },
+  "Frenzie Wine & Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Fresco's Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Fresh Meadows Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Frico on 2nd": {
+    "rating": null,
+    "not_found": true
+  },
+  "Front Street Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Gaby fresh pizzeria & restaurant": {
+    "rating": null,
+    "not_found": true
+  },
+  "Gaby's Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "GANNI'S PIZZERIA": {
+    "rating": null,
+    "not_found": true
+  },
+  "Garlic New York Pizza Bar": {
+    "rating": null,
+    "not_found": true
+  },
+  "Genesis Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Georgie's Pizza and Restaurant": {
+    "rating": null,
+    "not_found": true
+  },
+  "Gia's Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Gigi's Pizzeria - Whitestone": {
+    "rating": null,
+    "not_found": true
+  },
+  "Gino's": {
+    "rating": null,
+    "not_found": true
+  },
+  "Gino's of Kissena": {
+    "rating": null,
+    "not_found": true
+  },
+  "Gino's of Middle Village Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Gino's of Whitestone": {
+    "rating": null,
+    "not_found": true
+  },
+  "Gino\u2019s Pizzeria and Restaurant": {
+    "rating": null,
+    "not_found": true
+  },
+  "Giovani's Big Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Giuseppina's": {
+    "rating": 8.9,
+    "infatuation_name": "Giuseppina's",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/giuseppinas",
+    "slug_used": "giuseppinas"
+  },
+  "Glendale Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Golden Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "GoodFellas pizzeria of SunnySide": {
+    "rating": null,
+    "not_found": true
+  },
+  "Gotta Getta Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Grace Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Grand Street Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Gravesend Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Graziella Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Graziella's of Brooklyn Wood Burning Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Green Olive Kosher Pizza and Falafel": {
+    "rating": null,
+    "not_found": true
+  },
+  "Greenpoint\u2019s Original Italian Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Grimaldi's Pizzeria": {
+    "rating": 7.3,
+    "infatuation_name": "Grimaldi's",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/grimaldis",
+    "slug_used": "grimaldis"
+  },
+  "Grotta Azzurra": {
+    "rating": null,
+    "not_found": true
+  },
+  "Gus's Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Halal Gyro Pizza Chicken Brooklyn | Jay's Quick Bites": {
+    "rating": null,
+    "not_found": true
+  },
+  "Halal King Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Halal Nashville Fried Chicken and Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "healthy choice pizza cafe": {
+    "rating": null,
+    "not_found": true
+  },
+  "Heritage Grand Restaurant and Pizza Bar": {
+    "rating": null,
+    "not_found": true
+  },
+  "Hoek Pizza": {
+    "rating": 8.2,
+    "infatuation_name": "Hoek Pizza",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/hoek-pizza",
+    "slug_used": "hoek-pizza"
+  },
+  "Hots Pizza": {
+    "rating": 7.8,
+    "infatuation_name": "Hots Pizza",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/hots-pizza",
+    "slug_used": "hots-pizza"
+  },
+  "Il Bel Paese Pizzeria & Trattoria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Il Leone": {
+    "rating": 8.1,
+    "infatuation_name": "Il Leone",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/il-leone-nyc",
+    "slug_used": "il-leone-nyc"
+  },
+  "Il Mattone": {
+    "rating": null,
+    "not_found": true
+  },
+  "Il Miglio Brick Oven Pizzeria & Italian Restaurant": {
+    "rating": null,
+    "not_found": true
+  },
+  "Il Porto Ristorante & Wood Fired Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Il Sapore Restaurant & Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Inwood Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "iPizzaNY": {
+    "rating": null,
+    "not_found": true
+  },
+  "Italia Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Italian Village Pizza & Restaurant": {
+    "rating": null,
+    "not_found": true
+  },
+  "Ivana's Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "J & D Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "J & R Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "J & V Pizzeria": {
+    "rating": 7.6,
+    "infatuation_name": "J & V Pizzeria",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/j-and-v-pizzeria",
+    "slug_used": "j-and-v-pizzeria"
+  },
+  "J's Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "J2 Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Jax Pizza Joint": {
+    "rating": null,
+    "not_found": true
+  },
+  "Jay's Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Jentana's": {
+    "rating": null,
+    "not_found": true
+  },
+  "Jerome Pizza Pasta": {
+    "rating": null,
+    "not_found": true
+  },
+  "Jerry's Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Jerusalem Cafe": {
+    "rating": null,
+    "not_found": true
+  },
+  "Jimy's Pizza Corp": {
+    "rating": null,
+    "not_found": true
+  },
+  "Jo Jo Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Joe & John's Pizzeria": {
+    "rating": 8.2,
+    "infatuation_name": "Joe & John's Pizzeria",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/joe-and-johns",
+    "slug_used": "joe-and-johns"
+  },
+  "Joe & Pat's NYC": {
+    "rating": null,
+    "not_found": true
+  },
+  "Joe & Sal's Pizza": {
+    "rating": 7.6,
+    "infatuation_name": "Joe and Sal's Pizza",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/joe-and-sals-pizza",
+    "slug_used": "joe-and-sals-pizza"
+  },
+  "Joe and Sal's Pizzeria (Fort Greene)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Joe's Little Italy Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Joe's Pizza (Chelsea-Hudson Yards)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Joe's Pizza (East Village)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Joe's Pizza (Pelham Bay-Country Club-City Island)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Joe's Pizza (Soundview-Bruckner-Bronx River)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Joe's Pizza (Wakefield-Woodlawn)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Joe's Pizza (West Village)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Joe's Pizza (Williamsburg)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Joe's Pizza Broadway": {
+    "rating": null,
+    "not_found": true
+  },
+  "Joe's Pizza Ridgewood": {
+    "rating": null,
+    "not_found": true
+  },
+  "Joe's Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Joey's Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Joe\u2019s Pizza": {
+    "rating": 7.9,
+    "infatuation_name": "Joe's Pizza",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/joes-pizza",
+    "slug_used": "joes-pizza"
+  },
+  "John & Joe's Pizzeria and Restaurant": {
+    "rating": null,
+    "not_found": true
+  },
+  "John's Giovanni's Pizza & Restaurant": {
+    "rating": null,
+    "not_found": true
+  },
+  "John's of Bleecker Street": {
+    "rating": 7.5,
+    "infatuation_name": "John's of Bleecker Street",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/johns-of-bleecker-street",
+    "slug_used": "johns-of-bleecker-street"
+  },
+  "John's Pizzeria (Elmhurst)": {
+    "rating": null,
+    "not_found": true
+  },
+  "John's Pizzeria (Jamaica Hills-Briarwood)": {
+    "rating": null,
+    "not_found": true
+  },
+  "John's Pizzeria of Times Square": {
+    "rating": null,
+    "not_found": true
+  },
+  "Jonny's Pizza": {
+    "rating": 7.7,
+    "infatuation_name": "Jonny's Pizza",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/jonnys-pizza",
+    "slug_used": "jonnys-pizza"
+  },
+  "Juanito's Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Jules": {
+    "rating": null,
+    "not_found": true
+  },
+  "Juliana\u2019s": {
+    "rating": 7.7,
+    "infatuation_name": "Juliana's Pizza",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/julianas-pizza",
+    "slug_used": "julianas-pizza"
+  },
+  "Kaff Kafe": {
+    "rating": null,
+    "not_found": true
+  },
+  "Katonah Pizza & Pasta": {
+    "rating": null,
+    "not_found": true
+  },
+  "Kennedy Fried Chicken & Pizza (218 E 165th St)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Kennedy Fried Chicken & Pizza (934 Morris Ave)": {
+    "rating": null,
+    "not_found": true
+  },
+  "King's Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Kingston Pizza Kosher": {
+    "rating": null,
+    "not_found": true
+  },
+  "Knapp Pizza III": {
+    "rating": null,
+    "not_found": true
+  },
+  "Knapp Street Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Korner Pizza": {
+    "rating": 7.7,
+    "infatuation_name": "Korner Pizza",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/korner-pizza",
+    "slug_used": "korner-pizza"
+  },
+  "Koronet Pizza (Morningside Heights)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Koronet Pizza (Upper East Side-Carnegie Hill)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Kosher Mezze Pizzeria & Sushi": {
+    "rating": null,
+    "not_found": true
+  },
+  "Kosher Pizza King": {
+    "rating": null,
+    "not_found": true
+  },
+  "Krave It Pizza & Sandwich Joint (Bayside)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Krave It Pizza & Sandwich Joint (East Williamsburg)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Krispy Pizza": {
+    "rating": 7.7,
+    "infatuation_name": "Krispy Pizza",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/krispy-pizza",
+    "slug_used": "krispy-pizza"
+  },
+  "Krunchy Krust Pizza & Wings (Zabiha Halal, HMS CERT.)": {
+    "rating": null,
+    "not_found": true
+  },
+  "L&B Spumoni Gardens": {
+    "rating": null,
+    "not_found": true
+  },
+  "L' Ora Della Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "L'industrie Pizzeria": {
+    "rating": 9.0,
+    "infatuation_name": "L\u2019industrie Pizzeria",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/lindustrie-pizzeria",
+    "slug_used": "lindustrie-pizzeria"
+  },
+  "La Amistad": {
+    "rating": null,
+    "not_found": true
+  },
+  "La Bella Mariella": {
+    "rating": null,
+    "not_found": true
+  },
+  "La Bella Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "La Bella Pizza Express": {
+    "rating": null,
+    "not_found": true
+  },
+  "La Bona Pizza & Pasta": {
+    "rating": null,
+    "not_found": true
+  },
+  "La Casa Del Panuozzo and brick oven pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "La Citta Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "La Mozzarella Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "La Nostra Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "La Pizza Italia (East Midtown-Turtle Bay)": {
+    "rating": null,
+    "not_found": true
+  },
+  "La Pizza Italia (Upper West Side (Central))": {
+    "rating": null,
+    "not_found": true
+  },
+  "La Pizza Italia\ud83c\uddee\ud83c\uddf9 (East Village)": {
+    "rating": null,
+    "not_found": true
+  },
+  "La Pizza Italia\ud83c\uddee\ud83c\uddf9 (Park Slope)": {
+    "rating": null,
+    "not_found": true
+  },
+  "La Pizza Roma\ud83c\uddee\ud83c\uddf9": {
+    "rating": null,
+    "not_found": true
+  },
+  "La Rondine Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "La Strada Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "La Traviata Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "La Vera": {
+    "rating": null,
+    "not_found": true
+  },
+  "La Villa": {
+    "rating": null,
+    "not_found": true
+  },
+  "La Villa Pizzeria (Howard Beach-Lindenwood)": {
+    "rating": null,
+    "not_found": true
+  },
+  "La Villa Pizzeria (Marine Park-Mill Basin-Bergen Beach)": {
+    "rating": null,
+    "not_found": true
+  },
+  "La Villa Pizzeria (Park Slope)": {
+    "rating": null,
+    "not_found": true
+  },
+  "La Vita": {
+    "rating": null,
+    "not_found": true
+  },
+  "La-Bella Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Lala\u2019s Brooklyn Apizza": {
+    "rating": 7.8,
+    "infatuation_name": "Lala\u2019s Brooklyn Apizza",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/lalas-brooklyn-apizza",
+    "slug_used": "lalas-brooklyn-apizza"
+  },
+  "Lamonte Pizza- Williamsburg": {
+    "rating": null,
+    "not_found": true
+  },
+  "Lanfranco's Pizza Inn": {
+    "rating": null,
+    "not_found": true
+  },
+  "LaVista Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "LaVista Pizza (10th Ave)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Lazzara's Pizza Cafe": {
+    "rating": null,
+    "not_found": true
+  },
+  "Ledo Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Lefrak Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Lenny & John's Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Leo": {
+    "rating": 8.2,
+    "infatuation_name": "Leo",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/leo",
+    "slug_used": "leo"
+  },
+  "Leonardo\u2019s Pizza - Sunnyside, Queens.": {
+    "rating": null,
+    "not_found": true
+  },
+  "Leone's Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Liberty Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Lil' Frankie's": {
+    "rating": 7.6,
+    "infatuation_name": "Lil Frankies",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/lil-frankies",
+    "slug_used": "lil-frankies"
+  },
+  "Little Caesars Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Little Charli": {
+    "rating": null,
+    "not_found": true
+  },
+  "Little Italy": {
+    "rating": null,
+    "not_found": true
+  },
+  "Little Italy Pizza (167 W 48th St)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Little Italy Pizza (55 W 45th St)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Little Italy Pizza (Hell's Kitchen)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Little Italy Pizza (Midtown South-Flatiron-Union Square)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Little Italy Pizza (Tribeca-Civic Center)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Little Italy Pizza III": {
+    "rating": null,
+    "not_found": true
+  },
+  "Little Italy Pizzeria and Deli": {
+    "rating": null,
+    "not_found": true
+  },
+  "Little Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Little Pizza Parlor": {
+    "rating": null,
+    "not_found": true
+  },
+  "Little Plaza Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Ljubo's Pizza": {
+    "rating": 7.3,
+    "infatuation_name": "Ljubo's Pizza",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/ljubos-pizza",
+    "slug_used": "ljubos-pizza"
+  },
+  "Lo Duca Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Lombardi's": {
+    "rating": 7.9,
+    "infatuation_name": "Lombardi's",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/lombardis",
+    "slug_used": "lombardis"
+  },
+  "Lona's Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Loretta's Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Louie & Ernie's Pizza": {
+    "rating": 8.2,
+    "infatuation_name": "Louie & Ernie's Pizza",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/louie-ernies-pizza",
+    "slug_used": "louie-ernies-pizza"
+  },
+  "Louie's": {
+    "rating": null,
+    "not_found": true
+  },
+  "LTD Pizza and Bar": {
+    "rating": null,
+    "not_found": true
+  },
+  "Lucali": {
+    "rating": 8.9,
+    "infatuation_name": "Lucali",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/lucali",
+    "slug_used": "lucali"
+  },
+  "Luchini Italian": {
+    "rating": null,
+    "not_found": true
+  },
+  "Lucia of Gramercy": {
+    "rating": null,
+    "not_found": true
+  },
+  "Lucia Pizza (Flushing-Willets Point)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Lucia Pizza (Jackson Heights)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Lucia Pizza Of Avenue X": {
+    "rating": 8.6,
+    "infatuation_name": "Lucia Pizza of Avenue X",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/lucia-pizza-of-avenue-x",
+    "slug_used": "lucia-pizza-of-avenue-x"
+  },
+  "Lucia Pizza Of SoHo": {
+    "rating": 8.6,
+    "infatuation_name": "Lucia Pizza of Soho",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/lucia-pizza-of-soho",
+    "slug_used": "lucia-pizza-of-soho"
+  },
+  "Lucia Pizza Of UES": {
+    "rating": null,
+    "not_found": true
+  },
+  "Lucia Pizza Of UWS": {
+    "rating": null,
+    "not_found": true
+  },
+  "Luciano\u2019s Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Lucille's Coffee and Cocktails": {
+    "rating": null,
+    "not_found": true
+  },
+  "Lucky Charlie": {
+    "rating": 8.1,
+    "infatuation_name": "Lucky Charlie",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/lucky-charlie",
+    "slug_used": "lucky-charlie"
+  },
+  "Luigi's Pizza & Pasta": {
+    "rating": null,
+    "not_found": true
+  },
+  "Luigi's Pizza (Brighton Beach)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Luigi's Pizza (Sunset Park (West))": {
+    "rating": null,
+    "not_found": true
+  },
+  "Luigi's Pizzeria (Clinton Hill)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Luigi's Pizzeria (Madison)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Luigi\u2019s Pizza (Ozone Park (North))": {
+    "rating": null,
+    "not_found": true
+  },
+  "Luigi\u2019s Pizza (Sunset Park (West))": {
+    "rating": null,
+    "not_found": true
+  },
+  "Luke's Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Lulu's Halal Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Luna Kings Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Luna Pizza & Italian Cuisine": {
+    "rating": null,
+    "not_found": true
+  },
+  "Lunetta": {
+    "rating": null,
+    "not_found": true
+  },
+  "Lupo Rosso": {
+    "rating": null,
+    "not_found": true
+  },
+  "L\u2019industrie Pizzeria - Little Italy": {
+    "rating": 8.6,
+    "infatuation_name": "L\u2019Industrie Pizzeria",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/lindustrie-pizzeria-little-italy",
+    "slug_used": "lindustrie-pizzeria-little-italy"
+  },
+  "L\u2019industrie Pizzeria - West Village": {
+    "rating": 9.0,
+    "infatuation_name": "L'industrie",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/lindustrie-pizzeria-west-village",
+    "slug_used": "lindustrie-pizzeria-west-village"
+  },
+  "Macchina Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Macoletta": {
+    "rating": 7.5,
+    "infatuation_name": "Macoletta",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/macoletta",
+    "slug_used": "macoletta"
+  },
+  "Made In New York Pizza": {
+    "rating": 8.8,
+    "infatuation_name": "Made In New York Pizza",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/made-in-new-york-pizza",
+    "slug_used": "made-in-new-york-pizza"
+  },
+  "Made in New York Pizza (Midtown-Times Square)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Made in New York Pizza (Upper West Side-Lincoln Square)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Made in New York Pizza (West Village)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Madison Pizza NYC": {
+    "rating": null,
+    "not_found": true
+  },
+  "Madison Street Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Mama Mia's Pizza - Jamaica": {
+    "rating": null,
+    "not_found": true
+  },
+  "Mama's TOO! Pizzeria West Village": {
+    "rating": null,
+    "not_found": true
+  },
+  "Mamma Leone's Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Mamma Mia Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Manero's of Mulberry": {
+    "rating": null,
+    "not_found": true
+  },
+  "Mano's Pizzeria": {
+    "rating": 8.4,
+    "infatuation_name": "Mano's Pizzeria",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/manos-pizzeria",
+    "slug_used": "manos-pizzeria"
+  },
+  "Marconi\u2019s Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Margherita Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Maria's Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Marianne's Pizza Cafe": {
+    "rating": null,
+    "not_found": true
+  },
+  "Mariella Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Marinara Pizza (Tribeca-Civic Center)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Marinara Pizza (Upper East Side-Carnegie Hill)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Marinara Pizza - Broadway": {
+    "rating": null,
+    "not_found": true
+  },
+  "Marinara Pizza Upper West": {
+    "rating": null,
+    "not_found": true
+  },
+  "Mario's Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Mario's Pizza & Italian Homemade Cuisine E 187th St": {
+    "rating": null,
+    "not_found": true
+  },
+  "Mario's Pizza & Restaurant": {
+    "rating": null,
+    "not_found": true
+  },
+  "Mark's Red Hook Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Marko's Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Martiniello's Pizzeria IV": {
+    "rating": null,
+    "not_found": true
+  },
+  "Mattarello Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Mediterraneo Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Mendelsohn's Pizza - Brooklyn": {
+    "rating": null,
+    "not_found": true
+  },
+  "Mezza Luna Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Michael & Sons Italian Food & Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Michaelangelos Wood Fired Pizza & Pasta": {
+    "rating": null,
+    "not_found": true
+  },
+  "Mike's Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Milano Pizza & Pasta": {
+    "rating": null,
+    "not_found": true
+  },
+  "Milano Pizza Shop": {
+    "rating": null,
+    "not_found": true
+  },
+  "Milk N Honey": {
+    "rating": null,
+    "not_found": true
+  },
+  "Milkflower": {
+    "rating": 7.9,
+    "infatuation_name": "Milkflower",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/milkflower",
+    "slug_used": "milkflower"
+  },
+  "Milly's Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Mimi's Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Mimi's Pizza (3rd Ave & 86th)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Minitalia Pizzeria Restaurant": {
+    "rating": null,
+    "not_found": true
+  },
+  "Mo's General": {
+    "rating": null,
+    "not_found": true
+  },
+  "Mon Cheri bar restaurant pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Monte Pizza Pasta Corp": {
+    "rating": null,
+    "not_found": true
+  },
+  "Morris Park Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Moti's": {
+    "rating": null,
+    "not_found": true
+  },
+  "Motorino Pizza (Upper West Side (Central))": {
+    "rating": null,
+    "not_found": true
+  },
+  "Motorino Pizza (Williamsburg)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Mozzarella Kosher": {
+    "rating": null,
+    "not_found": true
+  },
+  "My Pie Pizzeria Romana": {
+    "rating": null,
+    "not_found": true
+  },
+  "My Place Family Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "N & D Pizza East 29": {
+    "rating": null,
+    "not_found": true
+  },
+  "N&M's Pizza Bar": {
+    "rating": null,
+    "not_found": true
+  },
+  "Naim Kosher Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Naomi's Kosher Pizza & Falafel": {
+    "rating": null,
+    "not_found": true
+  },
+  "Napoli Pizza & Pasta": {
+    "rating": null,
+    "not_found": true
+  },
+  "Napoli Pizza (Flatbush)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Napoli Pizza (Midtown-Times Square)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Nate\u2019s Detroit Pizza (Carroll Gardens-Cobble Hill-Gowanus-Red Hook)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Nate\u2019s Detroit Pizza (Park Slope)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Neptune Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "New Park Pizza": {
+    "rating": 7.6,
+    "infatuation_name": "New Park Pizza",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/new-park-pizza",
+    "slug_used": "new-park-pizza"
+  },
+  "New Times Square Pizza LLC": {
+    "rating": null,
+    "not_found": true
+  },
+  "New Yankee": {
+    "rating": null,
+    "not_found": true
+  },
+  "New York Sal's Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "New York Sal's Pizza II": {
+    "rating": null,
+    "not_found": true
+  },
+  "New York, Pizza and Cafe": {
+    "rating": null,
+    "not_found": true
+  },
+  "Nick's": {
+    "rating": null,
+    "not_found": true,
+    "rejected": "wrong business (checked 2026-12-08): review is Nick's Pizza, 108-26 Ascan Ave, Forest Hills; ours is 1356 E Gun Hill Rd, Bronx",
+    "rejected_url": "https://www.theinfatuation.com/new-york/reviews/nicks-pizza"
+  },
+  "Nick's Pizza (Forest Hills)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Nick's Pizza (Upper East Side-Yorkville)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Nino's Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Nino's Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Noel's Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Nolita Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Nonna Delia's": {
+    "rating": null,
+    "not_found": true
+  },
+  "Nonnas 1977": {
+    "rating": null,
+    "not_found": true
+  },
+  "Nora Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Numero 28 Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Nuovo York Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "NY Pizza Suprema": {
+    "rating": 7.7,
+    "infatuation_name": "NY Pizza Suprema",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/ny-pizza-suprema",
+    "slug_used": "ny-pizza-suprema"
+  },
+  "Ops (Bushwick (West))": {
+    "rating": null,
+    "not_found": true
+  },
+  "Ops (East Village)": {
+    "rating": 7.4,
+    "infatuation_name": "Ops East Village",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/ops-east-village",
+    "slug_used": "ops-east-village"
+  },
+  "Original Joe\u2019s Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Original Napoli's Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Original Pizza (Bay Ridge)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Original Pizza (Marine Park-Mill Basin-Bergen Beach)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Ozone Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "P & M Classic Pizza and Restaurant": {
+    "rating": null,
+    "not_found": true
+  },
+  "Papa Mikes Brick Oven Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Parla": {
+    "rating": 6.6,
+    "infatuation_name": "Parla",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/parla-nyc",
+    "slug_used": "parla-nyc"
+  },
+  "Patricia's Pizza of Tremont": {
+    "rating": null,
+    "not_found": true
+  },
+  "Patsy's Pizzeria (East Harlem (North))": {
+    "rating": null,
+    "not_found": true
+  },
+  "Patsy's Pizzeria (Murray Hill-Kips Bay)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Patsy's Pizzeria - Whitestone": {
+    "rating": null,
+    "not_found": true
+  },
+  "Patsy's Pizzeria Flatiron": {
+    "rating": null,
+    "not_found": true
+  },
+  "Patsy's Pizzeria Morris Park": {
+    "rating": null,
+    "not_found": true
+  },
+  "Patsy\u2019s Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Paul Michael\u2019s Brick Oven Cafe Restaurant": {
+    "rating": null,
+    "not_found": true
+  },
+  "Paulie Gee's Slice Shop": {
+    "rating": 7.7,
+    "infatuation_name": "Paulie Gee's Slice Shop",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/paulie-gees-slice-shop",
+    "slug_used": "paulie-gees-slice-shop"
+  },
+  "Pepe Joe's Brick Oven Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Peppino\u2019s Pizza & Restaurant": {
+    "rating": null,
+    "not_found": true
+  },
+  "Perizia Kosher Pizza (Flatlands)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Perizia Kosher Pizza (Midwood)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Phil & Sons on Main Italian restaurant and pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Philomena's Pizza": {
+    "rating": 8.7,
+    "infatuation_name": "Philomena's",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/philomenas",
+    "slug_used": "philomenas"
+  },
+  "Picciotto": {
+    "rating": null,
+    "not_found": true
+  },
+  "Piccolo Trattoria Ristorante Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pino's La Forchetta": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pizza & Pasta City": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pizza Boy II": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pizza by Lucille's.": {
+    "rating": 7.0,
+    "infatuation_name": "Pizza By Lucille's",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/pizza-by-lucilles",
+    "slug_used": "pizza-by-lucilles"
+  },
+  "Pizza Cafe": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pizza Chop": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pizza Classica": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pizza Collective": {
+    "rating": null,
+    "not_found": true
+  },
+  "PIZZA DAA ROMA & BAGEL": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pizza Daddy": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pizza Den": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pizza Emporium": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pizza Express NYC (Halal)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pizza Foto": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pizza Garden": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pizza Heights": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pizza Heights On Albany": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pizza Hut (Jackson Heights)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pizza Hut (Ridgewood)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pizza Hut (Tremont)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pizza Hut (Woodside)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pizza Italia": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pizza Loves Sauce": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pizza Napoli": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pizza Nosh": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pizza On The Run (1627 Mermaid Ave)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pizza On The Run (2914 Stillwell Ave)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pizza Palace": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pizza Palace Cafe": {
+    "rating": null,
+    "not_found": true
+  },
+  "PIZZA PERRON NEAPOLITAN-STYLE BRICK-OVEN PIZZA": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pizza Pete's": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pizza Plus (Financial District-Battery Park City)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pizza Plus (Riverdale-Spuyten Duyvil)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pizza Port": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pizza Secret": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pizza Shack": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pizza Shop": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pizza Slice": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pizza Spot": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pizza Spot hells kitchen": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pizza Stop": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pizza Studio": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pizza Time": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pizza Town": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pizza Wagon": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pizzeria Fantastica": {
+    "rating": 8.0,
+    "infatuation_name": "Pizzeria Fantastica",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/pizzeria-fantastica",
+    "slug_used": "pizzeria-fantastica"
+  },
+  "Pizzeria Grande": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pizzeria Panina": {
+    "rating": 7.9,
+    "infatuation_name": "Pizzeria Panina",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/pizzeria-panina",
+    "slug_used": "pizzeria-panina"
+  },
+  "Pizzeria San Diego": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pizzer\u00eda Cocoluah": {
+    "rating": null,
+    "not_found": true
+  },
+  "PJ Brady's Bar & Restaurant": {
+    "rating": null,
+    "not_found": true
+  },
+  "Ponticello Baybridge Italian Restaurant & Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pop's Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pop\u2019s Pizza of East Village": {
+    "rating": null,
+    "not_found": true
+  },
+  "Posto NYC Thin Crust Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pranzo Pizza & Pasta": {
+    "rating": null,
+    "not_found": true
+  },
+  "Prego's Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Previti Pasta & Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Previti Pizza 34th": {
+    "rating": null,
+    "not_found": true
+  },
+  "Previti Pizza 41st St.": {
+    "rating": null,
+    "not_found": true
+  },
+  "Prima Pizza": {
+    "rating": null,
+    "not_found": true,
+    "rejected": "wrong business (checked 2026-12-08): review is Prima, a bakery at 147 Greene Ave, Brooklyn; ours is 92-15 Jamaica Ave, Woodhaven",
+    "rejected_url": "https://www.theinfatuation.com/new-york/reviews/prima"
+  },
+  "Primavera Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Prince Street Pizza": {
+    "rating": 8.3,
+    "infatuation_name": "Prince Street Pizza",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/prince-street-pizza",
+    "slug_used": "prince-street-pizza"
+  },
+  "Pronto Astoria Restaurant & Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pugsley Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "p\u00e0n": {
+    "rating": null,
+    "not_found": true
+  },
+  "Quality Pizza Co. Midtown": {
+    "rating": null,
+    "not_found": true
+  },
+  "Quick Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Radio City Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Randazzo's Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Ray Pizza & Grill": {
+    "rating": null,
+    "not_found": true
+  },
+  "Regina's Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Rego Park Best Pizza and Fried Chicken": {
+    "rating": null,
+    "not_found": true
+  },
+  "Rego Slice": {
+    "rating": null,
+    "not_found": true
+  },
+  "Riviera V Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Rizzo's Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Rob's of Brooklyn \u2013 Sunset Park": {
+    "rating": null,
+    "not_found": true
+  },
+  "Roberta's": {
+    "rating": 8.0,
+    "infatuation_name": "Roberta's",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/robertas",
+    "slug_used": "robertas"
+  },
+  "Rocco Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Rocco Pizza III": {
+    "rating": null,
+    "not_found": true
+  },
+  "Rocco's Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Rocky's & Nicky's": {
+    "rating": null,
+    "not_found": true
+  },
+  "Rocky's Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Rocky's Pizzeria & Resturant": {
+    "rating": null,
+    "not_found": true
+  },
+  "Roebling Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Roey's": {
+    "rating": null,
+    "not_found": true
+  },
+  "Roma Pizza & restaurant": {
+    "rating": null,
+    "not_found": true
+  },
+  "Roma Pizza (Allerton)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Roma Pizza (Park Slope)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Rome to Brooklyn, Pizza & Panzerotti": {
+    "rating": null,
+    "not_found": true
+  },
+  "Romeo Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Romeo's Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Rosa's Pizza (Maspeth)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Rosa's Pizza (Middle Village)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Rosa's Pizza (Old Astoria-Hallets Point)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Rosa's Pizza (Ridgewood)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Rosario Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Rosella's Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Rosetta Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Rosie Pizza Bar": {
+    "rating": null,
+    "not_found": true
+  },
+  "Royal Napoli Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Rubby": {
+    "rating": null,
+    "not_found": true
+  },
+  "Rubirosa": {
+    "rating": 8.3,
+    "infatuation_name": "Rubirosa",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/rubirosa",
+    "slug_used": "rubirosa"
+  },
+  "Russ Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "S & S Calabro Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Saba's Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "SABRA PIZZA & RESTAURANT": {
+    "rating": null,
+    "not_found": true
+  },
+  "Sagra Pizza Bar Tribeca": {
+    "rating": null,
+    "not_found": true
+  },
+  "Sal & Paul's Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Sal and Carmine Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Salerno Pizza and Mexican Food": {
+    "rating": null,
+    "not_found": true
+  },
+  "Salsa Greenpoint": {
+    "rating": null,
+    "not_found": true
+  },
+  "Salvatores of Soho": {
+    "rating": null,
+    "not_found": true
+  },
+  "Salvo\u2019s Pizza Bar": {
+    "rating": null,
+    "not_found": true
+  },
+  "Sam's Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Samaria Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Sam\u2019s Famous Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "San Matteo Pizzeria e Cucina": {
+    "rating": null,
+    "not_found": true
+  },
+  "San Remo Pizzeria & Restaurant": {
+    "rating": null,
+    "not_found": true
+  },
+  "San Remo Pizzeria Restaurant": {
+    "rating": null,
+    "not_found": true
+  },
+  "Santa Chiara Pizzeria - Gelateria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Saraghina Pizzeria": {
+    "rating": 7.9,
+    "infatuation_name": "Saraghina",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/saraghina",
+    "slug_used": "saraghina"
+  },
+  "Sariq Bola Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Scarr's Pizza": {
+    "rating": 8.1,
+    "infatuation_name": "Scarr's Pizza",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/scarrs-pizza",
+    "slug_used": "scarrs-pizza"
+  },
+  "See No Evil Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Serafina Broadway 55th (Midtown)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Serafina Fabulous Pizza 79th (UES)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Sicily Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Side By Side Pizza & Burek": {
+    "rating": null,
+    "not_found": true
+  },
+  "Siena Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "SIM\u00d2 PIZZA - UNIVERSITY": {
+    "rating": null,
+    "not_found": true
+  },
+  "Singas Famous Pizza (Bedford Park)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Singas Famous Pizza (Forest Hills)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Singas Famous Pizza (Kew Gardens)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Singas Famous Pizza (North Corona)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Singas Famous Pizza (Sunnyside Yards (North))": {
+    "rating": null,
+    "not_found": true
+  },
+  "sLICe LIC Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Slice Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Smiling Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Sofia Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Sofia Pizza II": {
+    "rating": null,
+    "not_found": true
+  },
+  "Sofia's Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Soho Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Sonny's Pizza Napoletana": {
+    "rating": null,
+    "not_found": true
+  },
+  "Sorrento's Pizzeria Restaurant": {
+    "rating": null,
+    "not_found": true
+  },
+  "Sottocasa": {
+    "rating": null,
+    "not_found": true
+  },
+  "Sottocasa Pizzeria Harlem": {
+    "rating": null,
+    "not_found": true
+  },
+  "Soundview Slices NYC": {
+    "rating": null,
+    "not_found": true
+  },
+  "Speedy Romeo": {
+    "rating": 7.3,
+    "infatuation_name": "Speedy Romeo",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/speedy-romeo",
+    "slug_used": "speedy-romeo"
+  },
+  "Spice on a Slice": {
+    "rating": null,
+    "not_found": true
+  },
+  "Spoto Pizza & Gelato": {
+    "rating": null,
+    "not_found": true
+  },
+  "Spunto NYC Thin Crust Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Square Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Square Pizza NYC: Times Square": {
+    "rating": null,
+    "not_found": true
+  },
+  "Stage Door Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Stretch Pizza": {
+    "rating": 7.8,
+    "infatuation_name": "Stretch Pizza",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/stretch-pizza",
+    "slug_used": "stretch-pizza"
+  },
+  "STUPIDROMANS": {
+    "rating": null,
+    "not_found": true
+  },
+  "Sunlight Coffee Shop & Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Sunset Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Supreme Pizza NY": {
+    "rating": null,
+    "not_found": true
+  },
+  "Supreme pizza NY": {
+    "rating": null,
+    "not_found": true
+  },
+  "Surf City Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Sweet & Favorite Cake Shop #2": {
+    "rating": null,
+    "not_found": true
+  },
+  "Table 40": {
+    "rating": null,
+    "not_found": true
+  },
+  "Table 87 (Brooklyn Heights)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Table 87 (Carroll Gardens-Cobble Hill-Gowanus-Red Hook)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Table 87 (Sunset Park (West))": {
+    "rating": null,
+    "not_found": true
+  },
+  "Tandoori Pizza - Bellerose": {
+    "rating": null,
+    "not_found": true
+  },
+  "Tandoori Pizza - Richmond Hill": {
+    "rating": null,
+    "not_found": true
+  },
+  "Taste of Italy Pizza Restaurant": {
+    "rating": null,
+    "not_found": true
+  },
+  "Tato's Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Teri's Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Tetaj Brothers Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "The 3 Luigis": {
+    "rating": null,
+    "not_found": true
+  },
+  "The Alley Pizza Lounge": {
+    "rating": null,
+    "not_found": true
+  },
+  "The Astarita": {
+    "rating": null,
+    "not_found": true
+  },
+  "The Brooklyn Firefly": {
+    "rating": null,
+    "not_found": true
+  },
+  "The Famous House of Pizza & Calzone": {
+    "rating": null,
+    "not_found": true
+  },
+  "The Original Little Italy": {
+    "rating": null,
+    "not_found": true
+  },
+  "The Original Pizza of Avenue L, INC": {
+    "rating": null,
+    "not_found": true
+  },
+  "The Oven\u2019s Slice Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "The Parlor Pizza Kitchen Whitestone": {
+    "rating": null,
+    "not_found": true
+  },
+  "The Pie Guy Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "The Pizza Professor": {
+    "rating": null,
+    "not_found": true
+  },
+  "THE SWISS SLICE": {
+    "rating": null,
+    "not_found": true
+  },
+  "The Upper Crust Queens": {
+    "rating": null,
+    "not_found": true
+  },
+  "Three Boys From Italy Pizzaria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Three Brothers": {
+    "rating": null,
+    "not_found": true
+  },
+  "Tommy's Pizza (South Ozone Park)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Tommy's Pizza (Throgs Neck-Schuylerville)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Tony's By Joe & John\u2019s Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Tony's Pizza (Bushwick (West))": {
+    "rating": null,
+    "not_found": true
+  },
+  "Tony's Pizza (Crown Heights (South))": {
+    "rating": null,
+    "not_found": true
+  },
+  "Tony's Pizza (Cypress Hills)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Tony's Pizza (East Flatbush-Remsen Village)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Tony's Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Tony's Pizzeria Corporation": {
+    "rating": null,
+    "not_found": true
+  },
+  "Torre's Italian Restaurant & Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Toskana Pizzeria Restaurant": {
+    "rating": null,
+    "not_found": true
+  },
+  "Traditas Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Traviata Pizza II": {
+    "rating": null,
+    "not_found": true
+  },
+  "Tufino Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Turbo Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Two Boots Park Slope": {
+    "rating": null,
+    "not_found": true
+  },
+  "Two Boots Pizza Upper East Side": {
+    "rating": null,
+    "not_found": true
+  },
+  "Two Boots Pizza Upper West Side": {
+    "rating": null,
+    "not_found": true
+  },
+  "Two Brothers Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Uman Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Una Pizza Napoletana": {
+    "rating": null,
+    "not_found": true
+  },
+  "Uncle Paul's Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Uncle Sam's Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Union Street Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "UNO Pizzeria & Grill": {
+    "rating": null,
+    "not_found": true
+  },
+  "Unregular Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Upside Pizza (20 E 40th St)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Upside Pizza (598 8th Ave)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Upside Pizza (Midtown South-Flatiron-Union Square)": {
+    "rating": null,
+    "not_found": true
+  },
+  "V & S": {
+    "rating": null,
+    "not_found": true
+  },
+  "V & T": {
+    "rating": null,
+    "not_found": true
+  },
+  "VALENTINO'S PIZZA BROOKLYN": {
+    "rating": null,
+    "not_found": true
+  },
+  "Valentino's Pizzeria & Restaurant": {
+    "rating": null,
+    "not_found": true
+  },
+  "Venezia Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Venice Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Verona Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Vesuvio Restaurant & Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Vezzo NYC Thin Crust Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Victoria Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "View Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Villa Maria Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Village Square Pizza - Midtown": {
+    "rating": null,
+    "not_found": true
+  },
+  "Village Square Pizza - Upper East Side": {
+    "rating": null,
+    "not_found": true
+  },
+  "Village Square Pizza - Upper West Side": {
+    "rating": null,
+    "not_found": true
+  },
+  "Villano Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Vincent & Andrea's": {
+    "rating": null,
+    "not_found": true
+  },
+  "Vincenzo's Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Vito's Slices and Ices": {
+    "rating": null,
+    "not_found": true
+  },
+  "VPho and Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Wheated": {
+    "rating": 8.2,
+    "infatuation_name": "Wheated",
+    "cuisine": [],
+    "neighborhood": null,
+    "url": "https://www.theinfatuation.com/new-york/reviews/wheated",
+    "slug_used": "wheated"
+  },
+  "Wild": {
+    "rating": null,
+    "not_found": true
+  },
+  "Williamsburg Pizza (Lower East Side)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Williamsburg Pizza (Williamsburg)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Wimpy's Restaurant": {
+    "rating": null,
+    "not_found": true
+  },
+  "WingLand & Pizza (Halal)": {
+    "rating": null,
+    "not_found": true
+  },
+  "Wonder 97th & Columbus": {
+    "rating": null,
+    "not_found": true
+  },
+  "Wonder Astoria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Wonder Bay Ridge": {
+    "rating": null,
+    "not_found": true
+  },
+  "Wonder Central Harlem": {
+    "rating": null,
+    "not_found": true
+  },
+  "Wonder Chelsea": {
+    "rating": null,
+    "not_found": true
+  },
+  "Wonder Clinton Hill": {
+    "rating": null,
+    "not_found": true
+  },
+  "Wonder Downtown Brooklyn": {
+    "rating": null,
+    "not_found": true
+  },
+  "Wonder East Village": {
+    "rating": null,
+    "not_found": true
+  },
+  "Wonder Flatbush": {
+    "rating": null,
+    "not_found": true
+  },
+  "Wonder Flatlands": {
+    "rating": null,
+    "not_found": true
+  },
+  "Wonder Fordham": {
+    "rating": null,
+    "not_found": true
+  },
+  "Wonder Forest Hills": {
+    "rating": null,
+    "not_found": true
+  },
+  "Wonder Fresh Meadows": {
+    "rating": null,
+    "not_found": true
+  },
+  "Wonder Hudson Square": {
+    "rating": null,
+    "not_found": true
+  },
+  "Wonder Jackson Heights": {
+    "rating": null,
+    "not_found": true
+  },
+  "Wonder Lenox Hill": {
+    "rating": null,
+    "not_found": true
+  },
+  "Wonder Midtown East": {
+    "rating": null,
+    "not_found": true
+  },
+  "Wonder Park Slope": {
+    "rating": null,
+    "not_found": true
+  },
+  "Wonder Parkchester": {
+    "rating": null,
+    "not_found": true
+  },
+  "Wonder Upper East Side": {
+    "rating": null,
+    "not_found": true
+  },
+  "Wonder Washington Heights": {
+    "rating": null,
+    "not_found": true
+  },
+  "Wonder Williamsburg": {
+    "rating": null,
+    "not_found": true
+  },
+  "Woodside Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Xochil Pizzeria - Sunset Park": {
+    "rating": null,
+    "not_found": true
+  },
+  "Yankee\u2019s Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "YORK AVE PIZZA": {
+    "rating": null,
+    "not_found": true
+  },
+  "Your Choice Halal Fried Chicken & Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Zara Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Zeff's": {
+    "rating": null,
+    "not_found": true
+  },
+  "Zio Pepe's Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Emilio's Original Gourmet Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Gyro Uno Pizzeria": {
+    "rating": null,
+    "not_found": true
+  },
+  "Jules Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "Kest\u00e9 Pizza e Vino": {
+    "rating": null,
+    "not_found": true
+  },
+  "Mario's Pizza & Italian Homemade Cuisine - on W Fordham Road": {
+    "rating": null,
+    "not_found": true
+  },
+  "Pelham Pizza": {
+    "rating": null,
+    "not_found": true
+  },
+  "T&T Pizza": {
+    "rating": null,
+    "not_found": true
+  }
+}

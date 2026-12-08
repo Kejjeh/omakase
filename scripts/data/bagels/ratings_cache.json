@@ -1,4 +1,16 @@
 {
+  "34th Bagels & More": {
+    "rating": 4.5,
+    "review_count": 384,
+    "google_name": "34th Bagels & More",
+    "address": "365 W 34th St., New York, NY 10001, USA",
+    "lat": 40.753374,
+    "lng": -73.9957434,
+    "place_id": "ChIJyVUVFb9ZwokRWcd_vzEwRsM",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:55:57Z",
+    "via": "nyc-eats data/places.json"
+  },
   "72nd Eatery": {
     "rating": 4.6,
     "review_count": 707,
@@ -11,52 +23,196 @@
     "fetched_at": "2026-11-10T07:45:45Z",
     "via": "nyc-eats data/places.json"
   },
+  "All American Bagel & Barista II": {
+    "rating": 4.3,
+    "review_count": 503,
+    "google_name": "All American Bagel & Barista II",
+    "address": "20-10 Cross Bay Blvd, Broad Channel, NY 11693, USA",
+    "lat": 40.5984572,
+    "lng": -73.8202874,
+    "place_id": "ChIJqRa9YRNowokRBv0eXtBGAlc",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:09Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Apollo Bagels": {
+    "rating": 4.6,
+    "review_count": 699,
+    "google_name": "Apollo Bagels",
+    "address": "224 W 35th St, New York, NY 10001, USA",
+    "lat": 40.7520099,
+    "lng": -73.9912099,
+    "place_id": "ChIJqZ53gFNZwokRICyLDbgqaYQ",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:55:57Z",
+    "via": "nyc-eats data/places.json"
+  },
   "Avenue U Bagels": {
     "rating": 4.5,
-    "review_count": 375,
+    "review_count": 376,
     "google_name": "Avenue U Bagels",
     "address": "284 Avenue U, Brooklyn, NY 11223, USA",
     "lat": 40.5967737,
     "lng": -73.9736569,
     "place_id": "ChIJ39pFXPhEwokR7UqNEf0Vec4",
     "business_status": "OPERATIONAL",
-    "fetched_at": "2026-11-10T07:47:25Z",
+    "fetched_at": "2026-12-08T03:56:03Z",
     "via": "nyc-eats data/places.json"
   },
-  "Bagel Boy": {
+  "Avenue x Bagels Deli": {
+    "rating": 4.5,
+    "review_count": 209,
+    "google_name": "Avenue x Bagels Deli",
+    "address": "2650C Coney Island Ave, Brooklyn, NY 11223, USA",
+    "lat": 40.5920209,
+    "lng": -73.96099319999999,
+    "place_id": "ChIJJZVr8PlFwokR6OqADD34X4Q",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:09Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "B&B BAGELS": {
+    "rating": 4.5,
+    "review_count": 688,
+    "google_name": "B&B BAGELS",
+    "address": "1370 1st Ave, New York, NY 10021, USA",
+    "lat": 40.768498199999996,
+    "lng": -73.9552085,
+    "place_id": "ChIJEZX9m-tZwokRzZSDnVOM87U",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:09Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Bagel Blvd": {
+    "rating": 4.5,
+    "review_count": 307,
+    "google_name": "Bagel Blvd",
+    "address": "116-63 Queens Blvd, Forest Hills, NY 11375, USA",
+    "lat": 40.7154562,
+    "lng": -73.8321108,
+    "place_id": "ChIJ1QqKirFhwokRDh-GngA-S9k",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:09Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Bagel Boy (Bay Ridge)": {
     "rating": 4.4,
-    "review_count": 1550,
+    "review_count": 1111,
+    "google_name": "Bagel Boy",
+    "address": "8002 3rd Ave, Brooklyn, NY 11209, USA",
+    "lat": 40.62779,
+    "lng": -74.02949269999999,
+    "place_id": "ChIJl6k3UV9FwokRZyl6PZYsuw4",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:03Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Bagel Boy (Sheepshead Bay-Manhattan Beach-Gerritsen Beach)": {
+    "rating": 4.4,
+    "review_count": 1556,
     "google_name": "Bagel Boy",
     "address": "2601 East 16th Street, Brooklyn, NY 11235, USA",
     "lat": 40.5879751,
     "lng": -73.9532578,
     "place_id": "ChIJ69hU-WNEwokR0PJNMjgucbw",
     "business_status": "OPERATIONAL",
-    "fetched_at": "2026-11-10T07:52:52Z",
+    "fetched_at": "2026-12-08T03:56:09Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Bagel Buffet": {
+    "rating": 4.2,
+    "review_count": 141,
+    "google_name": "Bagel Buffet",
+    "address": "510 6th Ave, New York, NY 10011, USA",
+    "lat": 40.7368597,
+    "lng": -73.996799,
+    "place_id": "ChIJe5cIzpdZwokRDDFm-wU9QgI",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:55:57Z",
     "via": "nyc-eats data/places.json"
   },
   "Bagel Chef": {
     "rating": 4.8,
-    "review_count": 1034,
+    "review_count": 1054,
     "google_name": "Bagel Chef",
     "address": "97-17 Queens Blvd, Rego Park, NY 11374, USA",
     "lat": 40.7296537,
     "lng": -73.8602142,
     "place_id": "ChIJEbIj9oBfwokRMJgUbLfr-MA",
     "business_status": "OPERATIONAL",
-    "fetched_at": "2026-11-10T07:55:55Z",
+    "fetched_at": "2026-12-08T03:56:09Z",
     "via": "nyc-eats data/places.json"
   },
-  "Bagel Market": {
+  "Bagel Club": {
     "rating": 4.4,
-    "review_count": 930,
+    "review_count": 578,
+    "google_name": "Bagel Club",
+    "address": "205-21 35th Ave, Bayside, NY 11361, USA",
+    "lat": 40.767075999999996,
+    "lng": -73.782094,
+    "place_id": "ChIJZ16fYXaKwokRYzDuAKbyh5A",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:09Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Bagel Corner": {
+    "rating": 4.3,
+    "review_count": 305,
+    "google_name": "Bagel Corner",
+    "address": "581 W 235th St, Bronx, NY 10463, USA",
+    "lat": 40.8859657,
+    "lng": -73.9110718,
+    "place_id": "ChIJFfVIc7_zwokRCn2b4lde7Wc",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:55:51Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Bagel Express": {
+    "rating": 4.4,
+    "review_count": 622,
+    "google_name": "Bagel Express",
+    "address": "347 Lexington Ave #1, New York, NY 10016, USA",
+    "lat": 40.74982260000001,
+    "lng": -73.976899,
+    "place_id": "ChIJLfQq_QNZwokR4Dbjnl8TSyA",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:55:57Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Bagel Market (East Midtown-Turtle Bay)": {
+    "rating": 4.4,
+    "review_count": 1042,
+    "google_name": "Bagel Market",
+    "address": "425 Lexington Avenue, 133 E 43rd St, New York, NY 10017, USA",
+    "lat": 40.752041999999996,
+    "lng": -73.9750517,
+    "place_id": "ChIJpbcOgkNZwokRJH4lGcxZtCo",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:55:57Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Bagel Market (Financial District-Battery Park City)": {
+    "rating": 4.5,
+    "review_count": 374,
+    "google_name": "Bagel Market",
+    "address": "168 William St, New York, NY 10038, USA",
+    "lat": 40.710253699999996,
+    "lng": -74.00562,
+    "place_id": "ChIJrRXcwUBbwokRd83UgP-aKVs",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:03Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Bagel Market (Midtown-Times Square)": {
+    "rating": 4.4,
+    "review_count": 946,
     "google_name": "Bagel Market",
     "address": "264 W 40th St, New York, NY 10018, USA",
     "lat": 40.7555889,
     "lng": -73.99036889999999,
     "place_id": "ChIJU8tkECxZwokRv7giYdmwWSM",
     "business_status": "OPERATIONAL",
-    "fetched_at": "2026-11-10T07:52:56Z",
+    "fetched_at": "2026-12-08T03:55:57Z",
     "via": "nyc-eats data/places.json"
   },
   "Bagel Nest": {
@@ -71,6 +227,138 @@
     "fetched_at": "2026-11-10T07:52:10Z",
     "via": "nyc-eats data/places.json"
   },
+  "Bagel Oasis": {
+    "rating": 4.2,
+    "review_count": 1198,
+    "google_name": "Bagel Oasis",
+    "address": "183-12 Horace Harding Expy, Fresh Meadows, NY 11365, USA",
+    "lat": 40.739416299999995,
+    "lng": -73.79049599999999,
+    "place_id": "ChIJEzw4SLJhwokRb0q1Gw4XbdA",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:09Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Bagel Parlor": {
+    "rating": 4.5,
+    "review_count": 193,
+    "google_name": "Bagel Parlor",
+    "address": "14-37 150th St, Whitestone, NY 11357, USA",
+    "lat": 40.7878269,
+    "lng": -73.8131775,
+    "place_id": "ChIJ2SLC7_eLwokRbOqR3bzP7oc",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:55:51Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Bagel Pub": {
+    "rating": 4.4,
+    "review_count": 397,
+    "google_name": "Bagel Pub",
+    "address": "418 6th Ave, New York, NY 10011, USA",
+    "lat": 40.7340176,
+    "lng": -73.9990267,
+    "place_id": "ChIJ3ZflRRJZwokRCBM-2tpd46E",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:55:57Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Bagel Shop": {
+    "rating": 4.7,
+    "review_count": 1567,
+    "google_name": "Bagel Shop",
+    "address": "1659 3rd Ave, New York, NY 10128, USA",
+    "lat": 40.7830387,
+    "lng": -73.95064599999999,
+    "place_id": "ChIJF68praVYwokR8Y_Odwdalpw",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:09Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Bagel Shoppe": {
+    "rating": 4.2,
+    "review_count": 191,
+    "google_name": "Bagel Shoppe",
+    "address": "215-03 73rd Ave, Oakland Gardens, NY 11364, USA",
+    "lat": 40.7407076,
+    "lng": -73.7590986,
+    "place_id": "ChIJAWrve41hwokRXhnA0Nxuf6k",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:09Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Bagel Street": {
+    "rating": 4.3,
+    "review_count": 171,
+    "google_name": "Bagel Street",
+    "address": "437 Park Ave S, New York, NY 10016, USA",
+    "lat": 40.7442741,
+    "lng": -73.9830666,
+    "place_id": "ChIJJfo4y0FZwokRhELr3XFqFco",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:55:57Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Bagel Time": {
+    "rating": 4.7,
+    "review_count": 95,
+    "google_name": "Bagel Time",
+    "address": "150-51 14th Ave, Whitestone, NY 11357, USA",
+    "lat": 40.7894335,
+    "lng": -73.8120265,
+    "place_id": "ChIJa7X7UJOKwokRhviZzk-q4vw",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:09Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Bagel to Sandwich": {
+    "rating": 4.7,
+    "review_count": 997,
+    "google_name": "Bagel to Sandwich",
+    "address": "240 W 40th St, New York, NY 10018, USA",
+    "lat": 40.7552667,
+    "lng": -73.98958209999999,
+    "place_id": "ChIJF1dhP8JZwokRQHXjYDp7-Mk",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:55:57Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Bagel Villa": {
+    "rating": 4.3,
+    "review_count": 203,
+    "google_name": "Bagel Villa",
+    "address": "7221 5th Ave, Brooklyn, NY 11209, USA",
+    "lat": 40.6310745,
+    "lng": -74.02179149999999,
+    "place_id": "ChIJyeCQZlpFwokRR4754ENFPtE",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:03Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Bagel World Park Slope": {
+    "rating": 4.5,
+    "review_count": 565,
+    "google_name": "Bagel World Park Slope",
+    "address": "339 5th Ave, Brooklyn, NY 11215, USA",
+    "lat": 40.671992900000006,
+    "lng": -73.9836238,
+    "place_id": "ChIJ2arFs_xawokR4g6ZIE1y2EE",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:03Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Bagelette": {
+    "rating": 4.3,
+    "review_count": 129,
+    "google_name": "Bagelette",
+    "address": "97-42 63rd Rd, Flushing, NY 11374, USA",
+    "lat": 40.731432399999996,
+    "lng": -73.8593422,
+    "place_id": "ChIJ53ROTDFewokRIRiWvYXjqXs",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:09Z",
+    "via": "nyc-eats data/places.json"
+  },
   "Bagels & Brew": {
     "rating": 4.2,
     "review_count": 313,
@@ -83,6 +371,54 @@
     "fetched_at": "2026-11-10T07:50:09Z",
     "via": "nyc-eats data/places.json"
   },
+  "Bagels & Co": {
+    "rating": 4.3,
+    "review_count": 1080,
+    "google_name": "Bagels & Co",
+    "address": "391 Amsterdam Ave, New York, NY 10024, USA",
+    "lat": 40.782844,
+    "lng": -73.978213,
+    "place_id": "ChIJoWVpv4hYwokRkfWb72Wa6nQ",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:55:57Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Bagels & Co.": {
+    "rating": 4.5,
+    "review_count": 586,
+    "google_name": "Bagels & Co.",
+    "address": "1428 York Ave, New York, NY 10021, USA",
+    "lat": 40.769273399999996,
+    "lng": -73.951712,
+    "place_id": "ChIJWVzGIptZwokRiqfqoWYhnGE",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:09Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Bagels & Schmear": {
+    "rating": 4.6,
+    "review_count": 1960,
+    "google_name": "Bagels & Schmear",
+    "address": "116 E 28th St, New York, NY 10016, USA",
+    "lat": 40.7429217,
+    "lng": -73.9833436,
+    "place_id": "ChIJ1eONgadZwokROMmId09lozY",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:55:57Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Bagels and Cream": {
+    "rating": 4.2,
+    "review_count": 342,
+    "google_name": "Bagels and Cream",
+    "address": "1728 Eastchester Rd, Bronx, NY 10461, USA",
+    "lat": 40.847177699999996,
+    "lng": -73.8444334,
+    "place_id": "ChIJcZdrGWL1wokRbO-wVe8HdDY",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:55:51Z",
+    "via": "nyc-eats data/places.json"
+  },
   "Bagels N’ More": {
     "rating": 4.7,
     "review_count": 164,
@@ -92,19 +428,43 @@
     "lng": -73.9864644,
     "place_id": "ChIJcTN9LCtFwokR0hxZ4bVXwDM",
     "business_status": "OPERATIONAL",
-    "fetched_at": "2026-11-10T07:56:17Z",
+    "fetched_at": "2026-12-08T03:56:03Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Bagels On Bartow": {
+    "rating": 4.3,
+    "review_count": 286,
+    "google_name": "Bagels On Bartow",
+    "address": "2033 Bartow Ave, Bronx, NY 10475, USA",
+    "lat": 40.8696785,
+    "lng": -73.8295028,
+    "place_id": "ChIJcwrYLriMwokRpPJ26LcPqJ4",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:55:51Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Bagelworks": {
+    "rating": 4.4,
+    "review_count": 971,
+    "google_name": "Bagelworks",
+    "address": "1229 1st Ave, New York, NY 10065, USA",
+    "lat": 40.76435,
+    "lng": -73.958831,
+    "place_id": "ChIJn_xme8JYwokRn7tMojU2eJ8",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:09Z",
     "via": "nyc-eats data/places.json"
   },
   "Bagizza Bagels & Pizza": {
     "rating": 4.3,
-    "review_count": 243,
+    "review_count": 252,
     "google_name": "Bagizza Bagels & Pizza",
     "address": "424 Madison Ave Corner, E 49th St, New York, NY 10017, USA",
     "lat": 40.757200999999995,
     "lng": -73.9763454,
     "place_id": "ChIJMS2KqeVZwokRhw8iy2uJS3U",
     "business_status": "OPERATIONAL",
-    "fetched_at": "2026-11-10T07:49:46Z",
+    "fetched_at": "2026-12-08T03:55:57Z",
     "via": "nyc-eats data/places.json"
   },
   "Bake a Bagel": {
@@ -119,6 +479,18 @@
     "fetched_at": "2026-11-10T07:53:06Z",
     "via": "nyc-eats data/places.json"
   },
+  "Baker's Dozen": {
+    "rating": 4.5,
+    "review_count": 494,
+    "google_name": "Baker's Dozen",
+    "address": "788 Manhattan Ave, Brooklyn, NY 11222, USA",
+    "lat": 40.7275633,
+    "lng": -73.952828,
+    "place_id": "ChIJeSWgyEZZwokRtYG0hLwWBDc",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:09Z",
+    "via": "nyc-eats data/places.json"
+  },
   "Baker's Dozen Bagels": {
     "rating": 4.4,
     "review_count": 793,
@@ -131,16 +503,40 @@
     "fetched_at": "2026-11-10T07:53:23Z",
     "via": "nyc-eats data/places.json"
   },
+  "Best Bagel & Coffee": {
+    "rating": 4.6,
+    "review_count": 6944,
+    "google_name": "Best Bagel & Coffee",
+    "address": "225 W 35th St A, New York, NY 10001, USA",
+    "lat": 40.7522252,
+    "lng": -73.99110990000001,
+    "place_id": "ChIJex3pOaxZwokRon8dGyD7utM",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:55:57Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Between the Bagel NY": {
+    "rating": 4.8,
+    "review_count": 1008,
+    "google_name": "Between the Bagel NY",
+    "address": "31-13 30th Ave., Astoria, NY 11102, USA",
+    "lat": 40.76683010000001,
+    "lng": -73.92072329999999,
+    "place_id": "ChIJN3cjcUdfwokRXhubFnKEnWA",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:09Z",
+    "via": "nyc-eats data/places.json"
+  },
   "BK Bagels": {
     "rating": 4.2,
-    "review_count": 602,
+    "review_count": 607,
     "google_name": "BK Bagels",
     "address": "1120 Broadway, Brooklyn, NY 11221, USA",
     "lat": 40.6936815,
     "lng": -73.9297216,
     "place_id": "ChIJWSTUrQ5cwokRq8QDWX6Hq2A",
     "business_status": "OPERATIONAL",
-    "fetched_at": "2026-11-10T07:53:53Z",
+    "fetched_at": "2026-12-08T03:56:09Z",
     "via": "nyc-eats data/places.json"
   },
   "Black Seed Bagels - Nolita": {
@@ -155,7 +551,31 @@
     "fetched_at": "2026-11-09T19:58:37Z",
     "via": "nyc-eats data/places.json"
   },
-  "Broad Nosh Bagels (Hell's Kitchen)": {
+  "BO's Bagels": {
+    "rating": 4.4,
+    "review_count": 1563,
+    "google_name": "BO's Bagels",
+    "address": "235 W 116th St, New York, NY 10026, USA",
+    "lat": 40.804196999999995,
+    "lng": -73.954091,
+    "place_id": "ChIJZURcthb2wokRkboWBiPH0vE",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:55:57Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Broad Nosh Bagels (314 W 58th St)": {
+    "rating": 4.7,
+    "review_count": 8413,
+    "google_name": "Broad Nosh Bagels",
+    "address": "314 W 58th St, New York, NY 10019, USA",
+    "lat": 40.767654199999996,
+    "lng": -73.9832955,
+    "place_id": "ChIJbVtD_4BZwokRVJcC9hll1l8",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:55:57Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Broad Nosh Bagels (877 8th Ave)": {
     "rating": 4.8,
     "review_count": 794,
     "google_name": "Broad Nosh Bagels",
@@ -191,16 +611,40 @@
     "fetched_at": "2026-11-10T07:47:55Z",
     "via": "nyc-eats data/places.json"
   },
-  "Brooklyn Bagel & Coffee Company": {
+  "Broadway Bagel": {
+    "rating": 4.5,
+    "review_count": 1032,
+    "google_name": "Broadway Bagel",
+    "address": "2658 Broadway, New York, NY 10025, USA",
+    "lat": 40.7976617,
+    "lng": -73.96929089999999,
+    "place_id": "ChIJpWLW2CX2wokR_tQVTsXJoio",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:55:57Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Brooklyn Bagel & Coffee Company (Chelsea-Hudson Yards)": {
     "rating": 4.6,
-    "review_count": 3957,
+    "review_count": 3969,
     "google_name": "Brooklyn Bagel & Coffee Company",
     "address": "286 8th Ave, New York, NY 10001, USA",
     "lat": 40.7461674,
     "lng": -73.99764069999999,
     "place_id": "ChIJeVx9irpZwokRyeeh-Y43keU",
     "business_status": "OPERATIONAL",
-    "fetched_at": "2026-11-10T07:56:51Z",
+    "fetched_at": "2026-12-08T03:55:57Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Brooklyn Bagel & Coffee Company (Greenwich Village)": {
+    "rating": 4.5,
+    "review_count": 930,
+    "google_name": "Brooklyn Bagel & Coffee Company",
+    "address": "63 E 8th St, New York, NY 10003, USA",
+    "lat": 40.731031099999996,
+    "lng": -73.9931617,
+    "place_id": "ChIJqfBiFeZZwokRZeolW6ZVboI",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:55:57Z",
     "via": "nyc-eats data/places.json"
   },
   "BROOKLYN BAGEL BP": {
@@ -212,7 +656,7 @@
     "lng": -73.9858725,
     "place_id": "ChIJQStAF2RFwokRPuJ9qelqPQ8",
     "business_status": "OPERATIONAL",
-    "fetched_at": "2026-11-10T07:54:21Z",
+    "fetched_at": "2026-12-08T03:56:03Z",
     "via": "nyc-eats data/places.json"
   },
   "Bunch O' Bagels": {
@@ -239,28 +683,76 @@
     "fetched_at": "2026-11-10T07:54:25Z",
     "via": "nyc-eats data/places.json"
   },
+  "Cropsey Bagels": {
+    "rating": 4.4,
+    "review_count": 866,
+    "google_name": "Cropsey Bagels",
+    "address": "2819 Cropsey Ave, Brooklyn, NY 11214, USA",
+    "lat": 40.5862042,
+    "lng": -73.9877434,
+    "place_id": "ChIJ0eLPPbJFwokRVIJ4rkT85MU",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:03Z",
+    "via": "nyc-eats data/places.json"
+  },
   "Dyker Park Bagels": {
     "rating": 4.2,
-    "review_count": 595,
+    "review_count": 596,
     "google_name": "Dyker Park Bagels",
     "address": "713 86th St, Brooklyn, NY 11228, USA",
     "lat": 40.618860999999995,
     "lng": -74.0215572,
     "place_id": "ChIJHRUJ92ZFwokRxweGBVGr83Y",
     "business_status": "OPERATIONAL",
-    "fetched_at": "2026-11-10T07:53:01Z",
+    "fetched_at": "2026-12-08T03:56:03Z",
     "via": "nyc-eats data/places.json"
   },
-  "Ess-a-Bagel": {
+  "Empire Bagels": {
+    "rating": 4.6,
+    "review_count": 1003,
+    "google_name": "Empire Bagels",
+    "address": "3101 Westchester Ave, Bronx, NY 10461, USA",
+    "lat": 40.8494293,
+    "lng": -73.8306313,
+    "place_id": "ChIJVZ1xeVeLwokR_F-3yhTGZi8",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:55:51Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Ess-a-Bagel (Midtown South-Flatiron-Union Square)": {
+    "rating": 4.3,
+    "review_count": 2305,
+    "google_name": "Ess-a-Bagel",
+    "address": "The Continental NYC, 108 W 32nd St, New York, NY 10001, USA",
+    "lat": 40.7486649,
+    "lng": -73.9893404,
+    "place_id": "ChIJ_Tdk93dZwokRNLDg-X91U7s",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:55:57Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Ess-a-Bagel (Stuyvesant Town-Peter Cooper Village)": {
     "rating": 4.4,
-    "review_count": 1135,
+    "review_count": 1143,
     "google_name": "Ess-a-Bagel",
     "address": "324 1st Ave Service Rd, New York, NY 10009, USA",
     "lat": 40.7342604,
     "lng": -73.98004019999999,
     "place_id": "ChIJw1tqJgtZwokRqQLff0JEDQU",
     "business_status": "OPERATIONAL",
-    "fetched_at": "2026-11-10T07:52:21Z",
+    "fetched_at": "2026-12-08T03:56:03Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Ess-a-Bagel Time Out Market New York": {
+    "rating": 4.5,
+    "review_count": 1018,
+    "google_name": "Ess-a-Bagel Time Out Market New York",
+    "address": "Empire Stores, 55 Water St 1st Floor, Brooklyn, NY 11201, USA",
+    "lat": 40.7034191,
+    "lng": -73.99160719999999,
+    "place_id": "ChIJUQobIldbwokRVf1P1kqypSI",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:03Z",
     "via": "nyc-eats data/places.json"
   },
   "Fallsburg Bagels + Cafe": {
@@ -277,14 +769,86 @@
   },
   "Gourmet Bagel": {
     "rating": 4.5,
-    "review_count": 664,
+    "review_count": 696,
     "google_name": "Gourmet Bagel",
     "address": "874 Lexington Ave, New York, NY 10065, USA",
     "lat": 40.7662743,
     "lng": -73.9654147,
     "place_id": "ChIJmb7MSulYwokR7nq1BSYExfU",
     "business_status": "OPERATIONAL",
-    "fetched_at": "2026-11-10T07:45:38Z",
+    "fetched_at": "2026-12-08T03:55:57Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "H & L Bagels": {
+    "rating": 4.6,
+    "review_count": 306,
+    "google_name": "H & L Bagels",
+    "address": "8818 3rd Ave, Brooklyn, NY 11209, USA",
+    "lat": 40.6216254,
+    "lng": -74.0320368,
+    "place_id": "ChIJ7_q38YpPwokRkCP4WrrKyyE",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:03Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Have A Bagel on Bushwick Ave.": {
+    "rating": 4.2,
+    "review_count": 59,
+    "google_name": "Have A Bagel on Bushwick Ave.",
+    "address": "220 Bushwick Ave, Brooklyn, NY 11206, USA",
+    "lat": 40.7082834,
+    "lng": -73.9400962,
+    "place_id": "ChIJJxz28pRbwokRQysP_HTDh6c",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:03Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Have A Bagel on Havemeyer": {
+    "rating": 4.5,
+    "review_count": 746,
+    "google_name": "Have A Bagel on Havemeyer",
+    "address": "197 Havemeyer St, Brooklyn, NY 11211, USA",
+    "lat": 40.7099731,
+    "lng": -73.95837240000002,
+    "place_id": "ChIJ3U0DZOBbwokRlqWN2iX_Bfs",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:09Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Heaven's Hot Bagels": {
+    "rating": 4.6,
+    "review_count": 698,
+    "google_name": "Heaven's Hot Bagels",
+    "address": "283 E Houston St A, New York, NY 10002, USA",
+    "lat": 40.7214235,
+    "lng": -73.9843214,
+    "place_id": "ChIJC50JF4JZwokRNEtnmQP0MD4",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:03Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Heena Bagel": {
+    "rating": 4.3,
+    "review_count": 173,
+    "google_name": "Heena Bagel",
+    "address": "108-27 Ascan Ave, Forest Hills, NY 11375, USA",
+    "lat": 40.718229699999995,
+    "lng": -73.84088240000001,
+    "place_id": "ChIJGR_cOZ5gwokRemF8FJ6Cltw",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:09Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Hillside Hot Bagels Inc.": {
+    "rating": 4.4,
+    "review_count": 134,
+    "google_name": "Hillside Hot Bagels Inc.",
+    "address": "204-15 Hillside Ave., Hollis, NY 11423, USA",
+    "lat": 40.7209838,
+    "lng": -73.7610724,
+    "place_id": "ChIJrV7dn3dhwokR__SFiS_a4K4",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:09Z",
     "via": "nyc-eats data/places.json"
   },
   "Holesome Bagels": {
@@ -299,7 +863,19 @@
     "fetched_at": "2026-11-10T07:51:07Z",
     "via": "nyc-eats data/places.json"
   },
-  "Hot Bagel": {
+  "Hot Bagel (Bay Ridge)": {
+    "rating": 4.5,
+    "review_count": 92,
+    "google_name": "Hot Bagel",
+    "address": "7017 3rd Ave, Brooklyn, NY 11209, USA",
+    "lat": 40.6343111,
+    "lng": -74.02635149999999,
+    "place_id": "ChIJbW9IDldFwokRIHbjVkundWo",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:03Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Hot Bagel (Kensington)": {
     "rating": 4.3,
     "review_count": 506,
     "google_name": "Hot Bagel",
@@ -309,6 +885,54 @@
     "place_id": "ChIJzadFOs1EwokRp54uprxaKuU",
     "business_status": "OPERATIONAL",
     "fetched_at": "2026-11-10T07:45:15Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Hot Bagels (Borough Park)": {
+    "rating": 4.5,
+    "review_count": 418,
+    "google_name": "Hot Bagels",
+    "address": "4704 13th Ave, Brooklyn, NY 11219, USA",
+    "lat": 40.636102,
+    "lng": -73.99121339999999,
+    "place_id": "ChIJOTb__ixFwokRkVIVMM3TYzU",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:03Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Hot Bagels (South Williamsburg)": {
+    "rating": 4.7,
+    "review_count": 190,
+    "google_name": "Hot Bagels",
+    "address": "65 Lee Ave, Brooklyn, NY 11211, USA",
+    "lat": 40.705841,
+    "lng": -73.9598115,
+    "place_id": "ChIJF16ojt1bwokRDkvLiwoO0oM",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:09Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Hot Bagels (Spring Creek-Starrett City)": {
+    "rating": 4.3,
+    "review_count": 241,
+    "google_name": "Hot Bagels",
+    "address": "11124 Flatlands Ave, Brooklyn, NY 11207, USA",
+    "lat": 40.6504798,
+    "lng": -73.8896984,
+    "place_id": "ChIJg1jVjeJcwokRS-Q6WQG0Rm4",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:09Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Hot Bagels and Bialys": {
+    "rating": 4.2,
+    "review_count": 208,
+    "google_name": "Hot Bagels and Bialys",
+    "address": "1909 Avenue U, Brooklyn, NY 11229, USA",
+    "lat": 40.5994929,
+    "lng": -73.9522731,
+    "place_id": "ChIJ39ZnouxEwokRxbg9kSR4WDw",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:09Z",
     "via": "nyc-eats data/places.json"
   },
   "House Of Bagels": {
@@ -323,6 +947,18 @@
     "fetched_at": "2026-11-09T20:31:58Z",
     "via": "nyc-eats data/places.json"
   },
+  "Hudson Bagel": {
+    "rating": 4.2,
+    "review_count": 850,
+    "google_name": "Hudson Bagel",
+    "address": "691 9th Ave, New York, NY 10036, USA",
+    "lat": 40.7620672,
+    "lng": -73.9903719,
+    "place_id": "ChIJDwDR4SdZwokRh7W5U9HOtds",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:55:57Z",
+    "via": "nyc-eats data/places.json"
+  },
   "Jerusalem Bagels": {
     "rating": 4.5,
     "review_count": 226,
@@ -332,7 +968,7 @@
     "lng": -73.8493266,
     "place_id": "ChIJTRQQkFlfwokRn-dljIaYti4",
     "business_status": "OPERATIONAL",
-    "fetched_at": "2026-11-10T07:45:28Z",
+    "fetched_at": "2026-12-08T03:56:09Z",
     "via": "nyc-eats data/places.json"
   },
   "Jewel Bagels": {
@@ -359,6 +995,18 @@
     "fetched_at": "2026-11-10T07:45:31Z",
     "via": "nyc-eats data/places.json"
   },
+  "Knickerbocker Bagel": {
+    "rating": 4.5,
+    "review_count": 1519,
+    "google_name": "Knickerbocker Bagel",
+    "address": "367 Knickerbocker Ave, Brooklyn, NY 11237, USA",
+    "lat": 40.700658399999995,
+    "lng": -73.9212251,
+    "place_id": "ChIJIzLpnxtcwokRalLGy8ERPgo",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:55:57Z",
+    "via": "nyc-eats data/places.json"
+  },
   "Kosher Bagel Hole": {
     "rating": 4.4,
     "review_count": 264,
@@ -368,7 +1016,43 @@
     "lng": -73.9615401,
     "place_id": "ChIJgwVZDcZEwokR6ynFoZpuo3g",
     "business_status": "OPERATIONAL",
-    "fetched_at": "2026-11-10T07:47:49Z",
+    "fetched_at": "2026-12-08T03:56:03Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Kossar's Bagels & Bialys": {
+    "rating": 4.5,
+    "review_count": 396,
+    "google_name": "Kossar's Bagels & Bialys",
+    "address": "1409 York Ave, New York, NY 10021, USA",
+    "lat": 40.7689903,
+    "lng": -73.9524296,
+    "place_id": "ChIJBU-zddJZwokRzALNfOns9GA",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:09Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "La Bagel Delight": {
+    "rating": 4.6,
+    "review_count": 784,
+    "google_name": "La Bagel Delight",
+    "address": "284 7th Ave, Brooklyn, NY 11215, USA",
+    "lat": 40.668544399999995,
+    "lng": -73.98042219999999,
+    "place_id": "ChIJy46jOQdbwokR8XmZzbe0Gp8",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:03Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "La Bagel Delight at Dumbo": {
+    "rating": 4.4,
+    "review_count": 841,
+    "google_name": "La Bagel Delight at Dumbo",
+    "address": "104 Front St, Brooklyn, NY 11201, USA",
+    "lat": 40.702391999999996,
+    "lng": -73.98872,
+    "place_id": "ChIJZdL64zNawokRe8OqRGohG-I",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:03Z",
     "via": "nyc-eats data/places.json"
   },
   "La Luna Cafe": {
@@ -383,28 +1067,184 @@
     "fetched_at": "2026-11-10T07:50:09Z",
     "via": "nyc-eats data/places.json"
   },
+  "Lamar's Bagel Express": {
+    "rating": 4.9,
+    "review_count": 252,
+    "google_name": "Lamar's Bagel Express",
+    "address": "197 Madison St, New York, NY 10002, USA",
+    "lat": 40.712784400000004,
+    "lng": -73.9902683,
+    "place_id": "ChIJtXZvQClawokRK-ve8DefqgI",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:55:57Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Leo's Bagels": {
+    "rating": 4.3,
+    "review_count": 2836,
+    "google_name": "Leo's Bagels",
+    "address": "3 Hanover Square, New York, NY 10004, USA",
+    "lat": 40.7049369,
+    "lng": -74.0097345,
+    "place_id": "ChIJST0cgRZawokRZcRLEH3ylJ0",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:03Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Leon's Bagels": {
+    "rating": 4.3,
+    "review_count": 1725,
+    "google_name": "Leon's Bagels",
+    "address": "169 Thompson St Frnt B, New York, NY 10012, USA",
+    "lat": 40.727685400000006,
+    "lng": -74.0004606,
+    "place_id": "ChIJ0aa1sGdZwokR9Ogrc8-NTSI",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:55:57Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Liberty Bagels 5th Ave": {
+    "rating": 4.4,
+    "review_count": 2114,
+    "google_name": "Liberty Bagels 5th Ave",
+    "address": "16 E 58th St, New York, NY 10022, USA",
+    "lat": 40.763203,
+    "lng": -73.972675,
+    "place_id": "ChIJqemDmPpYwokRsYFd0S9ybsY",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:55:57Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Liberty Bagels Flatiron": {
+    "rating": 4.5,
+    "review_count": 135,
+    "google_name": "Liberty Bagels Flatiron",
+    "address": "24 W 23rd St, New York, NY 10010, USA",
+    "lat": 40.7417673,
+    "lng": -73.9907595,
+    "place_id": "ChIJkQXR6_1ZwokRntaNIf5OLIM",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:55:57Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Liberty Bagels Jackson Heights": {
+    "rating": 4.3,
+    "review_count": 429,
+    "google_name": "Liberty Bagels Jackson Heights",
+    "address": "82-10 Roosevelt Ave, Jackson Heights, NY 11372, USA",
+    "lat": 40.7475137,
+    "lng": -73.88345509999999,
+    "place_id": "ChIJxzXDzO5fwokRK6GqFDGnjpw",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:09Z",
+    "via": "nyc-eats data/places.json"
+  },
   "Liberty Bagels Midtown": {
     "rating": 4.6,
-    "review_count": 5082,
+    "review_count": 5142,
     "google_name": "Liberty Bagels Midtown",
     "address": "260 W 35th St, New York, NY 10001, USA",
     "lat": 40.7524936,
     "lng": -73.99252969999999,
     "place_id": "ChIJEWqQDLJZwokR8K5wVBL9n6g",
     "business_status": "OPERATIONAL",
-    "fetched_at": "2026-11-10T07:46:16Z",
+    "fetched_at": "2026-12-08T03:55:57Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Liberty Bagels Wall Street": {
+    "rating": 4.5,
+    "review_count": 2432,
+    "google_name": "Liberty Bagels Wall Street",
+    "address": "32 Broadway, New York, NY 10004, USA",
+    "lat": 40.70587150000001,
+    "lng": -74.0129819,
+    "place_id": "ChIJ35v6gWhbwokRtML3ayG89_M",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:03Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "LIC Bagel": {
+    "rating": 4.3,
+    "review_count": 134,
+    "google_name": "LIC Bagel",
+    "address": "31-08 36th Ave #1, Long Island City, NY 11106, USA",
+    "lat": 40.756312699999995,
+    "lng": -73.92946839999999,
+    "place_id": "ChIJQ36cDS5fwokRrjTl-vTYKPE",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:09Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "LIC Bagels & Deli": {
+    "rating": 4.3,
+    "review_count": 254,
+    "google_name": "LIC Bagels & Deli",
+    "address": "41-04 27th St, Astoria, NY 11101, USA",
+    "lat": 40.7517047,
+    "lng": -73.93864409999999,
+    "place_id": "ChIJ4c7wULlZwokR3bVocv0INKk",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:09Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Line Bagels": {
+    "rating": 4.4,
+    "review_count": 155,
+    "google_name": "Line Bagels",
+    "address": "476 Smith St, Brooklyn, NY 11231, USA",
+    "lat": 40.6748974,
+    "lng": -73.9978624,
+    "place_id": "ChIJ1aH_4vZawokRPuEAlys_VSM",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:03Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Lots O Bagels": {
+    "rating": 4.2,
+    "review_count": 355,
+    "google_name": "Lots O Bagels",
+    "address": "30-05 Broadway, Astoria, NY 11106, USA",
+    "lat": 40.7624389,
+    "lng": -73.9258306,
+    "place_id": "ChIJUeWfNzdfwokRLapkzqlHHm4",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:09Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Lula Bagel": {
+    "rating": 4.2,
+    "review_count": 708,
+    "google_name": "Lula Bagel",
+    "address": "816 Nostrand Ave, Brooklyn, NY 11216, USA",
+    "lat": 40.670894499999996,
+    "lng": -73.9505961,
+    "place_id": "ChIJxSNR0ndbwokRfhim8nCj7yE",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:03Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Main Street Bagels": {
+    "rating": 4.4,
+    "review_count": 396,
+    "google_name": "Main Street Bagels",
+    "address": "72-26 Main St, Flushing, NY 11367, USA",
+    "lat": 40.7258706,
+    "lng": -73.8217348,
+    "place_id": "ChIJkQSuYIxgwokRuQGlHMmfHv4",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:09Z",
     "via": "nyc-eats data/places.json"
   },
   "Metro Bagel & Cafe": {
     "rating": 4.3,
-    "review_count": 222,
+    "review_count": 223,
     "google_name": "Metro Bagel & Cafe",
     "address": "5811 4th Ave, Brooklyn, NY 11220, USA",
     "lat": 40.6416383,
     "lng": -74.017341,
     "place_id": "ChIJLzK-sbJawokRsqw0CUYHm8Y",
     "business_status": "OPERATIONAL",
-    "fetched_at": "2026-11-10T07:54:35Z",
+    "fetched_at": "2026-12-08T03:56:03Z",
     "via": "nyc-eats data/places.json"
   },
   "Modern Bread and Bagel": {
@@ -419,16 +1259,112 @@
     "fetched_at": "2026-11-10T07:50:03Z",
     "via": "nyc-eats data/places.json"
   },
+  "Moses Bagels & More": {
+    "rating": 4.5,
+    "review_count": 62,
+    "google_name": "Moses Bagels & More",
+    "address": "674 Allerton Ave, Bronx, NY 10467, USA",
+    "lat": 40.865269999999995,
+    "lng": -73.8681761,
+    "place_id": "ChIJ-75jHvbzwokRa3ux4FJ3tb8",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:55:51Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "My Favorite Bagel": {
+    "rating": 4.6,
+    "review_count": 529,
+    "google_name": "My Favorite Bagel",
+    "address": "3055 Nostrand Ave, Brooklyn, NY 11229, USA",
+    "lat": 40.6101086,
+    "lng": -73.9433834,
+    "place_id": "ChIJ43pllJhEwokRLeqpJKAAnQk",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:09Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "New York City Bagel & Coffee House (Astoria (Central))": {
+    "rating": 4.3,
+    "review_count": 593,
+    "google_name": "New York City Bagel & Coffee House",
+    "address": "29-10 Broadway, Astoria, NY 11106, USA",
+    "lat": 40.7624086,
+    "lng": -73.92657919999999,
+    "place_id": "ChIJ4aYs5N9fwokRIV0yTCCWOxM",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:09Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "New York City Bagel & Coffee House (Astoria (East)-Woodside (North))": {
+    "rating": 4.3,
+    "review_count": 759,
+    "google_name": "New York City Bagel & Coffee House",
+    "address": "40-05 Broadway, Astoria, NY 11103, USA",
+    "lat": 40.7589444,
+    "lng": -73.91858189999999,
+    "place_id": "ChIJ97BgiDtfwokRsbkP6Vl1seY",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:09Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "New York City Bagel & Coffee House (Astoria (North)-Ditmars-Steinway)": {
+    "rating": 4.5,
+    "review_count": 854,
+    "google_name": "New York City Bagel & Coffee House",
+    "address": "29-08 23rd Ave, Astoria, NY 11105, USA",
+    "lat": 40.774812499999996,
+    "lng": -73.9137204,
+    "place_id": "ChIJU6yltUJfwokR6DH2ey18Jyk",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:09Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "NY Bagels & Cafe": {
+    "rating": 4.2,
+    "review_count": 384,
+    "google_name": "NY Bagels & Cafe",
+    "address": "587 1st Ave, New York, NY 10016, USA",
+    "lat": 40.743577099999996,
+    "lng": -73.9739654,
+    "place_id": "ChIJb2Tugw9ZwokRKiAKC9pa_fY",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:55:57Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "NY Jumbo Bagels": {
+    "rating": 4.2,
+    "review_count": 625,
+    "google_name": "NY Jumbo Bagels",
+    "address": "1070 2nd Ave, New York, NY 10022, USA",
+    "lat": 40.75872650000001,
+    "lng": -73.9653739,
+    "place_id": "ChIJI9IJoOZYwokRkmkmNAZd2uo",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:55:57Z",
+    "via": "nyc-eats data/places.json"
+  },
   "Oh Bagel Coney": {
     "rating": 4.2,
-    "review_count": 244,
+    "review_count": 246,
     "google_name": "Oh Bagel Coney",
     "address": "1755 Coney Island Ave, Brooklyn, NY 11230, USA",
     "lat": 40.6144324,
     "lng": -73.963022,
     "place_id": "ChIJNeSPzsFEwokRLwNoI8esHPQ",
     "business_status": "OPERATIONAL",
-    "fetched_at": "2026-11-10T07:47:49Z",
+    "fetched_at": "2026-12-08T03:56:03Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Oh!Bagels Cafe": {
+    "rating": 4.4,
+    "review_count": 220,
+    "google_name": "Oh!Bagels Cafe",
+    "address": "34-30 Union St, Flushing, NY 11354, USA",
+    "lat": 40.7660189,
+    "lng": -73.8278863,
+    "place_id": "ChIJUx_lDRtgwokRBX1rXd_Sji0",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:09Z",
     "via": "nyc-eats data/places.json"
   },
   "Pio Bagel On 9th": {
@@ -443,6 +1379,18 @@
     "fetched_at": "2026-11-10T07:55:32Z",
     "via": "nyc-eats data/places.json"
   },
+  "Pio Bagel West": {
+    "rating": 4.5,
+    "review_count": 580,
+    "google_name": "Pio Bagel West",
+    "address": "58 W 36th St., New York, NY 10018, USA",
+    "lat": 40.750563299999996,
+    "lng": -73.9858385,
+    "place_id": "ChIJl0MIrAtZwokRELKi45Fr-DI",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:55:57Z",
+    "via": "nyc-eats data/places.json"
+  },
   "PIZZA DAA ROMA & BAGEL": {
     "rating": 4.8,
     "review_count": 348,
@@ -455,28 +1403,40 @@
     "fetched_at": "2026-11-10T07:46:51Z",
     "via": "nyc-eats data/places.json"
   },
+  "Pop's Bagels Nolita": {
+    "rating": 4.6,
+    "review_count": 1015,
+    "google_name": "Pop's Bagels Nolita",
+    "address": "55 E Houston St, New York, NY 10012, USA",
+    "lat": 40.7245528,
+    "lng": -73.99450379999999,
+    "place_id": "ChIJjfKKlqRZwokRe2ZxAJAra6U",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:03Z",
+    "via": "nyc-eats data/places.json"
+  },
   "PopUp Bagels": {
-    "rating": 4.5,
-    "review_count": 376,
+    "rating": 4.6,
+    "review_count": 398,
     "google_name": "PopUp Bagels",
     "address": "370 7th Ave, New York, NY 10001, USA",
     "lat": 40.748673,
     "lng": -73.9925511,
     "place_id": "ChIJ58vUWgBZwokRga4RI8rgLzk",
     "business_status": "OPERATIONAL",
-    "fetched_at": "2026-11-10T07:54:11Z",
+    "fetched_at": "2026-12-08T03:55:57Z",
     "via": "nyc-eats data/places.json"
   },
   "Rego Bagel": {
     "rating": 4.4,
-    "review_count": 955,
+    "review_count": 972,
     "google_name": "Rego Bagel",
     "address": "95-08 63rd Dr, Rego Park, NY 11374, USA",
     "lat": 40.729453299999996,
     "lng": -73.8625909,
     "place_id": "ChIJqZHDiDdewokRcygQwHlzrsI",
     "business_status": "OPERATIONAL",
-    "fetched_at": "2026-11-10T07:55:57Z",
+    "fetched_at": "2026-12-08T03:56:09Z",
     "via": "nyc-eats data/places.json"
   },
   "Rico Bagel": {
@@ -491,6 +1451,18 @@
     "fetched_at": "2026-11-09T20:28:54Z",
     "via": "nyc-eats data/places.json"
   },
+  "Riverdale Bagels": {
+    "rating": 4.3,
+    "review_count": 254,
+    "google_name": "Riverdale Bagels",
+    "address": "5650 Riverdale Ave, Bronx, NY 10471, USA",
+    "lat": 40.905682399999996,
+    "lng": -73.9041424,
+    "place_id": "ChIJGVrog07ywokRAyLIGKbiqbo",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:55:51Z",
+    "via": "nyc-eats data/places.json"
+  },
   "Rocco's Bagels, Deli & Grill": {
     "rating": 4.3,
     "review_count": 98,
@@ -501,6 +1473,30 @@
     "place_id": "ChIJE3KpGkdEwokR6BpozLmrGAk",
     "business_status": "OPERATIONAL",
     "fetched_at": "2026-11-10T07:51:34Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Rolen Bagels": {
+    "rating": 4.3,
+    "review_count": 197,
+    "google_name": "Rolen Bagels",
+    "address": "3601 Riverdale Ave, Bronx, NY 10463, USA",
+    "lat": 40.8866624,
+    "lng": -73.9072364,
+    "place_id": "ChIJdSr3ur7zwokRm4Ww3ApfLh0",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:55:51Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Sam's Bagels": {
+    "rating": 4.5,
+    "review_count": 302,
+    "google_name": "Sam's Bagels",
+    "address": "7715 5th Ave, Brooklyn, NY 11209, USA",
+    "lat": 40.6274685,
+    "lng": -74.0232237,
+    "place_id": "ChIJLVtn9ltFwokROxjzaI3ykZs",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:03Z",
     "via": "nyc-eats data/places.json"
   },
   "Schmearable": {
@@ -515,6 +1511,54 @@
     "fetched_at": "2026-11-10T07:52:56Z",
     "via": "nyc-eats data/places.json"
   },
+  "SHM Bagel & Coffee Shop": {
+    "rating": 4.4,
+    "review_count": 97,
+    "google_name": "SHM Bagel & Coffee Shop",
+    "address": "895 Grand St, Brooklyn, NY 11211, USA",
+    "lat": 40.7127233,
+    "lng": -73.9383587,
+    "place_id": "ChIJjZqRim9ZwokRPzpWXhhBtow",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:09Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Simon's Deli & Bagels": {
+    "rating": 4.2,
+    "review_count": 156,
+    "google_name": "Simon's Deli & Bagels",
+    "address": "2479 Arthur Ave, Bronx, NY 10458, USA",
+    "lat": 40.857369899999995,
+    "lng": -73.8861834,
+    "place_id": "ChIJFeYAVYD0wokRt7k1g3HhgB4",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:55:51Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Simply Nova": {
+    "rating": 4.6,
+    "review_count": 268,
+    "google_name": "Simply Nova",
+    "address": "754 Metropolitan Ave, Brooklyn, NY 11211, USA",
+    "lat": 40.714430899999996,
+    "lng": -73.9438539,
+    "place_id": "ChIJl7zha7BZwokR5DXf9UAP0u4",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:09Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Slim’s BAYSIDE": {
+    "rating": 4.3,
+    "review_count": 510,
+    "google_name": "Slim’s BAYSIDE",
+    "address": "221-18 Horace Harding Expy, Oakland Gardens, NY 11364, USA",
+    "lat": 40.749069,
+    "lng": -73.7556567,
+    "place_id": "ChIJW6uV6p8s6IkRdP87ClW7Ip8",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:09Z",
+    "via": "nyc-eats data/places.json"
+  },
   "Sunset Bagels": {
     "rating": 4.3,
     "review_count": 1466,
@@ -527,16 +1571,52 @@
     "fetched_at": "2026-11-10T07:49:39Z",
     "via": "nyc-eats data/places.json"
   },
+  "Tal Bagels (Gramercy)": {
+    "rating": 4.3,
+    "review_count": 621,
+    "google_name": "Tal Bagels",
+    "address": "357 1st Ave, New York, NY 10010, USA",
+    "lat": 40.7355662,
+    "lng": -73.9797542,
+    "place_id": "ChIJ3-FMJgtZwokRRNr94DCaNYA",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:55:57Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Tal Bagels (Upper East Side-Carnegie Hill)": {
+    "rating": 4.3,
+    "review_count": 507,
+    "google_name": "Tal Bagels",
+    "address": "1324 Lexington Ave, New York, NY 10128, USA",
+    "lat": 40.780960799999995,
+    "lng": -73.9547199,
+    "place_id": "ChIJKdPk94pZwokR_jyn5pfUEU4",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:09Z",
+    "via": "nyc-eats data/places.json"
+  },
   "Terrace Bagels": {
     "rating": 4.2,
-    "review_count": 723,
+    "review_count": 729,
     "google_name": "Terrace Bagels",
     "address": "222 &, 222A Prospect Park W, Brooklyn, NY 11215, USA",
     "lat": 40.660089,
     "lng": -73.980953,
     "place_id": "ChIJTfuBbx5bwokRQ20HeUMlKM0",
     "business_status": "OPERATIONAL",
-    "fetched_at": "2026-11-10T07:51:53Z",
+    "fetched_at": "2026-12-08T03:56:03Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "The Bagel Spot": {
+    "rating": 4.3,
+    "review_count": 318,
+    "google_name": "The Bagel Spot",
+    "address": "101-01 Queens Blvd, Forest Hills, NY 11375, USA",
+    "lat": 40.7268109,
+    "lng": -73.8517819,
+    "place_id": "ChIJY3pNiS9ewokRbdqALE7Ivs8",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:09Z",
     "via": "nyc-eats data/places.json"
   },
   "The Brothers Bagels": {
@@ -563,7 +1643,31 @@
     "fetched_at": "2026-11-10T07:55:11Z",
     "via": "nyc-eats data/places.json"
   },
-  "Utopia Bagels": {
+  "Tompkins Square Bagels | East Village Bagels": {
+    "rating": 4.5,
+    "review_count": 2328,
+    "google_name": "Tompkins Square Bagels | East Village Bagels",
+    "address": "165 Avenue A, New York, NY 10009, USA",
+    "lat": 40.728228,
+    "lng": -73.982291,
+    "place_id": "ChIJE6gmLnZZwokR29K3YdImdPM",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:55:57Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Tompkins Square Bagels | Union Square Bagel Shop": {
+    "rating": 4.5,
+    "review_count": 1065,
+    "google_name": "Tompkins Square Bagels | Union Square Bagel Shop",
+    "address": "23 E 17th St, New York, NY 10003, USA",
+    "lat": 40.7375006,
+    "lng": -73.9907455,
+    "place_id": "ChIJzwWrMERZwokRQCnh5f76xIE",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:55:57Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Utopia Bagels (Bay Terrace-Clearview)": {
     "rating": 4.5,
     "review_count": 3039,
     "google_name": "Utopia Bagels",
@@ -573,6 +1677,78 @@
     "place_id": "ChIJzQo92mGKwokRKkozpRqTV-g",
     "business_status": "OPERATIONAL",
     "fetched_at": "2026-11-10T07:45:58Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Utopia Bagels (Murray Hill-Kips Bay)": {
+    "rating": 4.6,
+    "review_count": 1783,
+    "google_name": "Utopia Bagels",
+    "address": "120 E 34th St, New York, NY 10016, USA",
+    "lat": 40.746323499999995,
+    "lng": -73.9799922,
+    "place_id": "ChIJUZrwln1ZwokRnl8-cXUsl70",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:55:57Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Williamsburg Bagel": {
+    "rating": 4.7,
+    "review_count": 290,
+    "google_name": "Williamsburg Bagel",
+    "address": "343 Roebling St, Brooklyn, NY 11211, USA",
+    "lat": 40.7073083,
+    "lng": -73.96101740000002,
+    "place_id": "ChIJF2jlH5ZbwokRLefUGO7SwHs",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:55:57Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Williamsburg Bagel & Bakery - Kosher": {
+    "rating": 4.6,
+    "review_count": 92,
+    "google_name": "Williamsburg Bagel & Bakery - Kosher",
+    "address": "73 Lee Ave, Brooklyn, NY 11211, USA",
+    "lat": 40.705687999999995,
+    "lng": -73.959608,
+    "place_id": "ChIJU-xnqKNbwokRXIdbcvl0Gj8",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:55:57Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Wow Bagel": {
+    "rating": 4.3,
+    "review_count": 290,
+    "google_name": "Wow Bagel",
+    "address": "68-64 Fresh Pond Rd, Ridgewood, NY 11385, USA",
+    "lat": 40.7035357,
+    "lng": -73.8957672,
+    "place_id": "ChIJdQPhDoJewokRDQODYmfcGcs",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:09Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Zee Bagels": {
+    "rating": 4.3,
+    "review_count": 490,
+    "google_name": "Zee Bagels",
+    "address": "2803 Avenue U, Brooklyn, NY 11229, USA",
+    "lat": 40.6004295,
+    "lng": -73.9436643,
+    "place_id": "ChIJ22Aex4REwokRs_hYs-90YWs",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:56:03Z",
+    "via": "nyc-eats data/places.json"
+  },
+  "Zucker's Bagels & Smoked Fish": {
+    "rating": 4.2,
+    "review_count": 2150,
+    "google_name": "Zucker's Bagels & Smoked Fish",
+    "address": "370 Lexington Ave, New York, NY 10017, USA",
+    "lat": 40.7507224,
+    "lng": -73.9768828,
+    "place_id": "ChIJ62nM3QNZwokRWWHv0RRGp1U",
+    "business_status": "OPERATIONAL",
+    "fetched_at": "2026-12-08T03:55:57Z",
     "via": "nyc-eats data/places.json"
   }
 }

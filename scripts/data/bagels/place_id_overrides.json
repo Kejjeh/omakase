@@ -5,59 +5,199 @@
     "step2 refresh looks each place up by id rather than searching its name.",
     "Regenerated on every import: do not hand-edit; rule a row off with EXCLUDED_PLACE_IDS."
   ],
+  "34th Bagels & More": {
+    "place_id": "ChIJyVUVFb9ZwokRWcd_vzEwRsM",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing '34th Bagels & More'."
+  },
   "72nd Eatery": {
     "place_id": "ChIJ65f3PTpZwokRb46hkO-GDM8",
     "note": "From NYC Eats' discovery (2026-11-10); Google listing '72nd Eatery'."
   },
+  "All American Bagel & Barista II": {
+    "place_id": "ChIJqRa9YRNowokRBv0eXtBGAlc",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'All American Bagel & Barista II'."
+  },
+  "Apollo Bagels": {
+    "place_id": "ChIJqZ53gFNZwokRICyLDbgqaYQ",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Apollo Bagels'."
+  },
   "Avenue U Bagels": {
     "place_id": "ChIJ39pFXPhEwokR7UqNEf0Vec4",
-    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Avenue U Bagels'."
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Avenue U Bagels'."
   },
-  "Bagel Boy": {
+  "Avenue x Bagels Deli": {
+    "place_id": "ChIJJZVr8PlFwokR6OqADD34X4Q",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Avenue x Bagels Deli'."
+  },
+  "B&B BAGELS": {
+    "place_id": "ChIJEZX9m-tZwokRzZSDnVOM87U",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'B&B BAGELS'."
+  },
+  "Bagel Blvd": {
+    "place_id": "ChIJ1QqKirFhwokRDh-GngA-S9k",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Bagel Blvd'."
+  },
+  "Bagel Boy (Bay Ridge)": {
+    "place_id": "ChIJl6k3UV9FwokRZyl6PZYsuw4",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Bagel Boy'."
+  },
+  "Bagel Boy (Sheepshead Bay-Manhattan Beach-Gerritsen Beach)": {
     "place_id": "ChIJ69hU-WNEwokR0PJNMjgucbw",
-    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Bagel Boy'."
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Bagel Boy'."
+  },
+  "Bagel Buffet": {
+    "place_id": "ChIJe5cIzpdZwokRDDFm-wU9QgI",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Bagel Buffet'."
   },
   "Bagel Chef": {
     "place_id": "ChIJEbIj9oBfwokRMJgUbLfr-MA",
-    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Bagel Chef'."
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Bagel Chef'."
   },
-  "Bagel Market": {
+  "Bagel Club": {
+    "place_id": "ChIJZ16fYXaKwokRYzDuAKbyh5A",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Bagel Club'."
+  },
+  "Bagel Corner": {
+    "place_id": "ChIJFfVIc7_zwokRCn2b4lde7Wc",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Bagel Corner'."
+  },
+  "Bagel Express": {
+    "place_id": "ChIJLfQq_QNZwokR4Dbjnl8TSyA",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Bagel Express'."
+  },
+  "Bagel Market (East Midtown-Turtle Bay)": {
+    "place_id": "ChIJpbcOgkNZwokRJH4lGcxZtCo",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Bagel Market'."
+  },
+  "Bagel Market (Financial District-Battery Park City)": {
+    "place_id": "ChIJrRXcwUBbwokRd83UgP-aKVs",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Bagel Market'."
+  },
+  "Bagel Market (Midtown-Times Square)": {
     "place_id": "ChIJU8tkECxZwokRv7giYdmwWSM",
-    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Bagel Market'."
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Bagel Market'."
   },
   "Bagel Nest": {
     "place_id": "ChIJQQiguSVbwokRcPvWYa1PVp8",
     "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Bagel Nest'."
   },
+  "Bagel Oasis": {
+    "place_id": "ChIJEzw4SLJhwokRb0q1Gw4XbdA",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Bagel Oasis'."
+  },
+  "Bagel Parlor": {
+    "place_id": "ChIJ2SLC7_eLwokRbOqR3bzP7oc",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Bagel Parlor'."
+  },
+  "Bagel Pub": {
+    "place_id": "ChIJ3ZflRRJZwokRCBM-2tpd46E",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Bagel Pub'."
+  },
+  "Bagel Shop": {
+    "place_id": "ChIJF68praVYwokR8Y_Odwdalpw",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Bagel Shop'."
+  },
+  "Bagel Shoppe": {
+    "place_id": "ChIJAWrve41hwokRXhnA0Nxuf6k",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Bagel Shoppe'."
+  },
+  "Bagel Street": {
+    "place_id": "ChIJJfo4y0FZwokRhELr3XFqFco",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Bagel Street'."
+  },
+  "Bagel Time": {
+    "place_id": "ChIJa7X7UJOKwokRhviZzk-q4vw",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Bagel Time'."
+  },
+  "Bagel to Sandwich": {
+    "place_id": "ChIJF1dhP8JZwokRQHXjYDp7-Mk",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Bagel to Sandwich'."
+  },
+  "Bagel Villa": {
+    "place_id": "ChIJyeCQZlpFwokRR4754ENFPtE",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Bagel Villa'."
+  },
+  "Bagel World Park Slope": {
+    "place_id": "ChIJ2arFs_xawokR4g6ZIE1y2EE",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Bagel World Park Slope'."
+  },
+  "Bagelette": {
+    "place_id": "ChIJ53ROTDFewokRIRiWvYXjqXs",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Bagelette'."
+  },
   "Bagels & Brew": {
     "place_id": "ChIJY4a69zxfwokRMcLoRlzUNRE",
     "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Bagels & Brew'."
   },
+  "Bagels & Co": {
+    "place_id": "ChIJoWVpv4hYwokRkfWb72Wa6nQ",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Bagels & Co'."
+  },
+  "Bagels & Co.": {
+    "place_id": "ChIJWVzGIptZwokRiqfqoWYhnGE",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Bagels & Co.'."
+  },
+  "Bagels & Schmear": {
+    "place_id": "ChIJ1eONgadZwokROMmId09lozY",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Bagels & Schmear'."
+  },
+  "Bagels and Cream": {
+    "place_id": "ChIJcZdrGWL1wokRbO-wVe8HdDY",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Bagels and Cream'."
+  },
   "Bagels N’ More": {
     "place_id": "ChIJcTN9LCtFwokR0hxZ4bVXwDM",
-    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Bagels N’ More'."
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Bagels N’ More'."
+  },
+  "Bagels On Bartow": {
+    "place_id": "ChIJcwrYLriMwokRpPJ26LcPqJ4",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Bagels On Bartow'."
+  },
+  "Bagelworks": {
+    "place_id": "ChIJn_xme8JYwokRn7tMojU2eJ8",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Bagelworks'."
   },
   "Bagizza Bagels & Pizza": {
     "place_id": "ChIJMS2KqeVZwokRhw8iy2uJS3U",
-    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Bagizza Bagels & Pizza'."
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Bagizza Bagels & Pizza'."
   },
   "Bake a Bagel": {
     "place_id": "ChIJYXhTPpxfwokRuSz9HXkQis8",
     "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Bake a Bagel'."
   },
+  "Baker's Dozen": {
+    "place_id": "ChIJeSWgyEZZwokRtYG0hLwWBDc",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Baker's Dozen'."
+  },
   "Baker's Dozen Bagels": {
     "place_id": "ChIJt23orLxgwokRBw-h9xiR5QA",
     "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Baker's Dozen Bagels'."
   },
+  "Best Bagel & Coffee": {
+    "place_id": "ChIJex3pOaxZwokRon8dGyD7utM",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Best Bagel & Coffee'."
+  },
+  "Between the Bagel NY": {
+    "place_id": "ChIJN3cjcUdfwokRXhubFnKEnWA",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Between the Bagel NY'."
+  },
   "BK Bagels": {
     "place_id": "ChIJWSTUrQ5cwokRq8QDWX6Hq2A",
-    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'BK Bagels'."
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'BK Bagels'."
   },
   "Black Seed Bagels - Nolita": {
     "place_id": "ChIJV1BBkp1ZwokRpjqvV01uiqg",
     "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Black Seed Bagels - Nolita'."
   },
-  "Broad Nosh Bagels (Hell's Kitchen)": {
+  "BO's Bagels": {
+    "place_id": "ChIJZURcthb2wokRkboWBiPH0vE",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'BO's Bagels'."
+  },
+  "Broad Nosh Bagels (314 W 58th St)": {
+    "place_id": "ChIJbVtD_4BZwokRVJcC9hll1l8",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Broad Nosh Bagels'."
+  },
+  "Broad Nosh Bagels (877 8th Ave)": {
     "place_id": "ChIJxakiAQBZwokRNfR_SIfy7-U",
     "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Broad Nosh Bagels'."
   },
@@ -69,13 +209,21 @@
     "place_id": "ChIJvdJxMnlZwokRtH25G7vpgpg",
     "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Broad Nosh Bagels'."
   },
-  "Brooklyn Bagel & Coffee Company": {
+  "Broadway Bagel": {
+    "place_id": "ChIJpWLW2CX2wokR_tQVTsXJoio",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Broadway Bagel'."
+  },
+  "Brooklyn Bagel & Coffee Company (Chelsea-Hudson Yards)": {
     "place_id": "ChIJeVx9irpZwokRyeeh-Y43keU",
-    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Brooklyn Bagel & Coffee Company'."
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Brooklyn Bagel & Coffee Company'."
+  },
+  "Brooklyn Bagel & Coffee Company (Greenwich Village)": {
+    "place_id": "ChIJqfBiFeZZwokRZeolW6ZVboI",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Brooklyn Bagel & Coffee Company'."
   },
   "BROOKLYN BAGEL BP": {
     "place_id": "ChIJQStAF2RFwokRPuJ9qelqPQ8",
-    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'BROOKLYN BAGEL BP'."
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'BROOKLYN BAGEL BP'."
   },
   "Bunch O' Bagels": {
     "place_id": "ChIJo5NiO35bwokR73lUmJ4Z5TI",
@@ -85,13 +233,29 @@
     "place_id": "ChIJ4cLyzxJewokRa8O2Sjc0Les",
     "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Buongiorno Bagels & Café'."
   },
+  "Cropsey Bagels": {
+    "place_id": "ChIJ0eLPPbJFwokRVIJ4rkT85MU",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Cropsey Bagels'."
+  },
   "Dyker Park Bagels": {
     "place_id": "ChIJHRUJ92ZFwokRxweGBVGr83Y",
-    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Dyker Park Bagels'."
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Dyker Park Bagels'."
   },
-  "Ess-a-Bagel": {
+  "Empire Bagels": {
+    "place_id": "ChIJVZ1xeVeLwokR_F-3yhTGZi8",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Empire Bagels'."
+  },
+  "Ess-a-Bagel (Midtown South-Flatiron-Union Square)": {
+    "place_id": "ChIJ_Tdk93dZwokRNLDg-X91U7s",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Ess-a-Bagel'."
+  },
+  "Ess-a-Bagel (Stuyvesant Town-Peter Cooper Village)": {
     "place_id": "ChIJw1tqJgtZwokRqQLff0JEDQU",
-    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Ess-a-Bagel'."
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Ess-a-Bagel'."
+  },
+  "Ess-a-Bagel Time Out Market New York": {
+    "place_id": "ChIJUQobIldbwokRVf1P1kqypSI",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Ess-a-Bagel Time Out Market New York'."
   },
   "Fallsburg Bagels + Cafe": {
     "place_id": "ChIJ1dH0EipFwokRdriUtzRbz6I",
@@ -99,23 +263,71 @@
   },
   "Gourmet Bagel": {
     "place_id": "ChIJmb7MSulYwokR7nq1BSYExfU",
-    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Gourmet Bagel'."
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Gourmet Bagel'."
+  },
+  "H & L Bagels": {
+    "place_id": "ChIJ7_q38YpPwokRkCP4WrrKyyE",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'H & L Bagels'."
+  },
+  "Have A Bagel on Bushwick Ave.": {
+    "place_id": "ChIJJxz28pRbwokRQysP_HTDh6c",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Have A Bagel on Bushwick Ave.'."
+  },
+  "Have A Bagel on Havemeyer": {
+    "place_id": "ChIJ3U0DZOBbwokRlqWN2iX_Bfs",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Have A Bagel on Havemeyer'."
+  },
+  "Heaven's Hot Bagels": {
+    "place_id": "ChIJC50JF4JZwokRNEtnmQP0MD4",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Heaven's Hot Bagels'."
+  },
+  "Heena Bagel": {
+    "place_id": "ChIJGR_cOZ5gwokRemF8FJ6Cltw",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Heena Bagel'."
+  },
+  "Hillside Hot Bagels Inc.": {
+    "place_id": "ChIJrV7dn3dhwokR__SFiS_a4K4",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Hillside Hot Bagels Inc.'."
   },
   "Holesome Bagels": {
     "place_id": "ChIJ2VXY1XhbwokRomMvLmlzrNc",
     "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Holesome Bagels'."
   },
-  "Hot Bagel": {
+  "Hot Bagel (Bay Ridge)": {
+    "place_id": "ChIJbW9IDldFwokRIHbjVkundWo",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Hot Bagel'."
+  },
+  "Hot Bagel (Kensington)": {
     "place_id": "ChIJzadFOs1EwokRp54uprxaKuU",
     "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Hot Bagel'."
+  },
+  "Hot Bagels (Borough Park)": {
+    "place_id": "ChIJOTb__ixFwokRkVIVMM3TYzU",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Hot Bagels'."
+  },
+  "Hot Bagels (South Williamsburg)": {
+    "place_id": "ChIJF16ojt1bwokRDkvLiwoO0oM",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Hot Bagels'."
+  },
+  "Hot Bagels (Spring Creek-Starrett City)": {
+    "place_id": "ChIJg1jVjeJcwokRS-Q6WQG0Rm4",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Hot Bagels'."
+  },
+  "Hot Bagels and Bialys": {
+    "place_id": "ChIJ39ZnouxEwokRxbg9kSR4WDw",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Hot Bagels and Bialys'."
   },
   "House Of Bagels": {
     "place_id": "ChIJg0eYdXA_wokRaBGUp_1Rsx4",
     "note": "From NYC Eats' discovery (2026-11-09); Google listing 'House Of Bagels'."
   },
+  "Hudson Bagel": {
+    "place_id": "ChIJDwDR4SdZwokRh7W5U9HOtds",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Hudson Bagel'."
+  },
   "Jerusalem Bagels": {
     "place_id": "ChIJTRQQkFlfwokRn-dljIaYti4",
-    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Jerusalem Bagels'."
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Jerusalem Bagels'."
   },
   "Jewel Bagels": {
     "place_id": "ChIJc7y7EYRhwokRPrAKE2ZIjn0",
@@ -125,65 +337,213 @@
     "place_id": "ChIJfXcTGaVZwokR39zBQebMq3w",
     "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Johny's Luncheonette'."
   },
+  "Knickerbocker Bagel": {
+    "place_id": "ChIJIzLpnxtcwokRalLGy8ERPgo",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Knickerbocker Bagel'."
+  },
   "Kosher Bagel Hole": {
     "place_id": "ChIJgwVZDcZEwokR6ynFoZpuo3g",
-    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Kosher Bagel Hole'."
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Kosher Bagel Hole'."
+  },
+  "Kossar's Bagels & Bialys": {
+    "place_id": "ChIJBU-zddJZwokRzALNfOns9GA",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Kossar's Bagels & Bialys'."
+  },
+  "La Bagel Delight": {
+    "place_id": "ChIJy46jOQdbwokR8XmZzbe0Gp8",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'La Bagel Delight'."
+  },
+  "La Bagel Delight at Dumbo": {
+    "place_id": "ChIJZdL64zNawokRe8OqRGohG-I",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'La Bagel Delight at Dumbo'."
   },
   "La Luna Cafe": {
     "place_id": "ChIJQWHndhVfwokRAjU0yO4N9Xc",
     "note": "From NYC Eats' discovery (2026-11-10); Google listing 'La Luna Cafe'."
   },
+  "Lamar's Bagel Express": {
+    "place_id": "ChIJtXZvQClawokRK-ve8DefqgI",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Lamar's Bagel Express'."
+  },
+  "Leo's Bagels": {
+    "place_id": "ChIJST0cgRZawokRZcRLEH3ylJ0",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Leo's Bagels'."
+  },
+  "Leon's Bagels": {
+    "place_id": "ChIJ0aa1sGdZwokR9Ogrc8-NTSI",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Leon's Bagels'."
+  },
+  "Liberty Bagels 5th Ave": {
+    "place_id": "ChIJqemDmPpYwokRsYFd0S9ybsY",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Liberty Bagels 5th Ave'."
+  },
+  "Liberty Bagels Flatiron": {
+    "place_id": "ChIJkQXR6_1ZwokRntaNIf5OLIM",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Liberty Bagels Flatiron'."
+  },
+  "Liberty Bagels Jackson Heights": {
+    "place_id": "ChIJxzXDzO5fwokRK6GqFDGnjpw",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Liberty Bagels Jackson Heights'."
+  },
   "Liberty Bagels Midtown": {
     "place_id": "ChIJEWqQDLJZwokR8K5wVBL9n6g",
-    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Liberty Bagels Midtown'."
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Liberty Bagels Midtown'."
+  },
+  "Liberty Bagels Wall Street": {
+    "place_id": "ChIJ35v6gWhbwokRtML3ayG89_M",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Liberty Bagels Wall Street'."
+  },
+  "LIC Bagel": {
+    "place_id": "ChIJQ36cDS5fwokRrjTl-vTYKPE",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'LIC Bagel'."
+  },
+  "LIC Bagels & Deli": {
+    "place_id": "ChIJ4c7wULlZwokR3bVocv0INKk",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'LIC Bagels & Deli'."
+  },
+  "Line Bagels": {
+    "place_id": "ChIJ1aH_4vZawokRPuEAlys_VSM",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Line Bagels'."
+  },
+  "Lots O Bagels": {
+    "place_id": "ChIJUeWfNzdfwokRLapkzqlHHm4",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Lots O Bagels'."
+  },
+  "Lula Bagel": {
+    "place_id": "ChIJxSNR0ndbwokRfhim8nCj7yE",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Lula Bagel'."
+  },
+  "Main Street Bagels": {
+    "place_id": "ChIJkQSuYIxgwokRuQGlHMmfHv4",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Main Street Bagels'."
   },
   "Metro Bagel & Cafe": {
     "place_id": "ChIJLzK-sbJawokRsqw0CUYHm8Y",
-    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Metro Bagel & Cafe'."
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Metro Bagel & Cafe'."
   },
   "Modern Bread and Bagel": {
     "place_id": "ChIJAc9IDW5ZwokR18hDD6ev_j0",
     "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Modern Bread and Bagel'."
   },
+  "Moses Bagels & More": {
+    "place_id": "ChIJ-75jHvbzwokRa3ux4FJ3tb8",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Moses Bagels & More'."
+  },
+  "My Favorite Bagel": {
+    "place_id": "ChIJ43pllJhEwokRLeqpJKAAnQk",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'My Favorite Bagel'."
+  },
+  "New York City Bagel & Coffee House (Astoria (Central))": {
+    "place_id": "ChIJ4aYs5N9fwokRIV0yTCCWOxM",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'New York City Bagel & Coffee House'."
+  },
+  "New York City Bagel & Coffee House (Astoria (East)-Woodside (North))": {
+    "place_id": "ChIJ97BgiDtfwokRsbkP6Vl1seY",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'New York City Bagel & Coffee House'."
+  },
+  "New York City Bagel & Coffee House (Astoria (North)-Ditmars-Steinway)": {
+    "place_id": "ChIJU6yltUJfwokR6DH2ey18Jyk",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'New York City Bagel & Coffee House'."
+  },
+  "NY Bagels & Cafe": {
+    "place_id": "ChIJb2Tugw9ZwokRKiAKC9pa_fY",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'NY Bagels & Cafe'."
+  },
+  "NY Jumbo Bagels": {
+    "place_id": "ChIJI9IJoOZYwokRkmkmNAZd2uo",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'NY Jumbo Bagels'."
+  },
   "Oh Bagel Coney": {
     "place_id": "ChIJNeSPzsFEwokRLwNoI8esHPQ",
-    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Oh Bagel Coney'."
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Oh Bagel Coney'."
+  },
+  "Oh!Bagels Cafe": {
+    "place_id": "ChIJUx_lDRtgwokRBX1rXd_Sji0",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Oh!Bagels Cafe'."
   },
   "Pio Bagel On 9th": {
     "place_id": "ChIJAU8dFZZZwokRCjj6ZXJNJL0",
     "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Pio Bagel On 9th'."
   },
+  "Pio Bagel West": {
+    "place_id": "ChIJl0MIrAtZwokRELKi45Fr-DI",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Pio Bagel West'."
+  },
   "PIZZA DAA ROMA & BAGEL": {
     "place_id": "ChIJlT-4UJlZwokRawkaQx2E_go",
     "note": "From NYC Eats' discovery (2026-11-10); Google listing 'PIZZA DAA ROMA & BAGEL'."
   },
+  "Pop's Bagels Nolita": {
+    "place_id": "ChIJjfKKlqRZwokRe2ZxAJAra6U",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Pop's Bagels Nolita'."
+  },
   "PopUp Bagels": {
     "place_id": "ChIJ58vUWgBZwokRga4RI8rgLzk",
-    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'PopUp Bagels'."
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'PopUp Bagels'."
   },
   "Rego Bagel": {
     "place_id": "ChIJqZHDiDdewokRcygQwHlzrsI",
-    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Rego Bagel'."
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Rego Bagel'."
   },
   "Rico Bagel": {
     "place_id": "ChIJ9awWRrBZwokR8XXD6Dy_XKM",
     "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Rico Bagel'."
   },
+  "Riverdale Bagels": {
+    "place_id": "ChIJGVrog07ywokRAyLIGKbiqbo",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Riverdale Bagels'."
+  },
   "Rocco's Bagels, Deli & Grill": {
     "place_id": "ChIJE3KpGkdEwokR6BpozLmrGAk",
     "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Rocco's Bagels, Deli & Grill'."
+  },
+  "Rolen Bagels": {
+    "place_id": "ChIJdSr3ur7zwokRm4Ww3ApfLh0",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Rolen Bagels'."
+  },
+  "Sam's Bagels": {
+    "place_id": "ChIJLVtn9ltFwokROxjzaI3ykZs",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Sam's Bagels'."
   },
   "Schmearable": {
     "place_id": "ChIJq71XdEFZwokRmp3_QxaQixI",
     "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Schmearable'."
   },
+  "SHM Bagel & Coffee Shop": {
+    "place_id": "ChIJjZqRim9ZwokRPzpWXhhBtow",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'SHM Bagel & Coffee Shop'."
+  },
+  "Simon's Deli & Bagels": {
+    "place_id": "ChIJFeYAVYD0wokRt7k1g3HhgB4",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Simon's Deli & Bagels'."
+  },
+  "Simply Nova": {
+    "place_id": "ChIJl7zha7BZwokR5DXf9UAP0u4",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Simply Nova'."
+  },
+  "Slim’s BAYSIDE": {
+    "place_id": "ChIJW6uV6p8s6IkRdP87ClW7Ip8",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Slim’s BAYSIDE'."
+  },
   "Sunset Bagels": {
     "place_id": "ChIJ__-z2zRbwokR5izPAT5RiDE",
     "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Sunset Bagels'."
   },
+  "Tal Bagels (Gramercy)": {
+    "place_id": "ChIJ3-FMJgtZwokRRNr94DCaNYA",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Tal Bagels'."
+  },
+  "Tal Bagels (Upper East Side-Carnegie Hill)": {
+    "place_id": "ChIJKdPk94pZwokR_jyn5pfUEU4",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Tal Bagels'."
+  },
   "Terrace Bagels": {
     "place_id": "ChIJTfuBbx5bwokRQ20HeUMlKM0",
-    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Terrace Bagels'."
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Terrace Bagels'."
+  },
+  "The Bagel Spot": {
+    "place_id": "ChIJY3pNiS9ewokRbdqALE7Ivs8",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'The Bagel Spot'."
   },
   "The Brothers Bagels": {
     "place_id": "ChIJD4EjOURFwokRLu9hiNJaUwA",
@@ -193,8 +553,40 @@
     "place_id": "ChIJXWy__zlfwokRCsBLHuhJ554",
     "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Toast & Roast Bagels and Coffee'."
   },
-  "Utopia Bagels": {
+  "Tompkins Square Bagels | East Village Bagels": {
+    "place_id": "ChIJE6gmLnZZwokR29K3YdImdPM",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Tompkins Square Bagels | East Village Bagels'."
+  },
+  "Tompkins Square Bagels | Union Square Bagel Shop": {
+    "place_id": "ChIJzwWrMERZwokRQCnh5f76xIE",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Tompkins Square Bagels | Union Square Bagel Shop'."
+  },
+  "Utopia Bagels (Bay Terrace-Clearview)": {
     "place_id": "ChIJzQo92mGKwokRKkozpRqTV-g",
     "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Utopia Bagels'."
+  },
+  "Utopia Bagels (Murray Hill-Kips Bay)": {
+    "place_id": "ChIJUZrwln1ZwokRnl8-cXUsl70",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Utopia Bagels'."
+  },
+  "Williamsburg Bagel": {
+    "place_id": "ChIJF2jlH5ZbwokRLefUGO7SwHs",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Williamsburg Bagel'."
+  },
+  "Williamsburg Bagel & Bakery - Kosher": {
+    "place_id": "ChIJU-xnqKNbwokRXIdbcvl0Gj8",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Williamsburg Bagel & Bakery - Kosher'."
+  },
+  "Wow Bagel": {
+    "place_id": "ChIJdQPhDoJewokRDQODYmfcGcs",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Wow Bagel'."
+  },
+  "Zee Bagels": {
+    "place_id": "ChIJ22Aex4REwokRs_hYs-90YWs",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Zee Bagels'."
+  },
+  "Zucker's Bagels & Smoked Fish": {
+    "place_id": "ChIJ62nM3QNZwokRWWHv0RRGp1U",
+    "note": "From NYC Eats' discovery (2026-12-08); Google listing 'Zucker's Bagels & Smoked Fish'."
   }
 }
