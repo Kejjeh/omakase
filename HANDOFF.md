@@ -2,6 +2,16 @@
 
 Read `CLAUDE.md` first (commands, gotchas, model routing). This file is what's done, what's broken, and what to do next.
 
+## New NYC lists: pizza, ramen, bagels, dim sum (2026-12-08)
+
+Built by `python scripts/import_from_nyc_eats.py --all` from a local nyc-eats checkout (ADR 0008), then `run.py --all`. **No Google call was made.** 877 pizza, 128 ramen, 48 bagels and 88 dim sum rows, every Google match trusted, no collisions. Dashboards at `docs/<cuisine>/`, cards on the landing page. Their price, walk-time, subtype and vintage filters are hidden: there is no data behind them yet (Google gives a price level, shown in the Price column).
+
+Next, in order:
+- **Infatuation for the four lists.** `python scripts/step2b_fetch_infatuation.py --cuisine pizza` (free). The cloud sandbox cannot reach theinfatuation.com; run it on the PC. Most rows will have no review, which is expected.
+- **Widen bagels.** Add a bagel theme to nyc-eats' discovery (billed, inside the free cap, owner OK first), then re-import.
+- **Owner curation.** Google types put a few chains on lists (P.F. Chang's on dim sum). Rule them off with `EXCLUDED_PLACE_IDS` in the importer, not by editing `restaurants.json`.
+- Re-run the import after each nyc-eats monthly refresh.
+
 ## Done and working
 
 - Full pipeline for all 4 cuisines: `python scripts/run.py --all` completes in seconds; regenerates scored JSON, dashboard `data.json`, and root Excel files. Verified 2026-09-01.

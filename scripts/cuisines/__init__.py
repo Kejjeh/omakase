@@ -6,6 +6,7 @@ from scripts.cuisines.italian import ItalianCuisine
 from scripts.cuisines.kensington import KensingtonCuisine
 from scripts.cuisines.omakase import OmakaseCuisine
 from scripts.cuisines.philly import PhillyCuisine
+from scripts.cuisines.seeded import BagelsCuisine, DimSumCuisine, PizzaCuisine, RamenCuisine
 
 
 class Cuisine(Protocol):
@@ -24,6 +25,10 @@ _REGISTRY: dict[str, type] = {
     ItalianCuisine.name: ItalianCuisine,
     PhillyCuisine.name: PhillyCuisine,
     KensingtonCuisine.name: KensingtonCuisine,
+    PizzaCuisine.name: PizzaCuisine,
+    RamenCuisine.name: RamenCuisine,
+    BagelsCuisine.name: BagelsCuisine,
+    DimSumCuisine.name: DimSumCuisine,
 }
 
 
@@ -33,4 +38,5 @@ def get_cuisine(name: str) -> Cuisine:
     return _REGISTRY[name]()
 
 
-__all__ = ["Cuisine", "OmakaseCuisine", "ItalianCuisine", "PhillyCuisine", "KensingtonCuisine", "get_cuisine"]
+__all__ = ["Cuisine", "OmakaseCuisine", "ItalianCuisine", "PhillyCuisine", "KensingtonCuisine",
+           "PizzaCuisine", "RamenCuisine", "BagelsCuisine", "DimSumCuisine", "get_cuisine"]

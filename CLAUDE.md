@@ -2,13 +2,13 @@
 
 ## What this is
 
-A data pipeline that ranks restaurants per cuisine (`omakase`, `italian` in NYC; `philly`, `kensington` in Philadelphia) by blending Google/Yelp/Infatuation ratings — Wilson-lower-bounded, weighted 0.35/0.45/0.20 — plus a price-adjusted value score, publishing a static dashboard per cuisine (`docs/`, GitHub Pages) and an Excel file per cuisine at the repo root. Python 3.13, no database, no web framework: every input and cache is committed JSON. **Current state: working.** Read `HANDOFF.md` for what's in progress and what to do next. Read `GLOSSARY.md` for the domain glossary — use its terms exactly.
+A data pipeline that ranks restaurants per cuisine (`omakase`, `italian`, `pizza`, `ramen`, `bagels`, `dimsum` in NYC; `philly`, `kensington` in Philadelphia) by blending Google/Yelp/Infatuation ratings — Wilson-lower-bounded, weighted 0.35/0.45/0.20 — plus a price-adjusted value score, publishing a static dashboard per cuisine (`docs/`, GitHub Pages) and an Excel file per cuisine at the repo root. Python 3.13, no database, no web framework: every input and cache is committed JSON. **Current state: working.** Read `HANDOFF.md` for what's in progress and what to do next. Read `GLOSSARY.md` for the domain glossary — use its terms exactly.
 
 ## Commands (all verified from repo root)
 
 ```bash
 pip install -r requirements.txt          # pandas, openpyxl, requests, beautifulsoup4, pytest
-python -m pytest tests/ -q               # ~2.7s. Expect: 240 passed, 6 skipped
+python -m pytest tests/ -q               # ~6s. Expect: 427 passed, 14 skipped
 python scripts/run.py --all              # rebuild all cuisines (score + write json/dashboard/excel)
 python scripts/run.py --cuisine italian --steps score   # one cuisine, no file writes
 python -m http.server -d docs 8000       # view dashboards; file:// does NOT work (ADR 0002)
@@ -41,14 +41,15 @@ Yelp has no fetcher: refresh is manual, via a deep-research session using `Yelp_
 | `scripts/data/<cuisine>/` | committed inputs and caches (restaurants.json, *_cache.json, place_id_overrides.json, user_state.json) |
 | `docs/<cuisine>/` | dashboard `index.html` + generated `data.json` |
 | `docs/family.js` | badges from the owner's other sites + `#place=<place_id>` links, from nyc-deals' `links.json`; copied identically from nyc-deals. `data.json` carries `place_id` for trusted Google matches only |
-| `docs/adr/` | 7 ADRs — read the relevant one BEFORE touching anything it covers |
+| `scripts/import_from_nyc_eats.py` | seeds pizza/ramen/bagels/dimsum from a local nyc-eats checkout's `data/places.json`: no Google call (ADR 0008). Rewrites those four lists' rows, Google cache and pins |
+| `docs/adr/` | 8 ADRs — read the relevant one BEFORE touching anything it covers |
 
 ## Conventions and gotchas
 
 - **Restaurants are keyed by `name`** — the join key across every cache. A shared `place_id` between two rows means a wrong Google match; `run.py` warns on every run. **There are no collisions today and `--strict` exits 0** — use it as the standard check. The 3 long-standing omakase groups were resolved 2026-11-07 on the owner's ruling (see HANDOFF.md). Two were genuine duplicate rows and were deleted; the third was **not** a duplicate — "Unique Omakase" is a distinct, now-closed restaurant whose name search fell through to its neighbour, and it is now a null pin. If a new collision appears, diagnose each group before assuming duplication: a shared `place_id` proves one of the rows is mismatched, not that the rows are the same restaurant.
 - **Never hand-edit generated files**: `scored_restaurants.json`, `docs/*/data.json`, `*_Ratings.xlsx`.
 - **The dashboard JavaScript has tests.** `tests/dashboard/` lifts functions out of the shipped `docs/<cuisine>/index.html` and runs them under the `node` on PATH (no JS runner, no new dependency; the tests skip if `node` is missing). `jsharness.py` does the extracting; the two test modules cover the headline stats and the filter/empty-state/chart-failure paths. Editing that HTML can therefore fail pytest — which is the point.
-- **Inclusion source of truth differs by cuisine**: omakase = `scripts/data/omakase/master.xlsx` via step1; the other three = their `restaurants.json` directly (no master.xlsx exists for them).
+- **Inclusion source of truth differs by cuisine**: omakase = `scripts/data/omakase/master.xlsx` via step1; pizza/ramen/bagels/dimsum = `import_from_nyc_eats.py` (never hand-edit their `restaurants.json`, `ratings_cache.json` or pins; rule a place off with `EXCLUDED_PLACE_IDS`); the rest = their `restaurants.json` directly.
 - **Pins**: `place_id_overrides.json` makes a Google lookup deterministic. Every pin needs a `note` (test-enforced). A `null` pin means "no Google listing exists; do not search" (Masa). See ADR 0006.
 - **An untrusted Google match contributes no rating.** Trust gating covers the Reading, not just the derived fields: a wrong-business match's rating is withheld from the composite and the remaining sources renormalize, with the reason carried onto the record (`excluded_sources`), the run log, the dashboards and the Excel file. 26 readings are excluded across the 4 cuisines today and 8 rows are left with no trusted source as a result — that is expected output, not a regression. See ADR 0007.
 - **`closed_override` always beats Google's status**; fields from an untrusted Places match derive nothing. Deriving over an override reopened 7 genuinely closed restaurants once. See ADR 0005.
@@ -75,9 +76,9 @@ Load these with the Skill tool when the situation comes up; the user does not ne
 
 ## Before you finish any task
 
-1. `python -m pytest tests/ -q` → `240 passed, 6 skipped` (more passed is fine if you added tests).
+1. `python -m pytest tests/ -q` → `427 passed, 14 skipped` (more passed is fine if you added tests).
    CI (`.github/workflows/tests.yml`) runs the same command on every push to `main` and every PR.
-2. `python scripts/run.py --all --strict` → exits 0 and prints **no** collision report. The `excluded:` / `no trusted source left for` lines are normal output (ADR 0007): expect `18 / 6 / 2 / 0` excluded and `7 / 0 / 1 / 0` with no trusted source, for omakase / italian / philly / kensington. Check the counts didn't move unless you meant them to.
+2. `python scripts/run.py --all --strict` → exits 0 and prints **no** collision report. The `excluded:` / `no trusted source left for` lines are normal output (ADR 0007): expect `18 / 6 / 2 / 0` excluded and `7 / 0 / 1 / 0` with no trusted source, for omakase / italian / philly / kensington, and no `excluded:` line at all for pizza / ramen / bagels / dimsum (877 / 128 / 48 / 88 rows). Check the counts didn't move unless you meant them to.
 3. `git diff --stat` → only files you meant to change, plus possible `.xlsx` churn.
 
 ## Model routing

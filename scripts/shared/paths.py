@@ -19,7 +19,7 @@ import os, pathlib
 PROJECT_ROOT = pathlib.Path(__file__).resolve().parent.parent.parent
 
 # Supported cuisines (extend as new ones are added)
-CUISINES = ["omakase", "italian", "philly", "kensington"]
+CUISINES = ["omakase", "italian", "philly", "kensington", "pizza", "ramen", "bagels", "dimsum"]
 DEFAULT_CUISINE = "omakase"
 
 
