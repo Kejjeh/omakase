@@ -43,6 +43,10 @@ CATEGORY_TERMS_BY_CUISINE = {
     "italian": (),
     "philly": (),
     "kensington": (),
+    "pizza": ("pizza", "pizzeria"),
+    "ramen": ("ramen",),
+    "bagels": ("bagels",),
+    "dimsum": (),
 }
 CATEGORY_TERMS = CATEGORY_TERMS_BY_CUISINE.get(CUISINE, ())
 HEADERS = {
