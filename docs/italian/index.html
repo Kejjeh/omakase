@@ -10,7 +10,7 @@
 <meta name="theme-color" content="#F7F3EC" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1a1612" media="(prefers-color-scheme: dark)">
 <title>The Italian Report</title>
-<script src="../family.js"></script>
+<script src="../family.js?v=4"></script>
 <link rel="stylesheet" href="../map.css?v=1">
 <script src="../map.js?v=1"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js">
@@ -576,6 +576,15 @@ tbody tr:hover {
     padding: 0 15px 30px;
   }
 }
+footer.family {
+  text-align: center;
+  font-size: 0.75rem;
+  line-height: 1.6;
+  color: var(--text-dim);
+  padding: 30px 20px;
+  border-top: 1px solid var(--border);
+}
+footer.family a { color: var(--text-secondary); }
 </style>
 </head>
 <body>
@@ -697,6 +706,8 @@ tbody tr:hover {
 </div>
 
 </div>
+
+<footer class="family"><a href="../">All cuisine rankings</a> · Also in this family: <a href="https://kejjeh.github.io/nyc-food/">NYC Food</a> (every site, one page per neighborhood) · <a href="https://kejjeh.github.io/nyc-eats/">NYC Eats</a> (the wider guide to the four boroughs) · <a href="https://kejjeh.github.io/nyc-restaurants/">Award roster</a> (every Michelin, James Beard and NYT pick) · <a href="https://kejjeh.github.io/nyc-restaurants/restaurant-week.html">Restaurant Week</a> (the prix-fixe value dashboard) · <a href="https://kejjeh.github.io/nyc-deals/">NYC Deals</a> (cheap set menus and happy hours) · <a href="https://kejjeh.github.io/nyc-health-grades/">Health grades</a> (the city's inspection grade for each restaurant).</footer>
 
 <script>
 
