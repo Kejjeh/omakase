@@ -11,3 +11,5 @@ research_input/italian/raw_research.md
 final_docs/
 __pycache__/
 .pytest_cache/
+docs/subway.json
+docs/vendor/

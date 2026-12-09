@@ -57,6 +57,8 @@ class SeededCuisine:
             # The key the owner's other sites share (nyc-deals ADR 0003); published
             # only for a trusted Google match (pipeline.write_dashboard_data).
             "place_id",
+            # Where the map puts the row; published only for a trusted Google match, like place_id.
+            "lat", "lng",
             "visited", "friend_suggested",
             "subway_walk_min", "nearest_456",
             "value_score", "rating_percentile", "value_percentile",

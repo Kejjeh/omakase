@@ -2,6 +2,10 @@
 
 Read `CLAUDE.md` first (commands, gotchas, model routing). This file is what's done, what's broken, and what to do next.
 
+## Map on every NYC dashboard (2026-12-09)
+
+Each NYC dashboard has a Map section under the chart: OpenStreetMap tiles (free, no key), Google's map or both side by side, the MTA subway, Near me, and a card per dot with "Show in the table" (`#place=`) and a Google Maps link. Dots are coloured by Rating Percentile (top 10%, top 25%, the rest, unrated, visited). **No Google call was made:** every trusted Google match already had coordinates in `ratings_cache.json`; `data.json` now publishes `lat`/`lng` for those and null for the rest (the same rule as `place_id`). Rows left off the map are counted under it: 25 omakase and 7 italian rows have no trusted match today (ADR 0007). Philly and Kensington have no dashboard and no map. The Google map uses nyc-deals' referrer-locked browser key, so it only draws on kejjeh.github.io (and is refused on localhost:8000).
+
 ## New NYC lists: pizza, ramen, bagels, dim sum (2026-12-08)
 
 Built by `python scripts/import_from_nyc_eats.py --all` from a local nyc-eats checkout (ADR 0008), then `run.py --all`. **No Google call was made.** 877 pizza, 128 ramen, 48 bagels and 88 dim sum rows, every Google match trusted, no collisions. Dashboards at `docs/<cuisine>/`, cards on the landing page. Their price, walk-time, subtype and vintage filters are hidden: there is no data behind them yet (Google gives a price level, shown in the Price column).

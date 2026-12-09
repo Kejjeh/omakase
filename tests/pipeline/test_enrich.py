@@ -375,3 +375,28 @@ def test_an_asserted_closure_survives_google_having_no_opinion():
     r = _enrich_one(cuisine, {"name": "R1"}, trusted=False)
 
     assert r["closed"] is True
+
+
+def test_dashboard_data_publishes_coordinates_only_for_a_trusted_google_match(tmp_path):
+    """The map plots data.json's lat/lng. An untrusted match's coordinates are a
+    different business's (ADR 0007), so publishing them would put the row's dot on
+    that other restaurant's door, the same reason its place_id is withheld."""
+    from scripts.pipeline import write_dashboard_data
+
+    class _DashCuisine:
+        name = "test"
+        def dashboard_fields(self):
+            return ["name", "place_id", "lat", "lng"]
+
+    enriched = [
+        {"name": "Trusted", "google_trusted": True, "place_id": "p1", "lat": 40.7, "lng": -73.9},
+        {"name": "Wrong match", "google_trusted": False, "place_id": "p2", "lat": 40.8, "lng": -73.8},
+        {"name": "No listing", "google_trusted": None, "place_id": None, "lat": None, "lng": None},
+    ]
+    out_path = tmp_path / "data.json"
+    write_dashboard_data(_DashCuisine(), enriched, out_path=out_path)
+    data = {r["name"]: r for r in json.loads(out_path.read_text(encoding="utf-8"))}
+
+    assert (data["Trusted"]["lat"], data["Trusted"]["lng"]) == (40.7, -73.9)
+    assert data["Wrong match"] == {"name": "Wrong match", "place_id": None, "lat": None, "lng": None}
+    assert data["No listing"]["lat"] is None
