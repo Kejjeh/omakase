@@ -8,7 +8,7 @@ A data pipeline that ranks restaurants per cuisine (`omakase`, `italian`, `pizza
 
 ```bash
 pip install -r requirements.txt          # pandas, openpyxl, requests, beautifulsoup4, pytest
-python -m pytest tests/ -q               # ~6s. Expect: 430 passed, 14 skipped
+python -m pytest tests/ -q               # ~6s. Expect: 450 passed, 14 skipped
 python scripts/run.py --all              # rebuild all cuisines (score + write json/dashboard/excel)
 python scripts/run.py --cuisine italian --steps score   # one cuisine, no file writes
 python -m http.server -d docs 8000       # view dashboards; file:// does NOT work (ADR 0002)
@@ -40,6 +40,7 @@ Yelp has no fetcher: refresh is manual, via a deep-research session using `Yelp_
 | `scripts/shared/google_ledger.py` | counts every billed Places call in the ledger shared with nyc-restaurants and nyc-eats (`~/.nyceats/quota_ledger.json`); stops at 950 per SKU per month |
 | `scripts/data/<cuisine>/` | committed inputs and caches (restaurants.json, *_cache.json, place_id_overrides.json, user_state.json) |
 | `docs/<cuisine>/` | dashboard `index.html` + generated `data.json` |
+| `docs/map.js`, `docs/map.css` | the map under each NYC dashboard (free OpenStreetMap / Google / side by side, MTA subway, click a dot for its card), ported from nyc-deals; pure parts tested in `tests/dashboard/test_dashboard_map.py`. Plots `data.json`'s `lat`/`lng`, published for trusted Google matches only. `docs/vendor/leaflet-1.9.4/`, `docs/subway.json`, `docs/google-map.html` and `docs/google-map.js` are copied unchanged from nyc-deals: keep them identical there and in nyc-eats |
 | `docs/family.js` | badges from the owner's other sites + `#place=<place_id>` links, from nyc-deals' `links.json`; copied identically from nyc-deals. `data.json` carries `place_id` for trusted Google matches only |
 | `scripts/import_from_nyc_eats.py` | seeds pizza/ramen/bagels/dimsum from a local nyc-eats checkout's `data/places.json`: no Google call (ADR 0008). Rewrites those four lists' rows, Google cache and pins |
 | `docs/adr/` | 8 ADRs — read the relevant one BEFORE touching anything it covers |
@@ -76,7 +77,7 @@ Load these with the Skill tool when the situation comes up; the user does not ne
 
 ## Before you finish any task
 
-1. `python -m pytest tests/ -q` → `430 passed, 14 skipped` (more passed is fine if you added tests).
+1. `python -m pytest tests/ -q` → `450 passed, 14 skipped` (more passed is fine if you added tests).
    CI (`.github/workflows/tests.yml`) runs the same command on every push to `main` and every PR.
 2. `python scripts/run.py --all --strict` → exits 0 and prints **no** collision report. The `excluded:` / `no trusted source left for` lines are normal output (ADR 0007): expect `18 / 6 / 2 / 0` excluded and `7 / 0 / 1 / 0` with no trusted source, for omakase / italian / philly / kensington, and no `excluded:` line at all for pizza / ramen / bagels / dimsum (877 / 128 / 48 / 88 rows). Check the counts didn't move unless you meant them to.
 3. `git diff --stat` → only files you meant to change, plus possible `.xlsx` churn.

@@ -337,9 +337,13 @@ def write_dashboard_data(cuisine, enriched: list[dict], out_path: str | Path | N
     # A place_id from an untrusted Google match names a different business (ADR 0007).
     # Published, it would pull that business's badges from the owner's other sites onto
     # this row and answer their #place= links for it, so it is withheld.
+    # Its coordinates are that other business's too, so the map leaves the row off.
     for row, r in zip(rows, enriched):
-        if "place_id" in row and not r.get("google_trusted"):
-            row["place_id"] = None
+        if r.get("google_trusted"):
+            continue
+        for field in ("place_id", "lat", "lng"):
+            if field in row:
+                row[field] = None
     path = Path(out_path) if out_path else _default_dashboard_dir(cuisine) / "data.json"
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(rows, ensure_ascii=False), encoding="utf-8")

@@ -11,6 +11,8 @@
 <meta name="theme-color" content="#1a1612" media="(prefers-color-scheme: dark)">
 <title>The Ramen Report</title>
 <script src="../family.js"></script>
+<link rel="stylesheet" href="../map.css?v=1">
+<script src="../map.js?v=1"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js">
 </script>
 <style>
@@ -634,6 +636,40 @@ tbody tr:hover {
   <canvas id="chart"></canvas>
 </div>
 
+<div class="map-head">
+  <span class="section-label">Map</span>
+  <button type="button" class="rm-btn" id="map-toggle" aria-controls="map-box" aria-expanded="true">Hide map</button>
+</div>
+<section class="map-box" id="map-box" aria-label="Map">
+  <div class="tools">
+    <span class="rm-legend">
+      <span><span class="rm-dot" style="background:var(--accent-primary)"></span>Top 10%</span>
+      <span><span class="rm-dot" style="background:var(--accent-secondary)"></span>Top 25%</span>
+      <span><span class="rm-dot" style="background:var(--text-dim)"></span>The rest</span>
+      <span><span class="rm-dot" style="background:var(--border-strong)"></span>Unrated</span>
+      <span><span class="rm-dot" style="background:var(--accent-positive)"></span>Visited</span>
+    </span>
+    <label>Subway
+      <select id="subway"><option value="all">All lines</option><option value="123456">1 2 3 and 4 5 6</option><option value="off">Hide</option></select>
+    </label>
+    <button type="button" class="rm-btn" id="near-me">Near me</button>
+    <span class="rm-seg" role="group" aria-label="Map to show">
+      <button type="button" data-engine="free" aria-pressed="true">Free map</button>
+      <button type="button" data-engine="google" aria-pressed="false">Google</button>
+      <button type="button" data-engine="both" aria-pressed="false">Side by side</button>
+    </span>
+  </div>
+  <div class="maps" id="maps">
+    <div id="map"></div>
+    <iframe id="gmap" title="Google map" allow="geolocation; fullscreen" hidden></iframe>
+    <div class="map-card" id="map-card" hidden>
+      <button type="button" class="map-card-close" id="map-card-close" aria-label="Close">×</button>
+      <div id="map-card-body" aria-live="polite"></div>
+    </div>
+  </div>
+  <p class="map-note" id="map-note" aria-live="polite"></p>
+</section>
+
 <span class="section-label">All Restaurants</span>
 <p class="place-note" id="place-note" hidden>Showing the one restaurant you followed a link to. <a href="#">Show all restaurants</a></p>
 <div class="table-section">
@@ -671,6 +707,8 @@ let ALL_DATA = [];
 let PLACE = null;
 // What the owner's other sites say about each restaurant (nyc-deals' links.json), or null.
 let FAMILY = null;
+// The map under the chart (../map.js), or null if it could not start.
+let RANK_MAP = null;
 
 let filtered = [...ALL_DATA];
 let sortCol = 'composite_rating';
@@ -783,6 +821,9 @@ function applyFilters() {
   // a chart failure cannot take the restaurant list down with it.
   updateTable();
   updateChart();
+  // The map is extra, like the chart: a failure there must not touch the table.
+  // It re-centres only when the borough, neighborhood or linked restaurant changes.
+  try { if (RANK_MAP) RANK_MAP.update(filtered, `${borough}|${hood}|${PLACE}`); } catch (e) { console.error(e); }
 }
 
 function updateStats() {
@@ -1053,6 +1094,7 @@ themeToggle.addEventListener('click', () => {
   themeToggle.textContent = isDark ? '☀️' : '🌙';
   localStorage.setItem('theme-mode', isDark ? 'dark' : 'light');
   if (chart) updateChart();
+  if (RANK_MAP) RANK_MAP.restyle();
 });
 
 initTheme();
@@ -1093,6 +1135,7 @@ fetch('data.json')
     // Compose the display label once so filtering, rendering and the
     // sort-by-column path (which reads r[col]) all share one value.
     ALL_DATA = data.map(r => ({ ...r, _hood: hoodLabel(r) }));
+    try { RANK_MAP = globalThis.RankMap ? globalThis.RankMap.mount({ base: '../' }) : null; } catch (e) { console.error(e); }
     populateBoroughs();
     populateNeighborhoods();
     readPlace();
