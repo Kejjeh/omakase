@@ -1,0 +1,65 @@
+name: ratings from NYC Eats
+
+# Weekly: NYC Eats' newer Google answers -> the six NYC lists here. Free: it reads that repo's
+# published file and calls nobody (ADR 0008). Tuesdays, after NYC Eats' Monday refresh.
+on:
+  schedule:
+    - cron: '47 11 * * 2'   # Tuesdays, 6:47 AM New York (winter)
+  workflow_dispatch:
+
+concurrency:
+  group: ratings
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  ratings:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        shell: bash   # bash -eo pipefail: a failed command fails its step despite the tee
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/checkout@v7
+        with:
+          repository: Kejjeh/nyc-eats
+          path: nyc-eats
+          sparse-checkout: |
+            data/places.json
+            docs/data/restaurants.json
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+      - run: pip install -r requirements.txt
+      - name: Import and rebuild
+        run: |
+          {
+            echo '### What NYC Eats had'
+            echo '```'
+            python scripts/import_from_nyc_eats.py --all --eats nyc-eats
+            echo '```'
+            echo '### Rebuild'
+            echo '```'
+            python scripts/run.py --all --strict
+            echo '```'
+          } | tee -a "$GITHUB_STEP_SUMMARY"
+      - run: python -m pytest tests/ -q
+      - name: Publish
+        if: github.ref == 'refs/heads/main'
+        run: |
+          # The Excel files change on every run, even with the same numbers.
+          if git diff --quiet -- scripts/data docs; then echo "No newer ratings."; exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898333+github-actions[bot]@users.noreply.github.com'
+          git add scripts/data docs '*_Ratings.xlsx'
+          git commit -qm "Ratings from NYC Eats ($(date -u +%F))"
+          git push || { git pull --rebase && git push; }

@@ -1,0 +1,1793 @@
+[
+  {
+    "name": "Hatsuhana",
+    "neighborhood": "Manhattan (Midtown East)",
+    "price_str": "$112 / $130+",
+    "min_price": 112,
+    "pacing": "60–90",
+    "vibe": "2-story, \"library\" feel; Historic Michelin rep.",
+    "format": "omakase"
+  },
+  {
+    "name": "Akimori",
+    "neighborhood": "Manhattan (UES/UWS/Midtown)",
+    "price_str": "95",
+    "min_price": 95,
+    "pacing": "60–90",
+    "vibe": "Sleek, hushed; Kosher-certified Edomae.",
+    "format": "omakase"
+  },
+  {
+    "name": "Gosuke",
+    "neighborhood": "Manhattan (Midtown)",
+    "price_str": "$100 / $140",
+    "min_price": 100,
+    "pacing": "60–90",
+    "vibe": "Quiet, traditional; optimal for business lunches.",
+    "format": "omakase"
+  },
+  {
+    "name": "Hoseki",
+    "neighborhood": "Manhattan (Saks 5th Ave)",
+    "price_str": "95",
+    "min_price": 95,
+    "pacing": "",
+    "vibe": "Calm, secretive retail-attached counter.",
+    "format": "omakase"
+  },
+  {
+    "name": "Inase",
+    "neighborhood": "Manhattan (UWS)",
+    "price_str": "$120 / $150",
+    "min_price": 120,
+    "pacing": "",
+    "vibe": "Modern Edomae counter.",
+    "format": "omakase"
+  },
+  {
+    "name": "Kizuna Omakase",
+    "neighborhood": "Manhattan (UWS)",
+    "price_str": "150",
+    "min_price": 150,
+    "pacing": "",
+    "vibe": "Modern Edomae counter.",
+    "format": "omakase"
+  },
+  {
+    "name": "Kun Tsuki Omakase",
+    "neighborhood": "Manhattan (UWS)",
+    "price_str": "$49 / $89",
+    "min_price": 89,
+    "pacing": "45–60",
+    "vibe": "Fast-casual, high-volume.",
+    "format": "omakase"
+  },
+  {
+    "name": "Mari.ne Handroll",
+    "neighborhood": "Manhattan (Bryant Park)",
+    "price_str": "<$30",
+    "min_price": 30,
+    "pacing": "30–45",
+    "vibe": "Cozy Korean-Japanese fusion fast-casual.",
+    "format": "omakase"
+  },
+  {
+    "name": "Masuda Omakase",
+    "neighborhood": "Manhattan (Midtown)",
+    "price_str": "135",
+    "min_price": 135,
+    "pacing": "",
+    "vibe": "Counter.",
+    "format": "omakase"
+  },
+  {
+    "name": "Nare Sushi",
+    "neighborhood": "Manhattan (Midtown)",
+    "price_str": "79",
+    "min_price": 79,
+    "pacing": "",
+    "vibe": "Hidden in an office building; veteran chef.",
+    "format": "omakase"
+  },
+  {
+    "name": "Omakase 33",
+    "neighborhood": "Manhattan (Midtown)",
+    "price_str": "88",
+    "min_price": 88,
+    "pacing": "",
+    "vibe": "Inherently fast-paced volume counter.",
+    "format": "omakase"
+  },
+  {
+    "name": "Shihou Omakase",
+    "neighborhood": "Manhattan (Midtown)",
+    "price_str": "105",
+    "min_price": 105,
+    "pacing": "90",
+    "vibe": "Highly relaxed (offers dining table setup).",
+    "format": "omakase"
+  },
+  {
+    "name": "Shogun Omakase",
+    "neighborhood": "Manhattan (Midtown East)",
+    "price_str": "$68 / $100 / $150",
+    "min_price": 68,
+    "pacing": "60–75",
+    "vibe": "Very casual, social; energetic atmosphere.",
+    "format": "omakase"
+  },
+  {
+    "name": "Sushi Beauu",
+    "neighborhood": "Manhattan (Midtown)",
+    "price_str": "$100 / $140",
+    "min_price": 100,
+    "pacing": "75",
+    "vibe": "Cozy, buzzy, reliable mid-tier modern option.",
+    "format": "omakase"
+  },
+  {
+    "name": "Sushi Kaito",
+    "neighborhood": "Manhattan (UWS)",
+    "price_str": "115",
+    "min_price": 115,
+    "pacing": "75–90",
+    "vibe": "Warm, inviting, hushed but conversational.",
+    "format": "omakase"
+  },
+  {
+    "name": "Sushi Masu",
+    "neighborhood": "Manhattan (UWS)",
+    "price_str": "$68 / $88",
+    "min_price": 68,
+    "pacing": "",
+    "vibe": "Extremely casual, rapid-fire functional budget.",
+    "format": "omakase"
+  },
+  {
+    "name": "Sushi Yasuda",
+    "neighborhood": "Manhattan (Midtown East)",
+    "price_str": "130",
+    "min_price": 170,
+    "pacing": "90",
+    "vibe": "Hushed, bamboo-clad historical vanguard.",
+    "format": "omakase"
+  },
+  {
+    "name": "Sushi You",
+    "neighborhood": "Manhattan (Midtown East)",
+    "price_str": "$110 / $125",
+    "min_price": 110,
+    "pacing": "",
+    "vibe": "Wednesday-only lunch omakase.",
+    "format": "omakase"
+  },
+  {
+    "name": "Trust Bae",
+    "neighborhood": "Manhattan (Midtown)",
+    "price_str": "150",
+    "min_price": 150,
+    "pacing": "90",
+    "vibe": "Dark nightclub ambiance; highly theatrical.",
+    "format": "omakase"
+  },
+  {
+    "name": "Uka Omakase",
+    "neighborhood": "Manhattan (UWS)",
+    "price_str": "$56 / $98",
+    "min_price": 56,
+    "pacing": "60–75",
+    "vibe": "Casual, unpretentious accessible everyday dining.",
+    "format": "omakase"
+  },
+  {
+    "name": "Uogashi",
+    "neighborhood": "Manhattan (Theater District)",
+    "price_str": "$95 / $135",
+    "min_price": 95,
+    "pacing": "",
+    "vibe": "",
+    "format": "omakase"
+  },
+  {
+    "name": "Zama Omakase",
+    "neighborhood": "Manhattan (UWS)",
+    "price_str": "108",
+    "min_price": 108,
+    "pacing": "75",
+    "vibe": "Relaxed, casual mid-tier contemporary.",
+    "format": "omakase"
+  },
+  {
+    "name": "Chemistry Room",
+    "neighborhood": "Manhattan (Midtown West)",
+    "price_str": "$100 / $150",
+    "min_price": 100,
+    "pacing": "90–120",
+    "vibe": "Modern, dark, social; molecular gastronomy.",
+    "format": "omakase"
+  },
+  {
+    "name": "Korami Omakase",
+    "neighborhood": "Manhattan (Hell's Kitchen)",
+    "price_str": "89",
+    "min_price": 89,
+    "pacing": "60",
+    "vibe": "Exceptionally tiny, highly chatty gem.",
+    "format": "omakase"
+  },
+  {
+    "name": "Mojo Omakase",
+    "neighborhood": "Manhattan (Midtown West)",
+    "price_str": "$75 / $90 / $95",
+    "min_price": 90,
+    "pacing": "60–75",
+    "vibe": "Counter-only, informal modern sushi.",
+    "format": "omakase"
+  },
+  {
+    "name": "Sushiichi",
+    "neighborhood": "Manhattan (Hell's Kitchen)",
+    "price_str": "130",
+    "min_price": 130,
+    "pacing": "90",
+    "vibe": "Cozy, quiet, deeply reliable neighborhood traditional.",
+    "format": "omakase"
+  },
+  {
+    "name": "Sushi Lab",
+    "neighborhood": "Manhattan (Times Sq/Midtown)",
+    "price_str": "$60 / $130",
+    "min_price": 60,
+    "pacing": "60–90",
+    "vibe": "Social, upbeat; theatrical smoke; stunning roof.",
+    "format": "omakase"
+  },
+  {
+    "name": "Sendo",
+    "neighborhood": "Manhattan (Midtown East)",
+    "price_str": "33",
+    "min_price": 48,
+    "pacing": "45–60",
+    "vibe": "Extraordinary value commuter-secret (hidden).",
+    "format": "omakase"
+  },
+  {
+    "name": "Sushi Sasabune",
+    "neighborhood": "Manhattan (UES / UWS)",
+    "price_str": "$57 / $97",
+    "min_price": 57,
+    "pacing": "",
+    "vibe": "Casual, no-frills.",
+    "format": "omakase"
+  },
+  {
+    "name": "Omakase Sushi Dairo",
+    "neighborhood": "Manhattan (Gramercy/Midtown)",
+    "price_str": "$95 / $150 / $160",
+    "min_price": 95,
+    "pacing": "90",
+    "vibe": "Experienced, highly refined veteran chef.",
+    "format": "omakase"
+  },
+  {
+    "name": "Tsumo",
+    "neighborhood": "Manhattan (Kips Bay / UES)",
+    "price_str": "$48 / $58",
+    "min_price": 58,
+    "pacing": "45–60",
+    "vibe": "Fast, casual, in-and-out budget counter.",
+    "format": "omakase"
+  },
+  {
+    "name": "One Bite Omakase",
+    "neighborhood": "Manhattan (UES / Lower Manh.)",
+    "price_str": "89",
+    "min_price": 89,
+    "pacing": "",
+    "vibe": "Counter.",
+    "format": "omakase"
+  },
+  {
+    "name": "ROKI",
+    "neighborhood": "Manhattan (Flatiron)",
+    "price_str": "Unlisted",
+    "min_price": null,
+    "pacing": "",
+    "vibe": "",
+    "format": "omakase"
+  },
+  {
+    "name": "Shinn East",
+    "neighborhood": "Manhattan (East Village)",
+    "price_str": "$65 / $69",
+    "min_price": 69,
+    "pacing": "55",
+    "vibe": "Small, no-frills, strict pacing, high fish quality.",
+    "format": "omakase"
+  },
+  {
+    "name": "Sushi Blossoms",
+    "neighborhood": "Manhattan (Chelsea/Midtown)",
+    "price_str": "85",
+    "min_price": 85,
+    "pacing": "75",
+    "vibe": "Bright, photogenic; seasonal floral presentations.",
+    "format": "omakase"
+  },
+  {
+    "name": "Sushi Suite 1001",
+    "neighborhood": "Manhattan (NoMad)",
+    "price_str": "150",
+    "min_price": 150,
+    "pacing": "75",
+    "vibe": "Ultra-private hotel-room speakeasy.",
+    "format": "omakase"
+  },
+  {
+    "name": "Tokyo Bar",
+    "neighborhood": "Manhattan",
+    "price_str": "",
+    "min_price": null,
+    "pacing": "90",
+    "vibe": "Bar-centric, vibrant multi-course tapas fusion.",
+    "format": "omakase"
+  },
+  {
+    "name": "KazuNori",
+    "neighborhood": "Manhattan (NoMad/Midtown)",
+    "price_str": "24",
+    "min_price": 24,
+    "pacing": "30–45",
+    "vibe": "Fast-paced, no-frills; handroll exclusive.",
+    "format": "omakase"
+  },
+  {
+    "name": "Hasaki",
+    "neighborhood": "Manhattan (East Village)",
+    "price_str": "96",
+    "min_price": 96,
+    "pacing": "75–90",
+    "vibe": "Cozy basement, 1984 East Village staple.",
+    "format": "omakase"
+  },
+  {
+    "name": "KAWA Omakase",
+    "neighborhood": "Manhattan (East Village)",
+    "price_str": "88",
+    "min_price": 88,
+    "pacing": "75–90",
+    "vibe": "Tiny, warm, casual, chatty.",
+    "format": "omakase"
+  },
+  {
+    "name": "Kissaki",
+    "neighborhood": "Manhattan (Flatiron / UES)",
+    "price_str": "$100 / $135",
+    "min_price": 100,
+    "pacing": "75–90",
+    "vibe": "Modern minimalist; Michelin Plate.",
+    "format": "omakase"
+  },
+  {
+    "name": "Mayanoki",
+    "neighborhood": "Manhattan (East Village)",
+    "price_str": "95",
+    "min_price": 95,
+    "pacing": "",
+    "vibe": "Sustainable-fish omakase.",
+    "format": "omakase"
+  },
+  {
+    "name": "Mido Omakase",
+    "neighborhood": "Brooklyn (Williamsburg)",
+    "price_str": "$68 / $100 / $150",
+    "min_price": 100,
+    "pacing": "60–120",
+    "vibe": "Dim, romantic; interactive iPad fish education.",
+    "format": "omakase"
+  },
+  {
+    "name": "Moko",
+    "neighborhood": "Manhattan (East Village)",
+    "price_str": "$95 / $120",
+    "min_price": 95,
+    "pacing": "",
+    "vibe": "Cozy/trendy; modern fusion (table seating).",
+    "format": "omakase"
+  },
+  {
+    "name": "Omakase by Teisui",
+    "neighborhood": "Manhattan (East Village)",
+    "price_str": "$75 / $95",
+    "min_price": 75,
+    "pacing": "60",
+    "vibe": "Intimate, warm, conversational.",
+    "format": "omakase"
+  },
+  {
+    "name": "Robataya",
+    "neighborhood": "Manhattan (East Village)",
+    "price_str": "$60 / $80",
+    "min_price": 60,
+    "pacing": "90",
+    "vibe": "Rustic, theatrical Robata grill (NOT sushi).",
+    "format": "omakase"
+  },
+  {
+    "name": "Sanyuu West",
+    "neighborhood": "Manhattan (Chelsea)",
+    "price_str": "78",
+    "min_price": 78,
+    "pacing": "",
+    "vibe": "Sister to Shinn East / Thirteen Water.",
+    "format": "omakase"
+  },
+  {
+    "name": "Shinzo Omakase",
+    "neighborhood": "Manhattan (East Village)",
+    "price_str": "69",
+    "min_price": 69,
+    "pacing": "60",
+    "vibe": "Highly relaxed, unpretentious; Strictly BYOB.",
+    "format": "omakase"
+  },
+  {
+    "name": "SourAji",
+    "neighborhood": "Manhattan (East Village)",
+    "price_str": "98",
+    "min_price": 98,
+    "pacing": "90",
+    "vibe": "Gluttonous, fun; AYCE movement pioneer.",
+    "format": "omakase"
+  },
+  {
+    "name": "Sugarfish",
+    "neighborhood": "Manhattan",
+    "price_str": "32",
+    "min_price": 76,
+    "pacing": "45–60",
+    "vibe": "Dark, sleek, bustling; LA import \"Trust Me\" menus.",
+    "format": "omakase"
+  },
+  {
+    "name": "Sushi by Bou",
+    "neighborhood": "Manhattan",
+    "price_str": "50",
+    "min_price": 65,
+    "pacing": "30–60",
+    "vibe": "Laid-back, hip-hop, loud speakeasy chain.",
+    "format": "omakase"
+  },
+  {
+    "name": "Sushi by M",
+    "neighborhood": "Manhattan (East Village)",
+    "price_str": "$69 / $105",
+    "min_price": 69,
+    "pacing": "60",
+    "vibe": "High-energy, playful unconventional fusion.",
+    "format": "omakase"
+  },
+  {
+    "name": "Sushi Dojo",
+    "neighborhood": "Manhattan (East Village)",
+    "price_str": "60",
+    "min_price": 98,
+    "pacing": "90",
+    "vibe": "Friendly, fun, club music weekends.",
+    "format": "omakase"
+  },
+  {
+    "name": "Sushi Seki",
+    "neighborhood": "Manhattan (Chelsea / UES)",
+    "price_str": "$120 / $150 / $180",
+    "min_price": 120,
+    "pacing": "90",
+    "vibe": "Michelin Recommended; lively, semi-private rooms.",
+    "format": "omakase"
+  },
+  {
+    "name": "Thirteen Water",
+    "neighborhood": "Manhattan (East Village)",
+    "price_str": "$75 / $85",
+    "min_price": 75,
+    "pacing": "60",
+    "vibe": "Dark, sleek; highly unique \"layered\" flavors.",
+    "format": "omakase"
+  },
+  {
+    "name": "Domodomo",
+    "neighborhood": "Manhattan (Flatiron/SoHo)",
+    "price_str": "$120 / $140 / $180",
+    "min_price": 120,
+    "pacing": "90",
+    "vibe": "Warm, elegant; 8-Year Michelin Bib Gourmand.",
+    "format": "omakase"
+  },
+  {
+    "name": "Genki Omakase",
+    "neighborhood": "Manhattan (Greenwich Village)",
+    "price_str": "$75 / $98",
+    "min_price": 75,
+    "pacing": "",
+    "vibe": "Casual; BYOB-friendly.",
+    "format": "omakase"
+  },
+  {
+    "name": "Kanoyama",
+    "neighborhood": "Manhattan (East Village)",
+    "price_str": "195",
+    "min_price": 195,
+    "pacing": "120",
+    "vibe": "Former Michelin Star; classic, cozy isolated counter.",
+    "format": "omakase"
+  },
+  {
+    "name": "Kazumi Omakase",
+    "neighborhood": "Manhattan (Greenwich Village)",
+    "price_str": "$75 / $95",
+    "min_price": 75,
+    "pacing": "60",
+    "vibe": "Warm, relaxed; premier budget-friendly option.",
+    "format": "omakase"
+  },
+  {
+    "name": "Nozomi NYC",
+    "neighborhood": "Manhattan & Brooklyn",
+    "price_str": "$88 / $108",
+    "min_price": 108,
+    "pacing": "75–90",
+    "vibe": "Relaxed and welcoming; complex dry-aging.",
+    "format": "omakase"
+  },
+  {
+    "name": "Saishin",
+    "neighborhood": "Manhattan (Meatpacking)",
+    "price_str": "$115 / $135",
+    "min_price": 115,
+    "pacing": "90",
+    "vibe": "Vibrant, club-adjacent Gansevoort rooftop.",
+    "format": "omakase"
+  },
+  {
+    "name": "Shota Omakase",
+    "neighborhood": "Brooklyn (Williamsburg)",
+    "price_str": "$175 / $195 / $255",
+    "min_price": 175,
+    "pacing": "105",
+    "vibe": "1 Michelin Star; highly welcoming, conversational.",
+    "format": "omakase"
+  },
+  {
+    "name": "Sushi Yashin",
+    "neighborhood": "Manhattan / Brooklyn",
+    "price_str": "50",
+    "min_price": 50,
+    "pacing": "60",
+    "vibe": "Quiet minimalist space; Michelin Bib Gourmand.",
+    "format": "omakase"
+  },
+  {
+    "name": "U Omakase",
+    "neighborhood": "Brooklyn (Greenpoint)",
+    "price_str": "109",
+    "min_price": 109,
+    "pacing": "",
+    "vibe": "Communal U-shaped counter; highly social.",
+    "format": "omakase"
+  },
+  {
+    "name": "Bondi Sushi",
+    "neighborhood": "Brooklyn (Greenpoint)",
+    "price_str": "70",
+    "min_price": 75,
+    "pacing": "60",
+    "vibe": "Casual, California-influenced; friendly service.",
+    "format": "omakase"
+  },
+  {
+    "name": "Douska",
+    "neighborhood": "Manhattan (LES)",
+    "price_str": "~$95",
+    "min_price": 95,
+    "pacing": "60",
+    "vibe": "Intimately scaled, energetic cult favorite.",
+    "format": "omakase"
+  },
+  {
+    "name": "Matsunori",
+    "neighborhood": "Manhattan (LES / Bowery)",
+    "price_str": "58",
+    "min_price": 68,
+    "pacing": "60",
+    "vibe": "Stripped-down; Strictly BYOB (cash discount).",
+    "format": "omakase"
+  },
+  {
+    "name": "Mishik",
+    "neighborhood": "Manhattan (Hudson Square)",
+    "price_str": "$95 / $145",
+    "min_price": 95,
+    "pacing": "",
+    "vibe": "Counter Edomae.",
+    "format": "omakase"
+  },
+  {
+    "name": "Sushi 456",
+    "neighborhood": "Manhattan (West Village)",
+    "price_str": "$70 / $100",
+    "min_price": 70,
+    "pacing": "",
+    "vibe": "Tiny counter, smooth-jazz, casual.",
+    "format": "omakase"
+  },
+  {
+    "name": "Sushi Hayashi",
+    "neighborhood": "Brooklyn (Williamsburg)",
+    "price_str": "98",
+    "min_price": 98,
+    "pacing": "80",
+    "vibe": "Premier AYCE; unlimited sushi, beer, and sake.",
+    "format": "omakase"
+  },
+  {
+    "name": "Sushi Nakazawa",
+    "neighborhood": "Manhattan (West Village)",
+    "price_str": "$160 / $190",
+    "min_price": 160,
+    "pacing": "120",
+    "vibe": "1 Michelin Star; dining room table seating is ideal.",
+    "format": "omakase"
+  },
+  {
+    "name": "Sushi on Jones",
+    "neighborhood": "Manhattan/Brooklyn",
+    "price_str": "50",
+    "min_price": 58,
+    "pacing": "30–45",
+    "vibe": "Inherently chaotic, loud originator of timed model.",
+    "format": "omakase"
+  },
+  {
+    "name": "Sushi On Me",
+    "neighborhood": "Brooklyn / Queens",
+    "price_str": "99",
+    "min_price": 99,
+    "pacing": "60",
+    "vibe": "Chaotic, party-fueled; Unlimited sake.",
+    "format": "omakase"
+  },
+  {
+    "name": "Takumi Omakase",
+    "neighborhood": "Manhattan (LES)",
+    "price_str": "89",
+    "min_price": 89,
+    "pacing": "60",
+    "vibe": "Casual, intimate; premier BYOB destination.",
+    "format": "omakase"
+  },
+  {
+    "name": "Ume Williamsburg",
+    "neighborhood": "Brooklyn (Williamsburg)",
+    "price_str": "$55 / $78",
+    "min_price": 78,
+    "pacing": "",
+    "vibe": "Referral-only; barefoot policy; DIY options.",
+    "format": "omakase"
+  },
+  {
+    "name": "Yoshino",
+    "neighborhood": "Manhattan (NoHo)",
+    "price_str": "500",
+    "min_price": 500,
+    "pacing": "150",
+    "vibe": "1 Michelin Star; highly conversational but pricey.",
+    "format": "omakase"
+  },
+  {
+    "name": "Zen Sushi Omakase",
+    "neighborhood": "Manhattan (LES)",
+    "price_str": "89",
+    "min_price": 89,
+    "pacing": "",
+    "vibe": "Heavy TikTok presence; veteran chefs.",
+    "format": "omakase"
+  },
+  {
+    "name": "Sushi Ryusei",
+    "neighborhood": "Manhattan (Murray Hill/Midtown)",
+    "price_str": "$95 / $140",
+    "min_price": 95,
+    "pacing": "60–90",
+    "vibe": "Calm, distraction-free, quiet traditional.",
+    "format": "omakase"
+  },
+  {
+    "name": "Blue Ribbon Sushi",
+    "neighborhood": "Manhattan (SoHo)",
+    "price_str": "$85 / $115 / $150",
+    "min_price": 150,
+    "pacing": "75–90",
+    "vibe": "Bustling, iconic; Historic NYC institution (1995).",
+    "format": "omakase"
+  },
+  {
+    "name": "Kintsugi",
+    "neighborhood": "Manhattan (SoHo)",
+    "price_str": "$60 / $95 / $195",
+    "min_price": 90,
+    "pacing": "60–90",
+    "vibe": "Lighthearted; innovative global sourcing.",
+    "format": "omakase"
+  },
+  {
+    "name": "Maaser Omakase",
+    "neighborhood": "Manhattan (SoHo / West Vil.)",
+    "price_str": "$65 / $95 / $135",
+    "min_price": 135,
+    "pacing": "90",
+    "vibe": "Quiet, minimalist; Kosher omakase counter.",
+    "format": "omakase"
+  },
+  {
+    "name": "Momoya",
+    "neighborhood": "Manhattan (SoHo)",
+    "price_str": "150",
+    "min_price": 150,
+    "pacing": "90–120",
+    "vibe": "Modern, spacious; architectural pastry desserts.",
+    "format": "omakase"
+  },
+  {
+    "name": "Nami Nori",
+    "neighborhood": "Manhattan (SoHo/West Village)",
+    "price_str": "30",
+    "min_price": 32,
+    "pacing": "45–60",
+    "vibe": "Bright, highly social; Michelin Bib Gourmand.",
+    "format": "omakase"
+  },
+  {
+    "name": "Sekai Omakase",
+    "neighborhood": "Manhattan (South Village)",
+    "price_str": "108",
+    "min_price": 108,
+    "pacing": "60–75",
+    "vibe": "Comfortable and familiar dependable staple.",
+    "format": "omakase"
+  },
+  {
+    "name": "Shiki Omakase",
+    "neighborhood": "Manhattan (SoHo)",
+    "price_str": "$65 / $100",
+    "min_price": 65,
+    "pacing": "40",
+    "vibe": "Cozy all-white room; extreme efficiency/fast.",
+    "format": "omakase"
+  },
+  {
+    "name": "Sushi by Bae",
+    "neighborhood": "Manhattan (SoHo)",
+    "price_str": "$75 / $90",
+    "min_price": 75,
+    "pacing": "75",
+    "vibe": "Casual, straightforward.",
+    "format": "omakase"
+  },
+  {
+    "name": "Sushi Ikumi",
+    "neighborhood": "Manhattan (SoHo)",
+    "price_str": "150",
+    "min_price": 150,
+    "pacing": "90",
+    "vibe": "Intimate, elegant Saturday lunch exclusive.",
+    "format": "omakase"
+  },
+  {
+    "name": "Sushi Lin",
+    "neighborhood": "Manhattan",
+    "price_str": "35",
+    "min_price": 90,
+    "pacing": "45–90",
+    "vibe": "Minimalist, serene; Sourced from Tsukiji.",
+    "format": "omakase"
+  },
+  {
+    "name": "Sushi Ouji",
+    "neighborhood": "Manhattan (SoHo / Lower Manh.)",
+    "price_str": "129",
+    "min_price": 129,
+    "pacing": "90–120",
+    "vibe": "Decidedly upscale; rare imports (Kuruma Ebi).",
+    "format": "omakase"
+  },
+  {
+    "name": "Atto Omakase",
+    "neighborhood": "Manhattan (UES)",
+    "price_str": "$85 / $95 / $115",
+    "min_price": 85,
+    "pacing": "60–75",
+    "vibe": "Intimate counter, hushed but non-restrictive.",
+    "format": "omakase"
+  },
+  {
+    "name": "Noz Market",
+    "neighborhood": "Manhattan (UES)",
+    "price_str": "$90 / $150",
+    "min_price": 90,
+    "pacing": "60",
+    "vibe": "Pristine fish market feel; casual sibling to Sushi Noz.",
+    "format": "omakase"
+  },
+  {
+    "name": "Oyishi Sushi",
+    "neighborhood": "Manhattan (UES)",
+    "price_str": "50",
+    "min_price": 50,
+    "pacing": "45",
+    "vibe": "Extremely casual, absolute lowest budget point.",
+    "format": "omakase"
+  },
+  {
+    "name": "Sushi Jin",
+    "neighborhood": "Manhattan (UES)",
+    "price_str": "145",
+    "min_price": 145,
+    "pacing": "90",
+    "vibe": "Quiet, refined, upscale intimacy.",
+    "format": "omakase"
+  },
+  {
+    "name": "Sushi Koya",
+    "neighborhood": "Manhattan (UES)",
+    "price_str": "115",
+    "min_price": 115,
+    "pacing": "75",
+    "vibe": "Casual, modern 18-course contemporary menu.",
+    "format": "omakase"
+  },
+  {
+    "name": "Sushi Yolo",
+    "neighborhood": "Manhattan (UES)",
+    "price_str": "109",
+    "min_price": 109,
+    "pacing": "60",
+    "vibe": "Fun, casual, bold fusion-heavy menu.",
+    "format": "omakase"
+  },
+  {
+    "name": "Tatsuda Omakase",
+    "neighborhood": "Manhattan (UES)",
+    "price_str": "90",
+    "min_price": 90,
+    "pacing": "60",
+    "vibe": "Neighborhood-casual value-driven traditionalists.",
+    "format": "omakase"
+  },
+  {
+    "name": "Fuku Omakase",
+    "neighborhood": "Manhattan (Lower Manhattan)",
+    "price_str": "75",
+    "min_price": 75,
+    "pacing": "",
+    "vibe": "Modest counter.",
+    "format": "omakase"
+  },
+  {
+    "name": "Hatsu Omakase",
+    "neighborhood": "Manhattan (Lower Manhattan)",
+    "price_str": "95",
+    "min_price": 95,
+    "pacing": "",
+    "vibe": "Casual; features an AYCE round.",
+    "format": "omakase"
+  },
+  {
+    "name": "Kinzan Omakase",
+    "neighborhood": "Manhattan (Lower Manhattan)",
+    "price_str": "$69 / $89",
+    "min_price": 69,
+    "pacing": "",
+    "vibe": "Classic Edomae Counter.",
+    "format": "omakase"
+  },
+  {
+    "name": "Kyuubi Omakase",
+    "neighborhood": "Manhattan (Lower Manhattan)",
+    "price_str": "68",
+    "min_price": 68,
+    "pacing": "",
+    "vibe": "Brisk.",
+    "format": "omakase"
+  },
+  {
+    "name": "Mitsuru",
+    "neighborhood": "Manhattan (Lower Manhattan)",
+    "price_str": "150",
+    "min_price": 150,
+    "pacing": "",
+    "vibe": "Counter Edomae.",
+    "format": "omakase"
+  },
+  {
+    "name": "Mojo East",
+    "neighborhood": "Manhattan (Lower Manhattan)",
+    "price_str": "55",
+    "min_price": 55,
+    "pacing": "",
+    "vibe": "Gratuity included; ultra budget-friendly.",
+    "format": "omakase"
+  },
+  {
+    "name": "Mori",
+    "neighborhood": "Manhattan (Lower Manhattan)",
+    "price_str": "125",
+    "min_price": 125,
+    "pacing": "90",
+    "vibe": "Calm, focused, quiet foundational baseline.",
+    "format": "omakase"
+  },
+  {
+    "name": "Nobu Downtown",
+    "neighborhood": "Manhattan (FiDi)",
+    "price_str": "150",
+    "min_price": 150,
+    "pacing": "120",
+    "vibe": "Sleek subterranean Japanese-Peruvian fusion.",
+    "format": "omakase"
+  },
+  {
+    "name": "Omakase by No Name",
+    "neighborhood": "Manhattan (Lower Manh.)",
+    "price_str": "$88 / $128",
+    "min_price": 88,
+    "pacing": "",
+    "vibe": "",
+    "format": "omakase"
+  },
+  {
+    "name": "Saikou",
+    "neighborhood": "Manhattan (Lower Manhattan)",
+    "price_str": "120",
+    "min_price": 120,
+    "pacing": "75–90",
+    "vibe": "Quiet, highly focused, measured 17-course menu.",
+    "format": "omakase"
+  },
+  {
+    "name": "Sake Kawa",
+    "neighborhood": "Manhattan (Lower Manhattan)",
+    "price_str": "$60 / $90",
+    "min_price": 60,
+    "pacing": "",
+    "vibe": "Sake-focused counter.",
+    "format": "omakase"
+  },
+  {
+    "name": "SHHH Omakase",
+    "neighborhood": "Manhattan (Lower Manhattan)",
+    "price_str": "$98 / $128",
+    "min_price": 98,
+    "pacing": "",
+    "vibe": "Speakeasy-style hidden counter.",
+    "format": "omakase"
+  },
+  {
+    "name": "Shinsen",
+    "neighborhood": "Manhattan (Lower Manhattan)",
+    "price_str": "98",
+    "min_price": 98,
+    "pacing": "",
+    "vibe": "Features an AYCE round.",
+    "format": "omakase"
+  },
+  {
+    "name": "Shirokuro",
+    "neighborhood": "Manhattan (Lower Manhattan)",
+    "price_str": "$60 / $90",
+    "min_price": 60,
+    "pacing": "",
+    "vibe": "Casual counter.",
+    "format": "omakase"
+  },
+  {
+    "name": "Shoshin",
+    "neighborhood": "Manhattan (Lower Manhattan)",
+    "price_str": "$68 / $98",
+    "min_price": 68,
+    "pacing": "",
+    "vibe": "",
+    "format": "omakase"
+  },
+  {
+    "name": "Sushi Daizen",
+    "neighborhood": "Manhattan (FiDi)",
+    "price_str": "$75 / $95",
+    "min_price": 75,
+    "pacing": "75",
+    "vibe": "Quiet, warm, traditional sushi focus.",
+    "format": "omakase"
+  },
+  {
+    "name": "Sushi Kai",
+    "neighborhood": "Manhattan",
+    "price_str": "85",
+    "min_price": 85,
+    "pacing": "60–75",
+    "vibe": "Intimate, humble high quality.",
+    "format": "omakase"
+  },
+  {
+    "name": "Sushi Makoto",
+    "neighborhood": "Manhattan (Lower Manhattan)",
+    "price_str": "$120 / $150",
+    "min_price": 120,
+    "pacing": "90",
+    "vibe": "Deeply respectful 15-18 course traditional menu.",
+    "format": "omakase"
+  },
+  {
+    "name": "Taikun",
+    "neighborhood": "Manhattan (Lower Manhattan)",
+    "price_str": "85",
+    "min_price": 85,
+    "pacing": "",
+    "vibe": "",
+    "format": "omakase"
+  },
+  {
+    "name": "Towa",
+    "neighborhood": "Manhattan (Lower Manhattan)",
+    "price_str": "125",
+    "min_price": 125,
+    "pacing": "90",
+    "vibe": "Elegant, refined; distinct kaiseki influences.",
+    "format": "omakase"
+  },
+  {
+    "name": "Unique Omakase",
+    "neighborhood": "Manhattan (Lower Manhattan)",
+    "price_str": "120",
+    "min_price": 120,
+    "pacing": "",
+    "vibe": "Intimate counter.",
+    "format": "omakase"
+  },
+  {
+    "name": "Yokox Omakase",
+    "neighborhood": "Manhattan (Lower Manhattan)",
+    "price_str": "89",
+    "min_price": 89,
+    "pacing": "",
+    "vibe": "Counter.",
+    "format": "omakase"
+  },
+  {
+    "name": "Sushi Tsushima",
+    "neighborhood": "Manhattan (Midtown East)",
+    "price_str": "60",
+    "min_price": 60,
+    "pacing": "60",
+    "vibe": "Simple bright funky $60 omakase; relaxed.",
+    "format": "omakase"
+  },
+  {
+    "name": "Iwak Sushi",
+    "neighborhood": "Brooklyn",
+    "price_str": "67",
+    "min_price": 67,
+    "pacing": "",
+    "vibe": "Modest counter.",
+    "format": "omakase"
+  },
+  {
+    "name": "Junsui Omakase",
+    "neighborhood": "Brooklyn (DUMBO)",
+    "price_str": "$125 / $145",
+    "min_price": 125,
+    "pacing": "",
+    "vibe": "Museum-like, quiet; BYOB.",
+    "format": "omakase"
+  },
+  {
+    "name": "Kinjo",
+    "neighborhood": "Brooklyn (DUMBO)",
+    "price_str": "95",
+    "min_price": 95,
+    "pacing": "75–90",
+    "vibe": "Stunning industrial-chic torpedo factory.",
+    "format": "omakase"
+  },
+  {
+    "name": "Luya Omakase",
+    "neighborhood": "Brooklyn",
+    "price_str": "$59 / $89",
+    "min_price": 89,
+    "pacing": "",
+    "vibe": "",
+    "format": "omakase"
+  },
+  {
+    "name": "Miro Sushi",
+    "neighborhood": "Brooklyn",
+    "price_str": "75",
+    "min_price": 75,
+    "pacing": "",
+    "vibe": "",
+    "format": "omakase"
+  },
+  {
+    "name": "Neta Shari",
+    "neighborhood": "Brooklyn (Bensonhurst)",
+    "price_str": "$65 / $125",
+    "min_price": 65,
+    "pacing": "90",
+    "vibe": "Tiny, intimate; Michelin Guide 4 years.",
+    "format": "omakase"
+  },
+  {
+    "name": "Omakase by Hiro",
+    "neighborhood": "Brooklyn (Sheepshead Bay)",
+    "price_str": "85",
+    "min_price": 118,
+    "pacing": "",
+    "vibe": "Intimate, classy; former Sushi Nakazawa alum.",
+    "format": "omakase"
+  },
+  {
+    "name": "Sora",
+    "neighborhood": "Brooklyn",
+    "price_str": "120",
+    "min_price": 120,
+    "pacing": "",
+    "vibe": "",
+    "format": "omakase"
+  },
+  {
+    "name": "Sushi Katsuei",
+    "neighborhood": "Brooklyn / Manhattan",
+    "price_str": "60",
+    "min_price": 77,
+    "pacing": "60–75",
+    "vibe": "Minimalist strict purists (no mayo/heavy soy).",
+    "format": "omakase"
+  },
+  {
+    "name": "Sushi Uesugi",
+    "neighborhood": "Brooklyn",
+    "price_str": "75",
+    "min_price": 75,
+    "pacing": "",
+    "vibe": "",
+    "format": "omakase"
+  },
+  {
+    "name": "Yamashiro",
+    "neighborhood": "Brooklyn",
+    "price_str": "$88 / $108",
+    "min_price": 88,
+    "pacing": "",
+    "vibe": "",
+    "format": "omakase"
+  },
+  {
+    "name": "E Sushi II",
+    "neighborhood": "Brooklyn (Flatbush)",
+    "price_str": "~$32",
+    "min_price": 32,
+    "pacing": "",
+    "vibe": "Bustling, casual; All-You-Can-Eat (AYCE).",
+    "format": "omakase"
+  },
+  {
+    "name": "KIMYO",
+    "neighborhood": "Brooklyn (Park Slope/Downtown)",
+    "price_str": "$49 / $69",
+    "min_price": 69,
+    "pacing": "60",
+    "vibe": "Dark, chic, social; $69 tier = unlimited drinks.",
+    "format": "omakase"
+  },
+  {
+    "name": "Ki Sushi",
+    "neighborhood": "Brooklyn (Prospect Heights)",
+    "price_str": "55",
+    "min_price": 55,
+    "pacing": "60",
+    "vibe": "Family-friendly, bustling neighborhood staple.",
+    "format": "omakase"
+  },
+  {
+    "name": "Koma Sushi",
+    "neighborhood": "Brooklyn (Flatbush)",
+    "price_str": "40",
+    "min_price": 40,
+    "pacing": "60",
+    "vibe": "Casual banquet-style; Kosher-certified AYCE.",
+    "format": "omakase"
+  },
+  {
+    "name": "Sushi Koju",
+    "neighborhood": "Brooklyn (Boerum Hill)",
+    "price_str": "145",
+    "min_price": 145,
+    "pacing": "120",
+    "vibe": "Plush hotel lobby; conversation-friendly host.",
+    "format": "omakase"
+  },
+  {
+    "name": "Hanaya Omakase",
+    "neighborhood": "Manhattan (UES/Midtown)",
+    "price_str": "75",
+    "min_price": 75,
+    "pacing": "60",
+    "vibe": "Casual, bright, quick-service budget model.",
+    "format": "omakase"
+  },
+  {
+    "name": "Joji",
+    "neighborhood": "Manhattan (Midtown East)",
+    "price_str": "$325 / $450",
+    "min_price": 325,
+    "pacing": "90–120",
+    "vibe": "1 Michelin Star; sleek hidden room in One Vanderbilt.",
+    "format": "omakase"
+  },
+  {
+    "name": "Koete Omakase",
+    "neighborhood": "Manhattan (UES/Theater Dist.)",
+    "price_str": "$65 / $118",
+    "min_price": 118,
+    "pacing": "60–90",
+    "vibe": "Intimate, energetic; pre-theater efficiency.",
+    "format": "omakase"
+  },
+  {
+    "name": "Shinpi",
+    "neighborhood": "Manhattan (Upper Manhattan)",
+    "price_str": "150",
+    "min_price": 150,
+    "pacing": "",
+    "vibe": "",
+    "format": "omakase"
+  },
+  {
+    "name": "Sushi Ann",
+    "neighborhood": "Manhattan (Midtown East)",
+    "price_str": "$80 / $125",
+    "min_price": 80,
+    "pacing": "60–90",
+    "vibe": "Hushed, respectful staple for business lunches.",
+    "format": "omakase"
+  },
+  {
+    "name": "Sushi Goda",
+    "neighborhood": "Manhattan (Upper Manhattan)",
+    "price_str": "110",
+    "min_price": 110,
+    "pacing": "60–75",
+    "vibe": "Comfortable, quiet hushed counter.",
+    "format": "omakase"
+  },
+  {
+    "name": "Sushi W",
+    "neighborhood": "Manhattan (UWS/UES/East Vil.)",
+    "price_str": "$53 / $68",
+    "min_price": 53,
+    "pacing": "60",
+    "vibe": "Casual, highly efficient; Strict no-tipping.",
+    "format": "omakase"
+  },
+  {
+    "name": "Sushi Yugen",
+    "neighborhood": "Manhattan (Upper Manhattan)",
+    "price_str": "120",
+    "min_price": 120,
+    "pacing": "",
+    "vibe": "",
+    "format": "omakase"
+  },
+  {
+    "name": "Gohan Sushi",
+    "neighborhood": "Brooklyn (Bay Ridge)",
+    "price_str": "$70 / $99",
+    "min_price": 70,
+    "pacing": "60–75",
+    "vibe": "Casual family vibe; traditional family-run.",
+    "format": "omakase"
+  },
+  {
+    "name": "Idashi Omakase",
+    "neighborhood": "Brooklyn (Park Slope)",
+    "price_str": "99",
+    "min_price": 99,
+    "pacing": "90",
+    "vibe": "Cozy, relaxed; TikTok/Yelp famous; BYOB.",
+    "format": "omakase"
+  },
+  {
+    "name": "Ishi Omakase",
+    "neighborhood": "Brooklyn (Park Slope)",
+    "price_str": "$85 / $105 / $125",
+    "min_price": 85,
+    "pacing": "",
+    "vibe": "Dim, refined, intimate traditional sushi.",
+    "format": "omakase"
+  },
+  {
+    "name": "Oita Sushi",
+    "neighborhood": "Brooklyn (Park Slope)",
+    "price_str": "85",
+    "min_price": 85,
+    "pacing": "60–75",
+    "vibe": "Allows mixed formats (a la carte + omakase).",
+    "format": "omakase"
+  },
+  {
+    "name": "Uotora",
+    "neighborhood": "Brooklyn (Crown Heights)",
+    "price_str": "$85 / $105",
+    "min_price": 85,
+    "pacing": "75–90",
+    "vibe": "Quiet, highly respectful; Michelin Plate.",
+    "format": "omakase"
+  },
+  {
+    "name": "Tanoshi Sushi",
+    "neighborhood": "Manhattan (UES / Lenox Hill)",
+    "price_str": "60",
+    "min_price": 102,
+    "pacing": "90",
+    "vibe": "Cult-favorite loosey-sushi; strictly BYOB.",
+    "format": "omakase"
+  },
+  {
+    "name": "Kaki",
+    "neighborhood": "Lower East Side",
+    "price_str": "$85",
+    "min_price": 85,
+    "pacing": "60",
+    "vibe": "Intimate LES counter, free house sake, BYOB friendly.",
+    "format": "omakase"
+  },
+  {
+    "name": "Sushi Oku",
+    "neighborhood": "Lower East Side",
+    "price_str": "$85 / $100 / $165",
+    "min_price": 85,
+    "pacing": "75-90",
+    "vibe": "Upscale counter inside old Scarr's Pizza space. Chef Kei Yoshino.",
+    "format": "omakase"
+  },
+  {
+    "name": "Warabi Omakase",
+    "neighborhood": "Queens (Long Island City)",
+    "price_str": "108",
+    "min_price": 108,
+    "pacing": "60-90",
+    "vibe": "$108 14-course AYCE/AYCD over 80min (LIC value omakase)",
+    "format": "omakase"
+  },
+  {
+    "name": "Toka Chef Kitchen",
+    "neighborhood": "Manhattan (Lower East Side)",
+    "price_str": "58",
+    "min_price": 58,
+    "pacing": "60-90",
+    "vibe": "$58-$98, 14-18 course omakase + AYCE nigiri (from Matsunori team)",
+    "format": "omakase"
+  },
+  {
+    "name": "Sushi Sho",
+    "neighborhood": "Manhattan (Midtown East (Andaz 5th Avenue))",
+    "price_str": "450",
+    "min_price": 450,
+    "pacing": "60-90",
+    "vibe": "3-Michelin Edomae from Tokyo legend Keiji Nakazawa, Andaz 5th Ave",
+    "format": "omakase"
+  },
+  {
+    "name": "Muku",
+    "neighborhood": "Manhattan (Tribeca)",
+    "price_str": "295",
+    "min_price": 295,
+    "pacing": "60-90",
+    "vibe": "Tribeca kaiseki, 1 Michelin star in 2 months (Kuma Hospitality)",
+    "format": "omakase"
+  },
+  {
+    "name": "Yamada",
+    "neighborhood": "Manhattan (Chinatown)",
+    "price_str": "300",
+    "min_price": 300,
+    "pacing": "60-90",
+    "vibe": "10-seat hinoki counter kaiseki from Isao Yamada (ex-Brushstroke)",
+    "format": "omakase"
+  },
+  {
+    "name": "Odo East Village",
+    "neighborhood": "Manhattan (East Village)",
+    "price_str": "150",
+    "min_price": 150,
+    "pacing": "60-90",
+    "vibe": "Kaiseki-izakaya from 2-Michelin Hiroki Odo, late-night",
+    "format": "omakase"
+  },
+  {
+    "name": "Yoshoku",
+    "neighborhood": "Manhattan (Midtown East (Waldorf Astoria))",
+    "price_str": "188",
+    "min_price": 188,
+    "pacing": "60-90",
+    "vibe": "Waldorf Astoria lobby kaiseki tasting; chef ex-Zero Bond",
+    "format": "omakase"
+  },
+  {
+    "name": "Yūgin",
+    "neighborhood": "Manhattan (Midtown East (37th floor, GM Bldg))",
+    "price_str": "400",
+    "min_price": 400,
+    "pacing": "60-90",
+    "vibe": "Hidden in private club 37th floor; chef ex-Masa; 72 micro-seasons",
+    "format": "omakase"
+  },
+  {
+    "name": "Anbā",
+    "neighborhood": "Manhattan (Lower East Side)",
+    "price_str": "220",
+    "min_price": 220,
+    "pacing": "60-90",
+    "vibe": "16-course kaiseki, female chef Ambrely Ouimette, dry-age fish program",
+    "format": "omakase"
+  },
+  {
+    "name": "Enso Omakase",
+    "neighborhood": "Brooklyn (Williamsburg)",
+    "price_str": "195",
+    "min_price": 195,
+    "pacing": "60-90",
+    "vibe": "16-course chef Nick Wang (Ako/Amami); Eater Restaurants to Watch",
+    "format": "omakase"
+  },
+  {
+    "name": "Hear & There",
+    "neighborhood": "Brooklyn (Williamsburg)",
+    "price_str": "105",
+    "min_price": 105,
+    "pacing": "60-90",
+    "vibe": "Behind sliding door in Williamsburg listening lounge, 22-seat counter",
+    "format": "omakase"
+  },
+  {
+    "name": "Kansha",
+    "neighborhood": "Manhattan (Upper East Side (Carnegie Hill))",
+    "price_str": "145",
+    "min_price": 145,
+    "pacing": "60-90",
+    "vibe": "Carnegie Hill Nikkei (Japanese-Peruvian) from Sushi Noz alum",
+    "format": "omakase"
+  },
+  {
+    "name": "Ikigai",
+    "neighborhood": "Brooklyn (Fort Greene)",
+    "price_str": "165",
+    "min_price": 165,
+    "pacing": "60-90",
+    "vibe": "12-seat subterranean kaiseki, all proceeds donated",
+    "format": "omakase"
+  },
+  {
+    "name": "Sushi Ichimura",
+    "neighborhood": "Manhattan (Tribeca)",
+    "price_str": "425",
+    "min_price": 425,
+    "pacing": "60-90",
+    "vibe": "Eiji Ichimura's 20-course Edomae, signature uni+caviar monaka",
+    "format": "omakase"
+  },
+  {
+    "name": "Sushi Ishikawa",
+    "neighborhood": "Manhattan (Upper East Side)",
+    "price_str": "135",
+    "min_price": 135,
+    "pacing": "60-90",
+    "vibe": "Truffle/caviar/gold-leaf/foie gras stacking, 17-course MATSU",
+    "format": "omakase"
+  },
+  {
+    "name": "Nakaji",
+    "neighborhood": "Manhattan (Chinatown)",
+    "price_str": "365",
+    "min_price": 365,
+    "pacing": "60-90",
+    "vibe": "10-seat Edomae with comparative uni tasting from Toyosu auction",
+    "format": "omakase"
+  },
+  {
+    "name": "Shion 69 Leonard Street",
+    "neighborhood": "Manhattan (Tribeca)",
+    "price_str": "480",
+    "min_price": 480,
+    "pacing": "60-90",
+    "vibe": "Edomae with rare Edo-period chinmi (CAVEAT: closed early 2026)",
+    "format": "omakase"
+  },
+  {
+    "name": "Shuko",
+    "neighborhood": "Manhattan (Union Square)",
+    "price_str": "270",
+    "min_price": 270,
+    "pacing": "60-90",
+    "vibe": "Cult counter from Nick Kim/Jimmy Lau (ex-Masa); secret toro/uni/caviar toast",
+    "format": "omakase"
+  },
+  {
+    "name": "Kurumazushi",
+    "neighborhood": "Manhattan (Midtown East)",
+    "price_str": "300",
+    "min_price": 300,
+    "pacing": "60-90",
+    "vibe": "Original toro-flight specialist (since 1977), 16-course omakase",
+    "format": "omakase"
+  },
+  {
+    "name": "icca",
+    "neighborhood": "Manhattan (Tribeca)",
+    "price_str": "400",
+    "min_price": 400,
+    "pacing": "60-90",
+    "vibe": "8-seat counter with rare Edo chinmi + Italo-Japanese capellini bridge",
+    "format": "omakase"
+  },
+  {
+    "name": "Masa",
+    "neighborhood": "Manhattan (Columbus Circle)",
+    "price_str": "950",
+    "min_price": 950,
+    "pacing": "60-90",
+    "vibe": "Only 3-Michelin Japanese in America; no Ã  la carte, no photos",
+    "format": "omakase"
+  },
+  {
+    "name": "Bar Masa",
+    "neighborhood": "Manhattan (Columbus Circle)",
+    "price_str": "290",
+    "min_price": 290,
+    "pacing": "60-90",
+    "vibe": "Masa-family Ã  la carte + sushi tasting; toro tartare with caviar",
+    "format": "omakase"
+  },
+  {
+    "name": "Kappo Masa",
+    "neighborhood": "Manhattan (Upper East Side)",
+    "price_str": "300",
+    "min_price": 300,
+    "pacing": "60-90",
+    "vibe": "Masa-family hybrid counter+tables UES; sukiyaki, caviar/truffle dishes",
+    "format": "omakase"
+  },
+  {
+    "name": "Togyushi",
+    "neighborhood": "Manhattan (Midtown)",
+    "price_str": "200",
+    "min_price": 200,
+    "pacing": "60-90",
+    "vibe": "Wagyu kappo+omakase counter with exclusive G1 Zao Wagyu (Yamagata)",
+    "format": "omakase"
+  },
+  {
+    "name": "Omi Omakase",
+    "neighborhood": "Queens (Flushing)",
+    "price_str": "109",
+    "min_price": 109,
+    "pacing": "60-90",
+    "vibe": "Flushing Edomae counter, $159 tier has A5 wagyu + Hokkaido uni",
+    "format": "omakase"
+  },
+  {
+    "name": "Himitsu Flushing",
+    "neighborhood": "Queens (Flushing)",
+    "price_str": "150",
+    "min_price": 150,
+    "pacing": "60-90",
+    "vibe": "First speakeasy-style omakase in Queens, hidden inside Siam Thai",
+    "format": "omakase"
+  },
+  {
+    "name": "Kakurega Sushi",
+    "neighborhood": "Queens (Flushing)",
+    "price_str": "145",
+    "min_price": 145,
+    "pacing": "60-90",
+    "vibe": "Flushing 7-seat counter, A5 wagyu nigiri add-on, fish flown from Japan",
+    "format": "omakase"
+  },
+  {
+    "name": "Kaizen (Wabi Nori Hand Roll Bar)",
+    "neighborhood": "Queens (Flushing)",
+    "price_str": "55",
+    "min_price": 55,
+    "pacing": "60-90",
+    "vibe": "Hand-roll + omakase + izakaya hybrid in Flushing",
+    "format": "omakase"
+  },
+  {
+    "name": "Izakaya Nana",
+    "neighborhood": "Queens (Flushing)",
+    "price_str": "80",
+    "min_price": 80,
+    "pacing": "60-90",
+    "vibe": "Flushing izakaya with sushi counter; signature Wagyu Foie Gras Uni nigiri",
+    "format": "omakase"
+  },
+  {
+    "name": "That Place Omakase",
+    "neighborhood": "Queens (Flushing)",
+    "price_str": "98",
+    "min_price": 98,
+    "pacing": "60-90",
+    "vibe": "Less-publicized Flushing omakase, wagyu in upper tier",
+    "format": "omakase"
+  },
+  {
+    "name": "Kaiyo Omakase",
+    "neighborhood": "Queens (Long Island City)",
+    "price_str": "130",
+    "min_price": 130,
+    "pacing": "60-90",
+    "vibe": "Reasonably-priced LIC counter omakase, 15- and 18-course tiers",
+    "format": "omakase"
+  },
+  {
+    "name": "Omakase Osukāā LIC",
+    "neighborhood": "Queens (Long Island City)",
+    "price_str": "180",
+    "min_price": 180,
+    "pacing": "60-90",
+    "vibe": "LIC counter omakase; seasonal Japanese fish, wagyu in higher courses",
+    "format": "omakase"
+  },
+  {
+    "name": "Sapps",
+    "neighborhood": "Queens (Long Island City)",
+    "price_str": "30",
+    "min_price": 30,
+    "pacing": "60-90",
+    "vibe": "LIC izakaya with $30 8-piece sushi omakase set + yakitori",
+    "format": "omakase"
+  },
+  {
+    "name": "Hibino LIC",
+    "neighborhood": "Queens (Long Island City)",
+    "price_str": "48",
+    "min_price": 48,
+    "pacing": "60-90",
+    "vibe": "LIC izakaya with $48 omakase (+$15 uni upgrade), housemade tofu",
+    "format": "omakase"
+  },
+  {
+    "name": "Bushniwa",
+    "neighborhood": "Brooklyn (Bushwick)",
+    "price_str": "60",
+    "min_price": 60,
+    "pacing": "60-90",
+    "vibe": "Bushwick brasserie with reservation-only full omakase, niche",
+    "format": "omakase"
+  },
+  {
+    "name": "Nigiri (by Honshu)",
+    "neighborhood": "Jersey City, NJ",
+    "price_str": "140",
+    "min_price": 140,
+    "pacing": "60-90",
+    "vibe": "Jersey City counter omakase hidden behind Honshu Lounge",
+    "format": "omakase"
+  },
+  {
+    "name": "Wagyu Place",
+    "neighborhood": "Queens (Flushing)",
+    "price_str": "$69-$159 AYCE",
+    "min_price": 69,
+    "pacing": "varies (AYCE 90-120min)",
+    "vibe": "AYCE wagyu yakiniku with complimentary omakase sushi set (A5 tier $159)",
+    "format": "ayce_wagyu_hybrid"
+  },
+  {
+    "name": "Niku X NYC",
+    "neighborhood": "Manhattan (Midtown/Koreatown)",
+    "price_str": "$119-$168 AYCE",
+    "min_price": 119,
+    "pacing": "varies (AYCE 90-120min)",
+    "vibe": "Self-described 'only unlimited A5 Wagyu Steakhouse in the U.S.' with unlimited sushi+wagyu nigiri",
+    "format": "ayce_wagyu_hybrid"
+  },
+  {
+    "name": "Mikiya Wagyu Shabu House (Flushing)",
+    "neighborhood": "Queens (Flushing)",
+    "price_str": "$45-$98 AYCE",
+    "min_price": 45,
+    "pacing": "varies (AYCE 90-120min)",
+    "vibe": "Shabu AYCE with A5 wagyu tiers; wagyu nigiri+tartare in every tier",
+    "format": "ayce_wagyu_hybrid"
+  },
+  {
+    "name": "Mikiya Wagyu Shabu House (Manhattan)",
+    "neighborhood": "Manhattan (Midtown East)",
+    "price_str": "$68-$98 AYCE",
+    "min_price": 68,
+    "pacing": "varies (AYCE 90-120min)",
+    "vibe": "Manhattan sister of Mikiya Flushing; explicit AYCE wagyu nigiri program",
+    "format": "ayce_wagyu_hybrid"
+  },
+  {
+    "name": "Chubby Cattle BBQ NYC",
+    "neighborhood": "Manhattan (SoHo)",
+    "price_str": "$58-$88 AYCE",
+    "min_price": 58,
+    "pacing": "varies (AYCE 90-120min)",
+    "vibe": "Signature Wagyu Uni Caviar Nigiri served as part of AYCE wagyu yakiniku",
+    "format": "ayce_wagyu_hybrid"
+  },
+  {
+    "name": "Y Space BBQ",
+    "neighborhood": "Queens (Flushing)",
+    "price_str": "$49-$158 AYCE",
+    "min_price": 49,
+    "pacing": "varies (AYCE 90-120min)",
+    "vibe": "Space-themed AYCE wagyu yakiniku with A5 Wagyu Nigiri Sushi as part of AYCE",
+    "format": "ayce_wagyu_hybrid"
+  },
+  {
+    "name": "Wagyu Yama Yakiniku & Seafood Shabu",
+    "neighborhood": "Queens (Flushing)",
+    "price_str": "$68-$100 AYCE",
+    "min_price": 68,
+    "pacing": "varies (AYCE 90-120min)",
+    "vibe": "A5 yakiniku + seafood shabu hybrid; AYCE BBQ + hotpot combo with sashimi rounds",
+    "format": "ayce_wagyu_hybrid"
+  },
+  {
+    "name": "Hiyake Omakase (Williamsburg)",
+    "neighborhood": "Brooklyn (Williamsburg)",
+    "price_str": "$48+ AYCE",
+    "min_price": 48,
+    "pacing": "varies (AYCE 90-120min)",
+    "vibe": "Brooklyn sister of Hiyake; AYCE wagyu yakiniku with sushi+sashimi rounds in private booths",
+    "format": "ayce_wagyu_hybrid"
+  },
+  {
+    "name": "Gyu-Ichiro",
+    "neighborhood": "Manhattan (Lower East Side/Chinatown)",
+    "price_str": "$29-$49 AYCE",
+    "min_price": 29,
+    "pacing": "varies (AYCE 90-120min)",
+    "vibe": "Same operator/space as Hiyake; markets unlimited wagyu + sushi combo",
+    "format": "ayce_wagyu_hybrid"
+  },
+  {
+    "name": "Nikushou Sakai",
+    "neighborhood": "Queens (Flushing)",
+    "price_str": "$55-$60 AYCE",
+    "min_price": 55,
+    "pacing": "varies (AYCE 90-120min)",
+    "vibe": "New 2025 Flushing AYCE wagyu yakiniku with sashimi inclusion (iPad ordering)",
+    "format": "ayce_wagyu_hybrid"
+  },
+  {
+    "name": "Umiya Sushi LIC",
+    "neighborhood": "Queens (Long Island City)",
+    "price_str": "$40 / $68 AYCE",
+    "min_price": 40,
+    "pacing": "varies (AYCE 90-120min)",
+    "vibe": "AYCE sushi bar with A5 Japanese Wagyu in Premium tier ($67.95)",
+    "format": "ayce_wagyu_hybrid"
+  },
+  {
+    "name": "Asuka Sushi",
+    "neighborhood": "Manhattan (Chelsea)",
+    "price_str": "$30-$45 AYCE",
+    "min_price": 30,
+    "pacing": "varies (AYCE 90-120min)",
+    "vibe": "Chelsea sushi bar with signature Big Mac (wagyu+uni+scallop+toro) and AYCE wagyu sushi",
+    "format": "ayce_wagyu_hybrid"
+  }
+]

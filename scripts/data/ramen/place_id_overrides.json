@@ -1,0 +1,520 @@
+{
+  "_README": [
+    "Hand-pinned Google Places matches (ADR 0006). For this list they are written by",
+    "scripts/import_from_nyc_eats.py from NYC Eats' discovered places (ADR 0008), so a",
+    "step2 refresh looks each place up by id rather than searching its name.",
+    "Regenerated on every import: do not hand-edit; rule a row off with EXCLUDED_PLACE_IDS."
+  ],
+  "Ajimi": {
+    "place_id": "ChIJczF55XBFwokREBe1W3QHGFI",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Ajimi'."
+  },
+  "Ajisen Ramen (Chinatown-Two Bridges)": {
+    "place_id": "ChIJ8Vp47SZawokRcgG7mrbDnPQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Ajisen Ramen'."
+  },
+  "Ajisen Ramen (Midtown South-Flatiron-Union Square)": {
+    "place_id": "ChIJ7_DNgK9ZwokR-35SiqUmnfs",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Ajisen Ramen'."
+  },
+  "Akura ramen & sushi": {
+    "place_id": "ChIJBwqOev9ZwokRXFRpHsvGlRk",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Akura ramen & sushi'."
+  },
+  "Bua Thai Ramen & Robata Grill": {
+    "place_id": "ChIJq6o-8btYwokRAnPeXDLe9bM",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Bua Thai Ramen & Robata Grill'."
+  },
+  "cha menya ramen(茶麵屋）": {
+    "place_id": "ChIJVb-ag9qJwokR7cfpSYTb0K0",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'cha menya ramen(茶麵屋）'."
+  },
+  "Daimaru Ramen 大丸制面": {
+    "place_id": "ChIJyTN8ks5hwokRLGNNWaXUV1k",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Daimaru Ramen 大丸制面'."
+  },
+  "E.A.K. RAMEN and IZAKAYA by Machida Shoten Hell’s Kitchen": {
+    "place_id": "ChIJV2lhrw9ZwokRUjH9Eu76DY8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'E.A.K. RAMEN and IZAKAYA by Machida Shoten Hell’s Kitchen'."
+  },
+  "FUKUROU BROOKLYN": {
+    "place_id": "ChIJizS_wtVdwokRL3_OlE7y2Do",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'FUKUROU BROOKLYN'."
+  },
+  "FUYU RAMEN AND SAKE": {
+    "place_id": "ChIJlRaYpcFfwokR21hud71-aLI",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'FUYU RAMEN AND SAKE'."
+  },
+  "Hanami Ramen": {
+    "place_id": "ChIJEQzd-ZthwokRPhvKnAPYjAs",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Hanami Ramen'."
+  },
+  "HinoMaru Ramen": {
+    "place_id": "ChIJ0XAgMmZfwokRuSI-VKOVt3A",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'HinoMaru Ramen'."
+  },
+  "Ichimoku Ramen": {
+    "place_id": "ChIJNZo1v25DwokRisqX7iwMORg",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Ichimoku Ramen'."
+  },
+  "Ichiran": {
+    "place_id": "ChIJAduJGa9ZwokR5p0GowLG9P8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Ichiran'."
+  },
+  "ICHIRAN Brooklyn": {
+    "place_id": "ChIJDwxnNABcwokRnRmtxisbW-Y",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'ICHIRAN Brooklyn'."
+  },
+  "ICHIRAN Ramen NY Times Square": {
+    "place_id": "ChIJY6CJiVlZwokRUuEZJOmVFY8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'ICHIRAN Ramen NY Times Square'."
+  },
+  "IPPUDO 5th Avenue": {
+    "place_id": "ChIJv1Fksf9YwokRFmTrsENPCkE",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'IPPUDO 5th Avenue'."
+  },
+  "IPPUDO NY": {
+    "place_id": "ChIJWUOc55tZwokR9q_g5l051rk",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'IPPUDO NY'."
+  },
+  "ippudo V Brookyln": {
+    "place_id": "ChIJK6ptFFVbwokR601x2txnoB0",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'ippudo V Brookyln'."
+  },
+  "Ivan Ramen": {
+    "place_id": "ChIJreEXi4FZwokR_ygs7wh2fTk",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Ivan Ramen'."
+  },
+  "JiBeiChuan Rice Noodle & Ramen": {
+    "place_id": "ChIJ1ULyVcFhwokRdimG0u181Ks",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'JiBeiChuan Rice Noodle & Ramen'."
+  },
+  "Jin Noodle and Sushi": {
+    "place_id": "ChIJZdHFrzZfwokRIHRGlFs6qAU",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Jin Noodle and Sushi'."
+  },
+  "Jin Ramen Hamilton Heights": {
+    "place_id": "ChIJGcuwKtj3wokRHB7NZ8wzTSQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Jin Ramen Hamilton Heights'."
+  },
+  "Jin Ramen Upper West Side": {
+    "place_id": "ChIJc71Q34VYwokRARHW9df6Zgs",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Jin Ramen Upper West Side'."
+  },
+  "Jin Ramen West Harlem": {
+    "place_id": "ChIJSQm0BGr2wokRMlxPSzeSl2g",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Jin Ramen West Harlem'."
+  },
+  "Kajiken Ramen": {
+    "place_id": "ChIJ74sY7KxZwokROoJJWx2zrEE",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Kajiken Ramen'."
+  },
+  "Kame (ramen)": {
+    "place_id": "ChIJI1KV9adZwokRfH-PbjxTx40",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Kame (ramen)'."
+  },
+  "Kamisama Ramen": {
+    "place_id": "ChIJ4TY4of5ZwokR_cF3P9pBENw",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Kamisama Ramen'."
+  },
+  "Karakatta ramen": {
+    "place_id": "ChIJnwGQu5FZwokR0ubdwyshyUE",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Karakatta ramen'."
+  },
+  "Karazishi Botan": {
+    "place_id": "ChIJeaOOMudbwokRUoyzRWVe9Jc",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Karazishi Botan'."
+  },
+  "KEI (Izakaya and Ramen)": {
+    "place_id": "ChIJpduc945ZwokRs0lmASPvKno",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'KEI (Izakaya and Ramen)'."
+  },
+  "Kin ramen": {
+    "place_id": "ChIJd4V0ClVZwokR5Z_ZiTr_Iso",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Kin ramen'."
+  },
+  "Kogane Ramen": {
+    "place_id": "ChIJCdrND6dZwokRjQtjb3JJ4zY",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Kogane Ramen'."
+  },
+  "Koharu Sushi & Ramen": {
+    "place_id": "ChIJedL_Q8lZwokRUv3arJvlyE4",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Koharu Sushi & Ramen'."
+  },
+  "KOHOKU-KU RAMEN": {
+    "place_id": "ChIJa4wrRr1ZwokR3_aPEcYpvNA",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'KOHOKU-KU RAMEN'."
+  },
+  "KOKU RAMEN": {
+    "place_id": "ChIJkYiL9qhZwokRfKsEI-sLr1s",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'KOKU RAMEN'."
+  },
+  "Konoha Yakitori Ramen and Sushi House": {
+    "place_id": "ChIJc7iitYhbwokRnvMjjAopr3Q",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Konoha Yakitori Ramen and Sushi House'."
+  },
+  "Kung Fu Little Steamed Buns Ramen": {
+    "place_id": "ChIJC8BYk-RYwokR6opRG65OAUM",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Kung Fu Little Steamed Buns Ramen'."
+  },
+  "Kushi Kushi Yaki | Ramen & Yakitori Izakaya": {
+    "place_id": "ChIJh6uc4PdZwokRqq2GphaHzws",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Kushi Kushi Yaki | Ramen & Yakitori Izakaya'."
+  },
+  "Kuu (Financial District-Battery Park City)": {
+    "place_id": "ChIJv-EALxhawokRWFsBI5ZKjV4",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Kuu'."
+  },
+  "Kuu (Upper East Side-Lenox Hill-Roosevelt Island)": {
+    "place_id": "ChIJZZGTpsRZwokR_Y_DVDs_wNM",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Kuu'."
+  },
+  "Kyuramen": {
+    "place_id": "ChIJ86M4bHZZwokRdo33ALzbSCE",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Kyuramen'."
+  },
+  "KYURAMEN - Bayside": {
+    "place_id": "ChIJiTRoX6SLwokRwZjIKFrR67Y",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'KYURAMEN - Bayside'."
+  },
+  "KYURAMEN - Flushing": {
+    "place_id": "ChIJfbej4ephwokRUQlaiJQjX-Y",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'KYURAMEN - Flushing'."
+  },
+  "Kyuramen - Forest Hills": {
+    "place_id": "ChIJObrZh-5fwokRdKEov63DAvc",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Kyuramen - Forest Hills'."
+  },
+  "Kyuramen - Long Island City": {
+    "place_id": "ChIJsaCQ-vNZwokRZXMSyrbzfio",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Kyuramen - Long Island City'."
+  },
+  "Kyuramen - Times Square": {
+    "place_id": "ChIJXyDslKdZwokRg4a2FoFStVg",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Kyuramen - Times Square'."
+  },
+  "Kyuramen - Upper West Side": {
+    "place_id": "ChIJBQth1MP3wokRHBqlpOcDdXM",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Kyuramen - Upper West Side'."
+  },
+  "Lucky rabbit RAMEN": {
+    "place_id": "ChIJN-UnkpxbwokR1VM8l7Ngzrw",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Lucky rabbit RAMEN'."
+  },
+  "Menkoi Sao": {
+    "place_id": "ChIJ8_gUD2ZZwokRy0siqY1bVBo",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Menkoi Sao'."
+  },
+  "Mizu Sushi, Ramen & Grill": {
+    "place_id": "ChIJc2__uPz3wokRvXweG-mfra8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Mizu Sushi, Ramen & Grill'."
+  },
+  "Momo Ramen": {
+    "place_id": "ChIJx0m8BaxbwokR2ScsGcdJ7K0",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Momo Ramen'."
+  },
+  "Momofuku Noodle Bar (East Village)": {
+    "place_id": "ChIJkXQ3_INZwokRE74ZvG46Jjc",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Momofuku Noodle Bar'."
+  },
+  "Momofuku Noodle Bar (Upper West Side-Lincoln Square)": {
+    "place_id": "ChIJKzLt4dZZwokRbv-Ebx1hBo0",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Momofuku Noodle Bar'."
+  },
+  "Momosan Ramen & Sake": {
+    "place_id": "ChIJucFsVwFZwokRDgJNUSyXpQE",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Momosan Ramen & Sake'."
+  },
+  "Mr. Taka Ramen": {
+    "place_id": "ChIJdwPoqoZZwokRMwZGnyeXlF8",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Mr. Taka Ramen'."
+  },
+  "Muteki Udon & Ramen": {
+    "place_id": "ChIJ4WpCMWVbwokRzeL4PInDmtE",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Muteki Udon & Ramen'."
+  },
+  "Nakamura": {
+    "place_id": "ChIJAzBrToBZwokRPX6CM-wuHnc",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Nakamura'."
+  },
+  "Nana Ramen": {
+    "place_id": "ChIJj-MKPHFcwokRTf7Vt18Ybu8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Nana Ramen'."
+  },
+  "Naruto Ramen (Upper East Side-Carnegie Hill)": {
+    "place_id": "ChIJraOwu6RYwokRrnPWYrww8sk",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Naruto Ramen'."
+  },
+  "Naruto Ramen (Upper West Side-Manhattan Valley)": {
+    "place_id": "ChIJF41lDSb2wokRoHfKgOBOG0s",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Naruto Ramen'."
+  },
+  "Nishida Sho-ten": {
+    "place_id": "ChIJBYj8OUFZwokR7hltcrTKOCc",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Nishida Sho-ten'."
+  },
+  "Nook Rice Noodle and Ramen": {
+    "place_id": "ChIJM4eKi4dfwokRIQabQvuFm_8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Nook Rice Noodle and Ramen'."
+  },
+  "Nounou Noodle Bar": {
+    "place_id": "ChIJISBPSQBZwokRpq-ycoo1zrI",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Nounou Noodle Bar'."
+  },
+  "O Ramen & Dim Sum M Yuki Sushi": {
+    "place_id": "ChIJcyP529hZwokR30axJSxdIZ8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'O Ramen & Dim Sum M Yuki Sushi'."
+  },
+  "Oasis": {
+    "place_id": "ChIJg0wl7expwokRFkfksbzlMSQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Oasis'."
+  },
+  "OKI Poke & Ramen": {
+    "place_id": "ChIJJ3YmiOBZwokRrcypIMCfHZ4",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'OKI Poke & Ramen'."
+  },
+  "Okiboru House of Tsukemen": {
+    "place_id": "ChIJLeixHgZZwokRwv5jEjzFPW4",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Okiboru House of Tsukemen'."
+  },
+  "Omakase Ramen": {
+    "place_id": "ChIJJyvtbQBfwokRDfYM4TlE0RQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Omakase Ramen'."
+  },
+  "Oodles": {
+    "place_id": "ChIJ2WfVbXtdwokRVM0hW0LDfQk",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Oodles'."
+  },
+  "Peng's Noodle Folk": {
+    "place_id": "ChIJp-V3XrpYwokRwqFX-9bZQF8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Peng's Noodle Folk'."
+  },
+  "RAIRAIKEN UPTOWN": {
+    "place_id": "ChIJcRgR0W72wokRfT2l0W4NVIs",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'RAIRAIKEN UPTOWN'."
+  },
+  "Ramen By Ra": {
+    "place_id": "ChIJAQDkKoVZwokRF2BsvDJcYys",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Ramen By Ra'."
+  },
+  "Ramen DANBO Park Slope": {
+    "place_id": "ChIJD07tCrBbwokRpbUUdyE2jo4",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Ramen DANBO Park Slope'."
+  },
+  "Ramen DANBO West Village": {
+    "place_id": "ChIJf-s6GqVZwokRmkOa-v7DVWk",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Ramen DANBO West Village'."
+  },
+  "Ramen Goku - Park Ave South": {
+    "place_id": "ChIJBeGn1tNZwokRLnDb1fNfgXk",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Ramen Goku - Park Ave South'."
+  },
+  "Ramen Ishida": {
+    "place_id": "ChIJ00UeMYFZwokRzZtROZ2fnGg",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Ramen Ishida'."
+  },
+  "Ramen Ishida Chelsea": {
+    "place_id": "ChIJG-fA4ZtZwokR1SsU53LJ8Y4",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Ramen Ishida Chelsea'."
+  },
+  "RAMEN KU-RAKU": {
+    "place_id": "ChIJG-jerif3wokR4f40fzi2JTE",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'RAMEN KU-RAKU'."
+  },
+  "Ramen Misoya West Village": {
+    "place_id": "ChIJ3XHVpEtZwokRdiVb19vfuNE",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Ramen Misoya West Village'."
+  },
+  "Ramen Momoko": {
+    "place_id": "ChIJNwpdDsxZwokROlVzYAeqZF8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Ramen Momoko'."
+  },
+  "Ramen Spot made in NY (Brooklyn)": {
+    "place_id": "ChIJ2y1HuO9ZwokRaZjH7oDHT18",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Ramen Spot made in NY (Brooklyn)'."
+  },
+  "Ramen Spot Made in NY (LIC)": {
+    "place_id": "ChIJUxpx235ZwokR8Ygsb4fgops",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Ramen Spot Made in NY (LIC)'."
+  },
+  "Ramen Takumi": {
+    "place_id": "ChIJp9EQuJlZwokRFug-HWH5tr8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Ramen Takumi'."
+  },
+  "Ramen Thukpa- Brooklyn": {
+    "place_id": "ChIJwQFFfwVbwokRu4XLV2B3ous",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Ramen Thukpa- Brooklyn'."
+  },
+  "Real Kung Fu Little Steamed Buns Ramen": {
+    "place_id": "ChIJT9pRklZYwokRDwIZonSnPjs",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Real Kung Fu Little Steamed Buns Ramen'."
+  },
+  "Samurai Papa": {
+    "place_id": "ChIJiwo5H5NbwokRnLq07Uyie0E",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Samurai Papa'."
+  },
+  "Seichou Ramen": {
+    "place_id": "ChIJPeWzOO9fwokR_u6ECew2TjY",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Seichou Ramen'."
+  },
+  "Sensei Ramen&Izakaya": {
+    "place_id": "ChIJC1fa7mBfwokRVxZQi_JqNAA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Sensei Ramen&Izakaya'."
+  },
+  "Shinka Ramen & Sake Bar": {
+    "place_id": "ChIJo5Bb-SdawokRQxbV68CsySE",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Shinka Ramen & Sake Bar'."
+  },
+  "Shobu Ramen & Izakaya": {
+    "place_id": "ChIJh52V201hwokRp5hNS9xKoHA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Shobu Ramen & Izakaya'."
+  },
+  "Showa era Izakaya Ramen Sushi": {
+    "place_id": "ChIJOSQZLABZwokRzf3cUpP1UeY",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Showa era Izakaya Ramen Sushi'."
+  },
+  "Shuya": {
+    "place_id": "ChIJl1mCTwBZwokR2pxwHafrjJE",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Shuya'."
+  },
+  "Sozai Japanese Restaurant (Izakaya Ramen)": {
+    "place_id": "ChIJkTzocyFZwokRcC3KmNEJm2Q",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Sozai Japanese Restaurant (Izakaya Ramen)'."
+  },
+  "SSRP Ramen": {
+    "place_id": "ChIJcQdDDmhbwokRgn1-sk3tD1Y",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'SSRP Ramen'."
+  },
+  "Sugoi Ramen & Izakaya": {
+    "place_id": "ChIJOXYs3_X3wokRlWmLcclMwO8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Sugoi Ramen & Izakaya'."
+  },
+  "Suram Sushi & Ramen (Chelsea-Hudson Yards)": {
+    "place_id": "ChIJs_I8qfNZwokROOIqfls8O-4",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Suram Sushi & Ramen'."
+  },
+  "Suram Sushi & Ramen (Upper West Side-Lincoln Square)": {
+    "place_id": "ChIJHR4unh9ZwokRIljr044VTLs",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Suram Sushi & Ramen'."
+  },
+  "Sushi Tokyo Manhattan": {
+    "place_id": "ChIJZUpGubxZwokRBqQDwCK1BoA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Sushi Tokyo Manhattan'."
+  },
+  "Susukino Ramen": {
+    "place_id": "ChIJ0df0OABbwokRElEnI36W55s",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Susukino Ramen'."
+  },
+  "Susuru Ramen": {
+    "place_id": "ChIJI24tFJtfwokRG-LlfsXYTDA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Susuru Ramen'."
+  },
+  "Tabata Ramen": {
+    "place_id": "ChIJ1QTJtlJYwokRyrkOo1ZG2xg",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Tabata Ramen'."
+  },
+  "TabeTomo": {
+    "place_id": "ChIJMcrE97VZwokR6_VTjbNC-MI",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'TabeTomo'."
+  },
+  "Taichi Bubble Tea, Ramen & Poke": {
+    "place_id": "ChIJfY5Uq03zwokRzvjTwP4NdMk",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Taichi Bubble Tea, Ramen & Poke'."
+  },
+  "Taishoken NYC": {
+    "place_id": "ChIJR3pwjHtZwokR6dkS9HYU6_I",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Taishoken NYC'."
+  },
+  "Takumen": {
+    "place_id": "ChIJh_i0biNZwokR7X8nFpR4L8g",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Takumen'."
+  },
+  "Tamashii Ramen (Astoria (Central))": {
+    "place_id": "ChIJB8hMy4tfwokRAhBkt1E-iBA",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Tamashii Ramen'."
+  },
+  "Tamashii Ramen (Forest Hills)": {
+    "place_id": "ChIJ982AxiBewokRbSXCd6xK9B0",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Tamashii Ramen'."
+  },
+  "Tampopo Ramen": {
+    "place_id": "ChIJFxsXmaD2wokRfqXPG2eCyDY",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Tampopo Ramen'."
+  },
+  "Tanoshii Ramen": {
+    "place_id": "ChIJ33qKJdxFwokR3FHTHDT_1RQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Tanoshii Ramen'."
+  },
+  "Tenichi Ramen": {
+    "place_id": "ChIJST_wp-JawokR7YI20ZNc08g",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Tenichi Ramen'."
+  },
+  "Teppen Ramen": {
+    "place_id": "ChIJ6z4QOPxZwokRxkTm0jMnMZ0",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Teppen Ramen'."
+  },
+  "Teriyaki Hee Japanese Grill & Ramen": {
+    "place_id": "ChIJWznAnMFFwokR7Z9afpMBQsw",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Teriyaki Hee Japanese Grill & Ramen'."
+  },
+  "Three Bowls Ramen": {
+    "place_id": "ChIJY65qDgVfwokR9H3M8ccHA-I",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Three Bowls Ramen'."
+  },
+  "TONCHIN BROOKLYN": {
+    "place_id": "ChIJVQw7S69ZwokRxkRkuFLa494",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'TONCHIN BROOKLYN'."
+  },
+  "TONCHIN NEW YORK": {
+    "place_id": "ChIJBwGziqlZwokRb3MTH3xUt0Y",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'TONCHIN NEW YORK'."
+  },
+  "TONCHINETTE": {
+    "place_id": "ChIJJ-e4RwBZwokRVUplG0qR5Fk",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'TONCHINETTE'."
+  },
+  "TORIBRO Ramen": {
+    "place_id": "ChIJXR30THNZwokRGhjg6wen5bM",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'TORIBRO Ramen'."
+  },
+  "Unoriginal Noodles": {
+    "place_id": "ChIJqY12QTdbwokRZIHJ_gTdLo8",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Unoriginal Noodles'."
+  },
+  "Vine Ramen & Bar": {
+    "place_id": "ChIJUxWzlyBbwokRkGtdKhd0H6w",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Vine Ramen & Bar'."
+  },
+  "Waza Sushi + Ramen": {
+    "place_id": "ChIJpTMaVMdbwokRemBmOAo6K5A",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Waza Sushi + Ramen'."
+  },
+  "Yanagi Sushi & Ramen": {
+    "place_id": "ChIJ1e8IKstfwokRlT7m8tnL_S0",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Yanagi Sushi & Ramen'."
+  },
+  "Yasubee Authentic Ramen (Flushing-Willets Point)": {
+    "place_id": "ChIJn8P0yZ1hwokR_9Q19AbMBOM",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Yasubee Authentic Ramen'."
+  },
+  "Yasubee Authentic Ramen (Midtown South-Flatiron-Union Square)": {
+    "place_id": "ChIJ-ZwZ2CZZwokRj0c3MfGp5ns",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Yasubee Authentic Ramen'."
+  },
+  "Yoi Ramen & tea": {
+    "place_id": "ChIJ2Z4X9ONZwokRfx3h19KqyfM",
+    "note": "From NYC Eats' discovery (2026-11-09); Google listing 'Yoi Ramen & tea'."
+  },
+  "Zen Ramen & Sushi": {
+    "place_id": "ChIJwWtKCKxZwokRVZw2bMXkmyU",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Zen Ramen & Sushi'."
+  },
+  "Zurutto Ramen": {
+    "place_id": "ChIJQ9A5NnRZwokRWg1bZ00x2kU",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Zurutto Ramen'."
+  },
+  "Zutto Japanese Ramen Sushi Bar": {
+    "place_id": "ChIJnURzHbFZwokRqnfhlkSEPbQ",
+    "note": "From NYC Eats' discovery (2026-11-10); Google listing 'Zutto Japanese Ramen Sushi Bar'."
+  }
+}
